@@ -1,0 +1,296 @@
+<corpus id="corpus">
+<text id="text-1" support="" genre="" sphere="" domaine="" mode="">
+<s id="text-1.s1">
+<!-- sent_id = 1 -->
+<!-- text = This software is dual-licensed: 1. -->
+1	This	This	X	_	Foreign=Yes	0	root	_	start_char=0|end_char=4	text-1.s1.w1
+2	software	software	X	_	Foreign=Yes	1	flat:foreign	_	start_char=5|end_char=13	text-1.s1.w2
+3	is	is	X	_	Foreign=Yes	1	flat:foreign	_	start_char=14|end_char=16	text-1.s1.w3
+4	dual-licensed	dual-licensed	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=17|end_char=30	text-1.s1.w4
+5	:	:	PUNCT	_	_	6	punct	_	start_char=30|end_char=31	text-1.s1.w5
+6	1	1	NUM	_	NumType=Card	1	nmod	_	SpaceAfter=No|start_char=32|end_char=33	text-1.s1.w6
+7	.	.	PUNCT	_	_	1	punct	_	start_char=33|end_char=34	text-1.s1.w7
+</s>
+<s id="text-1.s2">
+<!-- sent_id = 2 -->
+<!-- text = Distributed under a Creative Commons Attribution-ShareAlike 3.0 Unported License http://creativecommons.org/licenses/by-sa/3.0/ 2. http://www.opensource.org/licenses/BSD-2-Clause Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: * Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. -->
+1	Distributed	Distributed	X	_	Foreign=Yes	0	root	_	start_char=35|end_char=46	text-1.s2.w1
+2	under	under	X	_	Foreign=Yes	1	flat:foreign	_	start_char=47|end_char=52	text-1.s2.w2
+3	a	a	X	_	Foreign=Yes	1	flat:foreign	_	start_char=53|end_char=54	text-1.s2.w3
+4	Creative	Creative	X	_	Foreign=Yes	1	flat:foreign	_	start_char=55|end_char=63	text-1.s2.w4
+5	Commons	Commons	X	_	Foreign=Yes	1	flat:foreign	_	start_char=64|end_char=71	text-1.s2.w5
+6	Attribution-ShareAlike	Attribution-ShareAlike	X	_	Foreign=Yes	1	flat:foreign	_	start_char=72|end_char=94	text-1.s2.w6
+7	3.0	3.0	X	_	Foreign=Yes	1	flat:foreign	_	start_char=95|end_char=98	text-1.s2.w7
+8	Unported	Unported	X	_	Foreign=Yes	1	flat:foreign	_	start_char=99|end_char=107	text-1.s2.w8
+9	License	License	X	_	Foreign=Yes	1	flat:foreign	_	start_char=108|end_char=115	text-1.s2.w9
+10	http://creativecommons.org/licenses/by-sa/3.0/	http://creativecommons.org/licenses/by-sa/3.0/	X	_	Foreign=Yes	1	flat:foreign	_	start_char=116|end_char=162	text-1.s2.w10
+11	2.	2.	X	_	Foreign=Yes	1	flat:foreign	_	start_char=163|end_char=165	text-1.s2.w11
+12	http://www.opensource.org/licenses/BSD-2-Clause	http://www.opensource.org/licenses/BSD-2-Clause	X	_	Foreign=Yes	1	flat:foreign	_	start_char=166|end_char=213	text-1.s2.w12
+13	Redistribution	Redistribution	X	_	Foreign=Yes	1	flat:foreign	_	start_char=214|end_char=228	text-1.s2.w13
+14	and	and	X	_	Foreign=Yes	1	flat:foreign	_	start_char=229|end_char=232	text-1.s2.w14
+15	use	user	X	_	Foreign=Yes	1	flat:foreign	_	start_char=233|end_char=236	text-1.s2.w15
+16	in	in	X	_	Foreign=Yes	1	flat:foreign	_	start_char=237|end_char=239	text-1.s2.w16
+17	source	source	X	_	Foreign=Yes	1	flat:foreign	_	start_char=240|end_char=246	text-1.s2.w17
+18	and	and	X	_	Foreign=Yes	1	flat:foreign	_	start_char=247|end_char=250	text-1.s2.w18
+19	binary	binary	X	_	Foreign=Yes	1	flat:foreign	_	start_char=251|end_char=257	text-1.s2.w19
+20	forms	forms	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=258|end_char=263	text-1.s2.w20
+21	,	,	PUNCT	_	_	20	punct	_	start_char=263|end_char=264	text-1.s2.w21
+22	with	with	X	_	Foreign=Yes	1	flat:foreign	_	start_char=265|end_char=269	text-1.s2.w22
+23	or	or	X	_	Foreign=Yes	1	flat:foreign	_	start_char=270|end_char=272	text-1.s2.w23
+24	without	without	X	_	Foreign=Yes	1	flat:foreign	_	start_char=273|end_char=280	text-1.s2.w24
+25	modification	modification	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=281|end_char=293	text-1.s2.w25
+26	,	,	PUNCT	_	_	27	punct	_	start_char=293|end_char=294	text-1.s2.w26
+27	are	are	X	_	Foreign=Yes	1	flat:foreign	_	start_char=295|end_char=298	text-1.s2.w27
+28	permitted	permitted	X	_	Foreign=Yes	1	flat:foreign	_	start_char=299|end_char=308	text-1.s2.w28
+29	provided	provided	X	_	Foreign=Yes	1	flat:foreign	_	start_char=309|end_char=317	text-1.s2.w29
+30	that	that	X	_	Foreign=Yes	1	flat:foreign	_	start_char=318|end_char=322	text-1.s2.w30
+31	the	the	X	_	Foreign=Yes	1	flat:foreign	_	start_char=323|end_char=326	text-1.s2.w31
+32	following	following	X	_	Foreign=Yes	1	flat:foreign	_	start_char=327|end_char=336	text-1.s2.w32
+33	conditions	condition	X	_	Foreign=Yes	1	flat:foreign	_	start_char=337|end_char=347	text-1.s2.w33
+34	are	are	X	_	Foreign=Yes	1	flat:foreign	_	start_char=348|end_char=351	text-1.s2.w34
+35	met	mettre	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=352|end_char=355	text-1.s2.w35
+36	:	:	PUNCT	_	_	34	punct	_	start_char=355|end_char=356	text-1.s2.w36
+37	*	*	PUNCT	_	_	38	punct	_	start_char=357|end_char=358	text-1.s2.w37
+38	Redistributions	Redistributions	X	_	Foreign=Yes	1	flat:foreign	_	start_char=359|end_char=374	text-1.s2.w38
+39	of	of	X	_	Foreign=Yes	1	flat:foreign	_	start_char=375|end_char=377	text-1.s2.w39
+40	source	source	X	_	Foreign=Yes	1	flat:foreign	_	start_char=378|end_char=384	text-1.s2.w40
+41	code	code	X	_	Foreign=Yes	1	flat:foreign	_	start_char=385|end_char=389	text-1.s2.w41
+42	must	must	X	_	Foreign=Yes	1	flat:foreign	_	start_char=390|end_char=394	text-1.s2.w42
+43	retain	retain	X	_	Foreign=Yes	1	flat:foreign	_	start_char=395|end_char=401	text-1.s2.w43
+44	the	the	X	_	Foreign=Yes	1	flat:foreign	_	start_char=402|end_char=405	text-1.s2.w44
+45	above	above	X	_	Foreign=Yes	1	flat:foreign	_	start_char=406|end_char=411	text-1.s2.w45
+46	copyright	copyright	X	_	Foreign=Yes	1	flat:foreign	_	start_char=412|end_char=421	text-1.s2.w46
+47	notice	notice	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=422|end_char=428	text-1.s2.w47
+48	,	,	PUNCT	_	_	49	punct	_	start_char=428|end_char=429	text-1.s2.w48
+49	this	this	X	_	Foreign=Yes	1	flat:foreign	_	start_char=430|end_char=434	text-1.s2.w49
+50	list	list	X	_	Foreign=Yes	1	flat:foreign	_	start_char=435|end_char=439	text-1.s2.w50
+51	of	of	X	_	Foreign=Yes	49	flat:foreign	_	start_char=440|end_char=442	text-1.s2.w51
+52	conditions	condition	X	_	Foreign=Yes	49	flat:foreign	_	start_char=443|end_char=453	text-1.s2.w52
+53	and	and	X	_	Foreign=Yes	49	flat:foreign	_	start_char=454|end_char=457	text-1.s2.w53
+54	the	the	X	_	Foreign=Yes	49	flat:foreign	_	start_char=458|end_char=461	text-1.s2.w54
+55	following	following	X	_	Foreign=Yes	49	flat:foreign	_	start_char=462|end_char=471	text-1.s2.w55
+56	disclaimer	disclaimer	X	_	Foreign=Yes	49	flat:foreign	_	SpaceAfter=No|start_char=472|end_char=482	text-1.s2.w56
+57	.	.	PUNCT	_	_	1	punct	_	start_char=482|end_char=483	text-1.s2.w57
+</s>
+<s id="text-1.s3">
+<!-- sent_id = 3 -->
+<!-- text = * Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. -->
+1	*	*	PUNCT	_	_	2	punct	_	start_char=484|end_char=485	text-1.s3.w1
+2	Redistributions	Redistributions	X	_	Foreign=Yes	0	root	_	start_char=486|end_char=501	text-1.s3.w2
+3	in	in	X	_	Foreign=Yes	2	flat:foreign	_	start_char=502|end_char=504	text-1.s3.w3
+4	binary	binary	X	_	Foreign=Yes	2	flat:foreign	_	start_char=505|end_char=511	text-1.s3.w4
+5	form	form	X	_	Foreign=Yes	2	flat:foreign	_	start_char=512|end_char=516	text-1.s3.w5
+6	must	must	X	_	Foreign=Yes	2	flat:foreign	_	start_char=517|end_char=521	text-1.s3.w6
+7	reproduce	reproduce	X	_	Foreign=Yes	2	flat:foreign	_	start_char=522|end_char=531	text-1.s3.w7
+8	the	the	X	_	Foreign=Yes	2	flat:foreign	_	start_char=532|end_char=535	text-1.s3.w8
+9	above	above	X	_	Foreign=Yes	2	flat:foreign	_	start_char=536|end_char=541	text-1.s3.w9
+10	copyright	copyright	X	_	Foreign=Yes	2	flat:foreign	_	start_char=542|end_char=551	text-1.s3.w10
+11	notice	notice	X	_	Foreign=Yes	2	flat:foreign	_	SpaceAfter=No|start_char=552|end_char=558	text-1.s3.w11
+12	,	,	PUNCT	_	_	11	punct	_	start_char=558|end_char=559	text-1.s3.w12
+13	this	this	X	_	Foreign=Yes	2	flat:foreign	_	start_char=560|end_char=564	text-1.s3.w13
+14	list	list	X	_	Foreign=Yes	2	flat:foreign	_	start_char=565|end_char=569	text-1.s3.w14
+15	of	of	X	_	Foreign=Yes	2	flat:foreign	_	start_char=570|end_char=572	text-1.s3.w15
+16	conditions	condition	X	_	Foreign=Yes	2	flat:foreign	_	start_char=573|end_char=583	text-1.s3.w16
+17	and	and	X	_	Foreign=Yes	2	flat:foreign	_	start_char=584|end_char=587	text-1.s3.w17
+18	the	the	X	_	Foreign=Yes	2	flat:foreign	_	start_char=588|end_char=591	text-1.s3.w18
+19	following	following	X	_	Foreign=Yes	2	flat:foreign	_	start_char=592|end_char=601	text-1.s3.w19
+20	disclaimer	disclaimer	X	_	Foreign=Yes	2	flat:foreign	_	start_char=602|end_char=612	text-1.s3.w20
+21	in	in	X	_	Foreign=Yes	2	flat:foreign	_	start_char=613|end_char=615	text-1.s3.w21
+22	the	the	X	_	Foreign=Yes	2	flat:foreign	_	start_char=616|end_char=619	text-1.s3.w22
+23	documentation	documentation	X	_	Foreign=Yes	2	flat:foreign	_	start_char=620|end_char=633	text-1.s3.w23
+24	and	and	X	_	Foreign=Yes	2	flat:foreign	_	SpaceAfter=No|start_char=634|end_char=637	text-1.s3.w24
+25	/	/	SYM	_	ExtPos=CCONJ	26	cc	_	SpaceAfter=No|start_char=637|end_char=638	text-1.s3.w25
+26	or	or	X	_	Foreign=Yes	2	flat:foreign	_	start_char=638|end_char=640	text-1.s3.w26
+27	other	other	X	_	Foreign=Yes	2	flat:foreign	_	start_char=641|end_char=646	text-1.s3.w27
+28	materials	materials	X	_	Foreign=Yes	26	flat:foreign	_	start_char=647|end_char=656	text-1.s3.w28
+29	provided	provided	X	_	Foreign=Yes	26	flat:foreign	_	start_char=657|end_char=665	text-1.s3.w29
+30	with	with	X	_	Foreign=Yes	26	flat:foreign	_	start_char=666|end_char=670	text-1.s3.w30
+31	the	the	X	_	Foreign=Yes	2	flat:foreign	_	start_char=671|end_char=674	text-1.s3.w31
+32	distribution	distribution	X	_	Foreign=Yes	2	flat:foreign	_	SpaceAfter=No|start_char=675|end_char=687	text-1.s3.w32
+33	.	.	PUNCT	_	_	2	punct	_	start_char=687|end_char=688	text-1.s3.w33
+</s>
+<s id="text-1.s4">
+<!-- sent_id = 4 -->
+<!-- text = This software is provided by the copyright holders and contributors "as is" and any express or implied warranties, including, but not limited to, the implied warranties of merchantability and fitness for a particular purpose are disclaimed. -->
+1	This	This	X	_	Foreign=Yes	0	root	_	start_char=689|end_char=693	text-1.s4.w1
+2	software	software	X	_	Foreign=Yes	1	flat:foreign	_	start_char=694|end_char=702	text-1.s4.w2
+3	is	is	X	_	Foreign=Yes	1	flat:foreign	_	start_char=703|end_char=705	text-1.s4.w3
+4	provided	provided	X	_	Foreign=Yes	1	flat:foreign	_	start_char=706|end_char=714	text-1.s4.w4
+5	by	by	X	_	Foreign=Yes	1	flat:foreign	_	start_char=715|end_char=717	text-1.s4.w5
+6	the	the	X	_	Foreign=Yes	1	flat:foreign	_	start_char=718|end_char=721	text-1.s4.w6
+7	copyright	copyright	X	_	Foreign=Yes	1	flat:foreign	_	start_char=722|end_char=731	text-1.s4.w7
+8	holders	holders	X	_	Foreign=Yes	1	flat:foreign	_	start_char=732|end_char=739	text-1.s4.w8
+9	and	and	X	_	Foreign=Yes	1	flat:foreign	_	start_char=740|end_char=743	text-1.s4.w9
+10	contributors	contributors	X	_	Foreign=Yes	1	flat:foreign	_	start_char=744|end_char=756	text-1.s4.w10
+11	"	"	PUNCT	_	_	12	punct	_	SpaceAfter=No|start_char=757|end_char=758	text-1.s4.w11
+12	as	avoir	X	_	Foreign=Yes	1	flat:foreign	_	start_char=758|end_char=760	text-1.s4.w12
+13	is	is	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=761|end_char=763	text-1.s4.w13
+14	"	"	PUNCT	_	_	12	punct	_	start_char=763|end_char=764	text-1.s4.w14
+15	and	and	X	_	Foreign=Yes	1	flat:foreign	_	start_char=765|end_char=768	text-1.s4.w15
+16	any	any	X	_	Foreign=Yes	1	flat:foreign	_	start_char=769|end_char=772	text-1.s4.w16
+17	express	express	X	_	Foreign=Yes	1	flat:foreign	_	start_char=773|end_char=780	text-1.s4.w17
+18	or	or	X	_	Foreign=Yes	1	flat:foreign	_	start_char=781|end_char=783	text-1.s4.w18
+19	implied	implied	X	_	Foreign=Yes	1	flat:foreign	_	start_char=784|end_char=791	text-1.s4.w19
+20	warranties	warranties	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=792|end_char=802	text-1.s4.w20
+21	,	,	PUNCT	_	_	20	punct	_	start_char=802|end_char=803	text-1.s4.w21
+22	including	including	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=804|end_char=813	text-1.s4.w22
+23	,	,	PUNCT	_	_	22	punct	_	start_char=813|end_char=814	text-1.s4.w23
+24	but	but	X	_	Foreign=Yes	1	flat:foreign	_	start_char=815|end_char=818	text-1.s4.w24
+25	not	not	X	_	Foreign=Yes	1	flat:foreign	_	start_char=819|end_char=822	text-1.s4.w25
+26	limited	limited	X	_	Foreign=Yes	1	flat:foreign	_	start_char=823|end_char=830	text-1.s4.w26
+27	to	to	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=831|end_char=833	text-1.s4.w27
+28	,	,	PUNCT	_	_	29	punct	_	start_char=833|end_char=834	text-1.s4.w28
+29	the	the	X	_	Foreign=Yes	1	flat:foreign	_	start_char=835|end_char=838	text-1.s4.w29
+30	implied	implied	X	_	Foreign=Yes	1	flat:foreign	_	start_char=839|end_char=846	text-1.s4.w30
+31	warranties	warranties	X	_	Foreign=Yes	1	flat:foreign	_	start_char=847|end_char=857	text-1.s4.w31
+32	of	of	X	_	Foreign=Yes	1	flat:foreign	_	start_char=858|end_char=860	text-1.s4.w32
+33	merchantability	merchantability	X	_	Foreign=Yes	1	flat:foreign	_	start_char=861|end_char=876	text-1.s4.w33
+34	and	and	X	_	Foreign=Yes	1	flat:foreign	_	start_char=877|end_char=880	text-1.s4.w34
+35	fitness	fitness	X	_	Foreign=Yes	1	flat:foreign	_	start_char=881|end_char=888	text-1.s4.w35
+36	for	for	X	_	Foreign=Yes	1	flat:foreign	_	start_char=889|end_char=892	text-1.s4.w36
+37	a	a	X	_	Foreign=Yes	1	flat:foreign	_	start_char=893|end_char=894	text-1.s4.w37
+38	particular	particular	X	_	Foreign=Yes	1	flat:foreign	_	start_char=895|end_char=905	text-1.s4.w38
+39	purpose	purpose	X	_	Foreign=Yes	1	flat:foreign	_	start_char=906|end_char=913	text-1.s4.w39
+40	are	are	X	_	Foreign=Yes	1	flat:foreign	_	start_char=914|end_char=917	text-1.s4.w40
+41	disclaimed	disclaimed	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=918|end_char=928	text-1.s4.w41
+42	.	.	PUNCT	_	_	1	punct	_	start_char=928|end_char=929	text-1.s4.w42
+</s>
+<s id="text-1.s5">
+<!-- sent_id = 5 -->
+<!-- text = In no event shall the copyright holder or contributors be liable for any direct, indirect, incidental, special, exemplary, or consequential damages (including, but not limited to, procurement of substitute goods or services; -->
+1	In	In	X	_	Foreign=Yes	0	root	_	start_char=930|end_char=932	text-1.s5.w1
+2	no	no	X	_	Foreign=Yes	1	flat:foreign	_	start_char=933|end_char=935	text-1.s5.w2
+3	event	event	X	_	Foreign=Yes	1	flat:foreign	_	start_char=936|end_char=941	text-1.s5.w3
+4	shall	shall	X	_	Foreign=Yes	1	flat:foreign	_	start_char=942|end_char=947	text-1.s5.w4
+5	the	the	X	_	Foreign=Yes	1	flat:foreign	_	start_char=948|end_char=951	text-1.s5.w5
+6	copyright	copyright	X	_	Foreign=Yes	1	flat:foreign	_	start_char=952|end_char=961	text-1.s5.w6
+7	holder	holder	X	_	Foreign=Yes	1	flat:foreign	_	start_char=962|end_char=968	text-1.s5.w7
+8	or	or	X	_	Foreign=Yes	1	flat:foreign	_	start_char=969|end_char=971	text-1.s5.w8
+9	contributors	contributors	X	_	Foreign=Yes	1	flat:foreign	_	start_char=972|end_char=984	text-1.s5.w9
+10	be	be	X	_	Foreign=Yes	1	flat:foreign	_	start_char=985|end_char=987	text-1.s5.w10
+11	liable	liable	X	_	Foreign=Yes	1	flat:foreign	_	start_char=988|end_char=994	text-1.s5.w11
+12	for	for	X	_	Foreign=Yes	1	flat:foreign	_	start_char=995|end_char=998	text-1.s5.w12
+13	any	any	X	_	Foreign=Yes	1	flat:foreign	_	start_char=999|end_char=1002	text-1.s5.w13
+14	direct	direct	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1003|end_char=1009	text-1.s5.w14
+15	,	,	PUNCT	_	_	14	punct	_	start_char=1009|end_char=1010	text-1.s5.w15
+16	indirect	indirect	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1011|end_char=1019	text-1.s5.w16
+17	,	,	PUNCT	_	_	16	punct	_	start_char=1019|end_char=1020	text-1.s5.w17
+18	incidental	incidental	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1021|end_char=1031	text-1.s5.w18
+19	,	,	PUNCT	_	_	18	punct	_	start_char=1031|end_char=1032	text-1.s5.w19
+20	special	special	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1033|end_char=1040	text-1.s5.w20
+21	,	,	PUNCT	_	_	20	punct	_	start_char=1040|end_char=1041	text-1.s5.w21
+22	exemplary	exemplary	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1042|end_char=1051	text-1.s5.w22
+23	,	,	PUNCT	_	_	22	punct	_	start_char=1051|end_char=1052	text-1.s5.w23
+24	or	or	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1053|end_char=1055	text-1.s5.w24
+25	consequential	consequential	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1056|end_char=1069	text-1.s5.w25
+26	damages	damages	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1070|end_char=1077	text-1.s5.w26
+27	(	(	PUNCT	_	_	28	punct	_	SpaceAfter=No|start_char=1078|end_char=1079	text-1.s5.w27
+28	including	including	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1079|end_char=1088	text-1.s5.w28
+29	,	,	PUNCT	_	_	28	flat:foreign	_	start_char=1088|end_char=1089	text-1.s5.w29
+30	but	but	X	_	Foreign=Yes	28	flat:foreign	_	start_char=1090|end_char=1093	text-1.s5.w30
+31	not	not	X	_	Foreign=Yes	28	flat:foreign	_	start_char=1094|end_char=1097	text-1.s5.w31
+32	limited	limited	X	_	Foreign=Yes	28	flat:foreign	_	start_char=1098|end_char=1105	text-1.s5.w32
+33	to	to	X	_	Foreign=Yes	28	flat:foreign	_	SpaceAfter=No|start_char=1106|end_char=1108	text-1.s5.w33
+34	,	,	PUNCT	_	_	35	punct	_	start_char=1108|end_char=1109	text-1.s5.w34
+35	procurement	procurement	X	_	Foreign=Yes	28	flat:foreign	_	start_char=1110|end_char=1121	text-1.s5.w35
+36	of	of	X	_	Foreign=Yes	28	flat:foreign	_	start_char=1122|end_char=1124	text-1.s5.w36
+37	substitute	substitute	X	_	Foreign=Yes	28	flat:foreign	_	start_char=1125|end_char=1135	text-1.s5.w37
+38	goods	goods	X	_	Foreign=Yes	28	flat:foreign	_	start_char=1136|end_char=1141	text-1.s5.w38
+39	or	or	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1142|end_char=1144	text-1.s5.w39
+40	services	service	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1145|end_char=1153	text-1.s5.w40
+41	;	;	PUNCT	_	_	1	punct	_	start_char=1153|end_char=1154	text-1.s5.w41
+</s>
+<s id="text-1.s6">
+<!-- sent_id = 6 -->
+<!-- text = loss of use, data, or profits; -->
+1	loss	loss	X	_	Foreign=Yes	0	root	_	start_char=1155|end_char=1159	text-1.s6.w1
+2	of	of	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1160|end_char=1162	text-1.s6.w2
+3	use	user	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1163|end_char=1166	text-1.s6.w3
+4	,	,	PUNCT	_	_	5	punct	_	start_char=1166|end_char=1167	text-1.s6.w4
+5	data	data	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1168|end_char=1172	text-1.s6.w5
+6	,	,	PUNCT	_	_	7	punct	_	start_char=1172|end_char=1173	text-1.s6.w6
+7	or	or	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1174|end_char=1176	text-1.s6.w7
+8	profits	profit	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1177|end_char=1184	text-1.s6.w8
+9	;	;	PUNCT	_	_	1	punct	_	start_char=1184|end_char=1185	text-1.s6.w9
+</s>
+<s id="text-1.s7">
+<!-- sent_id = 7 -->
+<!-- text = or business interruption) however caused and on any theory of liability, whether in contract, strict liability, or tort (including negligence or otherwise) arising in any way out of the use of this software, even if advised of the possibility of such damage. -->
+1	or	or	X	_	Foreign=Yes	0	root	_	start_char=1186|end_char=1188	text-1.s7.w1
+2	business	business	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1189|end_char=1197	text-1.s7.w2
+3	interruption	interruption	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1198|end_char=1210	text-1.s7.w3
+4	)	)	PUNCT	_	_	1	punct	_	start_char=1210|end_char=1211	text-1.s7.w4
+5	however	however	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1212|end_char=1219	text-1.s7.w5
+6	caused	caused	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1220|end_char=1226	text-1.s7.w6
+7	and	and	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1227|end_char=1230	text-1.s7.w7
+8	on	on	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1231|end_char=1233	text-1.s7.w8
+9	any	any	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1234|end_char=1237	text-1.s7.w9
+10	theory	theory	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1238|end_char=1244	text-1.s7.w10
+11	of	of	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1245|end_char=1247	text-1.s7.w11
+12	liability	liability	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1248|end_char=1257	text-1.s7.w12
+13	,	,	PUNCT	_	_	12	punct	_	start_char=1257|end_char=1258	text-1.s7.w13
+14	whether	whether	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1259|end_char=1266	text-1.s7.w14
+15	in	in	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1267|end_char=1269	text-1.s7.w15
+16	contract	contract	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1270|end_char=1278	text-1.s7.w16
+17	,	,	PUNCT	_	_	14	punct	_	start_char=1278|end_char=1279	text-1.s7.w17
+18	strict	strict	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1280|end_char=1286	text-1.s7.w18
+19	liability	liability	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1287|end_char=1296	text-1.s7.w19
+20	,	,	PUNCT	_	_	24	flat:foreign	_	start_char=1296|end_char=1297	text-1.s7.w20
+21	or	or	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1298|end_char=1300	text-1.s7.w21
+22	tort	tort	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1301|end_char=1305	text-1.s7.w22
+23	(	(	PUNCT	_	_	24	punct	_	SpaceAfter=No|start_char=1306|end_char=1307	text-1.s7.w23
+24	including	including	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1307|end_char=1316	text-1.s7.w24
+25	negligence	negligence	X	_	Foreign=Yes	24	flat:foreign	_	start_char=1317|end_char=1327	text-1.s7.w25
+26	or	or	X	_	Foreign=Yes	24	flat:foreign	_	start_char=1328|end_char=1330	text-1.s7.w26
+27	otherwise	otherwise	X	_	Foreign=Yes	24	flat:foreign	_	SpaceAfter=No|start_char=1331|end_char=1340	text-1.s7.w27
+28	)	)	PUNCT	_	_	24	punct	_	start_char=1340|end_char=1341	text-1.s7.w28
+29	arising	arising	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1342|end_char=1349	text-1.s7.w29
+30	in	in	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1350|end_char=1352	text-1.s7.w30
+31	any	any	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1353|end_char=1356	text-1.s7.w31
+32	way	way	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1357|end_char=1360	text-1.s7.w32
+33	out	out	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1361|end_char=1364	text-1.s7.w33
+34	of	of	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1365|end_char=1367	text-1.s7.w34
+35	the	the	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1368|end_char=1371	text-1.s7.w35
+36	use	user	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1372|end_char=1375	text-1.s7.w36
+37	of	of	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1376|end_char=1378	text-1.s7.w37
+38	this	this	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1379|end_char=1383	text-1.s7.w38
+39	software	software	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1384|end_char=1392	text-1.s7.w39
+40	,	,	PUNCT	_	_	41	punct	_	start_char=1392|end_char=1393	text-1.s7.w40
+41	even	even	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1394|end_char=1398	text-1.s7.w41
+42	if	if	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1399|end_char=1401	text-1.s7.w42
+43	advised	advised	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1402|end_char=1409	text-1.s7.w43
+44	of	of	X	_	Foreign=Yes	41	flat:foreign	_	start_char=1410|end_char=1412	text-1.s7.w44
+45	the	the	X	_	Foreign=Yes	41	flat:foreign	_	start_char=1413|end_char=1416	text-1.s7.w45
+46	possibility	possibility	X	_	Foreign=Yes	41	flat:foreign	_	start_char=1417|end_char=1428	text-1.s7.w46
+47	of	of	X	_	Foreign=Yes	41	flat:foreign	_	start_char=1429|end_char=1431	text-1.s7.w47
+48	such	such	X	_	Foreign=Yes	41	flat:foreign	_	start_char=1432|end_char=1436	text-1.s7.w48
+49	damage	damage	X	_	Foreign=Yes	41	flat:foreign	_	SpaceAfter=No|start_char=1437|end_char=1443	text-1.s7.w49
+50	.	.	PUNCT	_	_	1	punct	_	SpacesAfter=\n|start_char=1443|end_char=1444	text-1.s7.w50
+</s>
+<s id="text-1.s8">
+<!-- sent_id = 8 -->
+<!-- text = Author: See AUTHORS Copyright: 2013, TEI Consortium false false " " "," [ ]/ " -->
+1	Author	Author	X	_	Foreign=Yes	0	root	_	SpaceAfter=No|start_char=1445|end_char=1451	text-1.s8.w1
+2	:	:	PUNCT	_	_	3	punct	_	start_char=1451|end_char=1452	text-1.s8.w2
+3	See	See	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1453|end_char=1456	text-1.s8.w3
+4	AUTHORS	AutVors	X	_	Foreign=Yes	1	flat:foreign	_	SpacesAfter=\n|start_char=1457|end_char=1464	text-1.s8.w4
+5	Copyright	Copyright	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No|start_char=1465|end_char=1474	text-1.s8.w5
+6	:	:	PUNCT	_	_	7	punct	_	start_char=1474|end_char=1475	text-1.s8.w6
+7	2013	2013	NUM	_	NumType=Card	1	nmod	_	SpaceAfter=No|start_char=1476|end_char=1480	text-1.s8.w7
+8	,	,	PUNCT	_	_	9	punct	_	start_char=1480|end_char=1481	text-1.s8.w8
+9	TEI	TEI	X	_	Foreign=Yes	1	flat:foreign	_	start_char=1482|end_char=1485	text-1.s8.w9
+10	Consortium	Consortium	X	_	Foreign=Yes	9	flat:foreign	_	SpacesAfter=\n|start_char=1486|end_char=1496	text-1.s8.w10
+11	false	false	X	_	Foreign=Yes	9	flat:foreign	_	SpacesAfter=\n|start_char=1497|end_char=1502	text-1.s8.w11
+12	false	false	X	_	Foreign=Yes	9	flat:foreign	_	SpacesAfter=\n|start_char=1503|end_char=1508	text-1.s8.w12
+13	"	"	PUNCT	_	_	9	punct	_	SpacesAfter=\n|start_char=1509|end_char=1510	text-1.s8.w13
+14	"	"	PUNCT	_	_	1	punct	_	SpacesAfter=\n|start_char=1511|end_char=1512	text-1.s8.w14
+15	"	"	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=1513|end_char=1514	text-1.s8.w15
+16	,	,	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=1514|end_char=1515	text-1.s8.w16
+17	"	"	PUNCT	_	_	1	punct	_	SpacesAfter=\n|start_char=1515|end_char=1516	text-1.s8.w17
+18	[	[	PUNCT	_	_	1	punct	_	SpacesAfter=\n|start_char=1517|end_char=1518	text-1.s8.w18
+19	]	]	PUNCT	_	_	20	punct	_	SpaceAfter=No|start_char=1519|end_char=1520	text-1.s8.w19
+20	/	/	SYM	_	_	1	flat:foreign	_	SpacesAfter=\n|start_char=1520|end_char=1521	text-1.s8.w20
+21	"	"	PUNCT	_	_	1	punct	_	SpacesAfter=\n|start_char=1522|end_char=1523	text-1.s8.w21
+</s>
+</text>
+</corpus>

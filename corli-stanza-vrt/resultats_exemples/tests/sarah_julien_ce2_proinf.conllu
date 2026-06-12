@@ -1,0 +1,964 @@
+# sent_id = [spk316] <au0>
+# text = [=!b /begin/N] [=!mic /begin/N] d'accord ?
+1	[	[	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[spk316]
+2	=!b	=!b	SYM	_	ExtPos=PROPN	0	root	_	start_char=1|end_char=4	none	none	[spk316]
+3	/	/	SYM	_	_	4	cc	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[spk316]
+4	begin	begin	X	_	Foreign=Yes	2	nmod	_	SpaceAfter=No|start_char=6|end_char=11	none	none	[spk316]
+5	/N	/N	SYM	_	_	2	nmod	_	SpaceAfter=No|start_char=11|end_char=13	none	none	[spk316]
+6	]	]	PUNCT	_	_	2	punct	_	start_char=13|end_char=14	none	none	[spk316]
+7	[	[	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=15|end_char=16	none	none	[spk316]
+8	=!mic	=!mic	SYM	_	ExtPos=NOUN	2	nmod	_	start_char=16|end_char=21	none	none	[spk316]
+9	/	/	SYM	_	ExtPos=CCONJ	10	cc	_	SpaceAfter=No|start_char=22|end_char=23	none	none	[spk316]
+10	begin	begin	X	_	Foreign=Yes	8	conj	_	SpaceAfter=No|start_char=23|end_char=28	none	none	[spk316]
+11	/N	/N	SYM	_	ExtPos=NOUN	8	flat:foreign	_	SpaceAfter=No|start_char=28|end_char=30	none	none	[spk316]
+12	]	]	PUNCT	_	_	8	punct	_	start_char=30|end_char=31	none	none	[spk316]
+13	d'	de	ADP	_	ExtPos=ADP	2	parataxis	_	SpaceAfter=No|start_char=32|end_char=34	none	none	[spk316]
+14	accord	accord	NOUN	_	Gender=Masc|Number=Sing	13	fixed	_	start_char=34|end_char=40	none	none	[spk316]
+15	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=41|end_char=42	none	none	[spk316]
+
+# sent_id = [spk317] <au1>
+# text = hum hum
+1	hum	hum	INTJ	_	_	0	root	_	start_char=0|end_char=3	none	none	[spk317]
+2	hum	hum	INTJ	_	_	1	fixed	_	SpaceAfter=No|start_char=4|end_char=7	none	none	[spk317]
+
+# sent_id = [spk316] <au2>
+# text = alors comment s'appelle
+1	alors	alors	ADV	_	_	4	advmod	_	start_char=0|end_char=5	none	none	[spk316]
+2	comment	comment	ADV	_	PronType=Int	4	advmod	_	start_char=6|end_char=13	none	none	[spk316]
+3	s'	soi	PRON	_	Person=3|PronType=Prs	4	expl:pv	_	SpaceAfter=No|start_char=14|end_char=16	none	none	[spk316]
+4	appelle	appeler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=16|end_char=23	none	none	[spk316]
+
+# sent_id = [spk316] <au2>
+# text = la petite [=!ptit /previous/PHO] fille
+1	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	start_char=0|end_char=2	none	none	[spk316]
+2	petite	petit	ADJ	_	Gender=Fem|Number=Sing	4	amod	_	start_char=3|end_char=9	none	none	[spk316]
+3	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=10|end_char=11	none	none	[spk316]
+4	=!ptit	=!ptit	X	_	_	0	root	_	start_char=11|end_char=17	none	none	[spk316]
+5	/	/	SYM	_	ExtPos=CCONJ	6	cc	_	SpaceAfter=No|start_char=18|end_char=19	none	none	[spk316]
+6	previous	previous	X	_	_	4	conj	_	SpaceAfter=No|start_char=19|end_char=27	none	none	[spk316]
+7	/	/	SYM	_	ExtPos=CCONJ	8	cc	_	SpaceAfter=No|start_char=27|end_char=28	none	none	[spk316]
+8	PHO	PHO	PROPN	_	_	4	conj	_	SpaceAfter=No|start_char=28|end_char=31	none	none	[spk316]
+9	]	]	PUNCT	_	_	4	punct	_	start_char=31|end_char=32	none	none	[spk316]
+10	fille	fille	NOUN	_	Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No|start_char=33|end_char=38	none	none	[spk316]
+
+# sent_id = [spk316] <au2>
+# text = qui parle ?
+1	qui	qui	PRON	_	PronType=Rel	2	nsubj	_	start_char=0|end_char=3	none	none	[spk316]
+2	parle	parler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=4|end_char=9	none	none	[spk316]
+3	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=10|end_char=11	none	none	[spk316]
+
+# sent_id = [spk317] <au3>
+# text = Elfie < Elfie
+1	Elfie	Elfie	PROPN	_	_	0	root	_	start_char=0|end_char=5	none	none	[spk317]
+2	<	<	SYM	_	ExtPos=ADP	3	cc	_	start_char=6|end_char=7	none	none	[spk317]
+3	Elfie	Elfie	PROPN	_	_	1	conj	_	SpaceAfter=No|start_char=8|end_char=13	none	none	[spk317]
+
+# sent_id = [spk318] <au4>
+# text = Elfie >
+1	Elfie	Elfie	PROPN	_	_	0	root	_	start_char=0|end_char=5	none	none	[spk318]
+2	>	>	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=6|end_char=7	none	none	[spk318]
+
+# sent_id = [spk316] <au5>
+# text = super bon [=!i /instantaneous/N] et alors
+1	super	super	ADJ	_	_	0	root	_	start_char=0|end_char=5	none	none	[spk316]
+2	bon	bon	INTJ	_	_	4	discourse	_	start_char=6|end_char=9	none	none	[spk316]
+3	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=10|end_char=11	none	none	[spk316]
+4	=!i	=!i	SYM	_	ExtPos=PROPN	1	parataxis	_	start_char=11|end_char=14	none	none	[spk316]
+5	/	/	SYM	_	ExtPos=CCONJ	6	cc	_	SpaceAfter=No|start_char=15|end_char=16	none	none	[spk316]
+6	instantaneous	instantaneous	X	_	_	4	conj	_	SpaceAfter=No|start_char=16|end_char=29	none	none	[spk316]
+7	/	/	SYM	_	ExtPos=CCONJ	8	cc	_	SpaceAfter=No|start_char=29|end_char=30	none	none	[spk316]
+8	N	N	SYM	_	ExtPos=PROPN	4	conj	_	SpaceAfter=No|start_char=30|end_char=31	none	none	[spk316]
+9	]	]	PUNCT	_	_	4	punct	_	start_char=31|end_char=32	none	none	[spk316]
+10	et	et	CCONJ	_	_	11	cc	_	start_char=33|end_char=35	none	none	[spk316]
+11	alors	alors	ADV	_	_	4	conj	_	SpaceAfter=No|start_char=36|end_char=41	none	none	[spk316]
+
+# sent_id = [spk316] <au5>
+# text = qu'est-ce qu'elle [=!skEl /previous/PHO] raconte
+1	qu'	que	PRON	_	PronType=Int	0	root	_	SpaceAfter=No|start_char=0|end_char=3	none	none	[spk316]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	SpaceAfter=No|start_char=3|end_char=6	none	none	[spk316]
+3	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	1	expl:subj	_	start_char=6|end_char=9	none	none	[spk316]
+4	qu'	que	SCONJ	_	_	7	mark	_	SpaceAfter=No|start_char=10|end_char=13	none	none	[spk316]
+5	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	start_char=13|end_char=17	none	none	[spk316]
+6	[	[	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=18|end_char=19	none	none	[spk316]
+7	=!skEl	=!skEl	X	_	_	5	appos	_	start_char=19|end_char=25	none	none	[spk316]
+8	/	/	SYM	_	ExtPos=CCONJ	9	cc	_	SpaceAfter=No|start_char=26|end_char=27	none	none	[spk316]
+9	previous	previous	X	_	_	7	conj	_	SpaceAfter=No|start_char=27|end_char=35	none	none	[spk316]
+10	/	/	SYM	_	ExtPos=CCONJ	11	cc	_	SpaceAfter=No|start_char=35|end_char=36	none	none	[spk316]
+11	PHO	PHO	PROPN	_	_	7	conj	_	SpaceAfter=No|start_char=36|end_char=39	none	none	[spk316]
+12	]	]	PUNCT	_	_	7	punct	_	start_char=39|end_char=40	none	none	[spk316]
+13	raconte	raconter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	advcl:cleft	_	SpaceAfter=No|start_char=41|end_char=48	none	none	[spk316]
+
+# sent_id = [spk316] <au5>
+# text = dans cette première partie ? [=!mic /end/N]
+1	dans	dans	ADP	_	_	4	case	_	start_char=0|end_char=4	none	none	[spk316]
+2	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	4	det	_	start_char=5|end_char=10	none	none	[spk316]
+3	première	premier	ADJ	_	Gender=Fem|Number=Sing	4	amod	_	start_char=11|end_char=19	none	none	[spk316]
+4	partie	partie	NOUN	_	Gender=Fem|Number=Sing	0	root	_	start_char=20|end_char=26	none	none	[spk316]
+5	?	?	PUNCT	_	_	4	punct	_	start_char=27|end_char=28	none	none	[spk316]
+
+# sent_id = [spk317] <au6>
+# text = et ben < elle veut
+1	et	et	CCONJ	_	_	5	cc	_	start_char=0|end_char=2	none	none	[spk317]
+2	ben	ben	INTJ	_	_	5	discourse	_	start_char=3|end_char=6	none	none	[spk317]
+3	<	<	SYM	_	ExtPos=VERB	5	cc	_	start_char=7|end_char=8	none	none	[spk317]
+4	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=9|end_char=13	none	none	[spk317]
+5	veut	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=14|end_char=18	none	none	[spk317]
+
+# sent_id = [spk318] <au7>
+# text = elle veut > elle veut pas euh donner son nom
+1	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=0|end_char=4	none	none	[spk318]
+2	veut	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	reparandum	_	start_char=5|end_char=9	none	none	[spk318]
+3	>	>	PUNCT	_	_	2	punct	_	start_char=10|end_char=11	none	none	[spk318]
+4	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=12|end_char=16	none	none	[spk318]
+5	veut	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=17|end_char=21	none	none	[spk318]
+6	pas	pas	ADV	_	Polarity=Neg	5	advmod	_	start_char=22|end_char=25	none	none	[spk318]
+7	euh	euh	INTJ	_	_	8	discourse	_	start_char=26|end_char=29	none	none	[spk318]
+8	donner	donner	VERB	_	VerbForm=Inf	5	xcomp	_	start_char=30|end_char=36	none	none	[spk318]
+9	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	10	det	_	start_char=37|end_char=40	none	none	[spk318]
+10	nom	nom	NOUN	_	Gender=Masc|Number=Sing	8	obj	_	SpaceAfter=No|start_char=41|end_char=44	none	none	[spk318]
+
+# sent_id = [spk316] <au8>
+# text = oui
+1	oui	oui	INTJ	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=3	none	none	[spk316]
+
+# sent_id = [spk318] <au9>
+# text = et elle aussi
+1	et	et	CCONJ	_	_	2	cc	_	start_char=0|end_char=2	none	none	[spk318]
+2	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	0	root	_	start_char=3|end_char=7	none	none	[spk318]
+3	aussi	aussi	ADV	_	_	2	advmod	_	SpaceAfter=No|start_char=8|end_char=13	none	none	[spk318]
+
+# sent_id = [spk318] <au9>
+# text = et après elle pense que
+1	et	et	CCONJ	_	_	4	cc	_	start_char=0|end_char=2	none	none	[spk318]
+2	après	après	ADV	_	_	4	advmod	_	start_char=3|end_char=8	none	none	[spk318]
+3	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=9|end_char=13	none	none	[spk318]
+4	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=14|end_char=19	none	none	[spk318]
+5	que	que	SCONJ	_	_	4	ccomp	_	SpaceAfter=No|start_char=20|end_char=23	none	none	[spk318]
+
+# sent_id = [spk318] <au9>
+# text = que si elle
+1	que	que	SCONJ	_	_	3	case	_	start_char=0|end_char=3	none	none	[spk318]
+2	si	si	SCONJ	_	_	3	case	_	start_char=4|end_char=6	none	none	[spk318]
+3	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	0	root	_	SpaceAfter=No|start_char=7|end_char=11	none	none	[spk318]
+
+# sent_id = [spk318] <au9>
+# text = si moi je donne m-
+1	si	si	SCONJ	_	_	4	mark	_	start_char=0|end_char=2	none	none	[spk318]
+2	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	4	dislocated	_	start_char=3|end_char=6	none	none	[spk318]
+3	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=7|end_char=9	none	none	[spk318]
+4	donne	donner	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=10|end_char=15	none	none	[spk318]
+5	m-	m-	NOUN	_	Number=Sing	4	obj	_	SpaceAfter=No|start_char=16|end_char=18	none	none	[spk318]
+
+# sent_id = [spk318] <au9>
+# text = si *** [=!kaRiv /previous/PHO]
+1	si	si	SCONJ	_	_	2	case	_	start_char=0|end_char=2	none	none	[spk318]
+2	***	***	SYM	_	ExtPos=ADV	0	root	_	start_char=3|end_char=6	none	none	[spk318]
+3	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=7|end_char=8	none	none	[spk318]
+4	=!kaRiv	=!kaRiv	NOUN	_	_	2	appos	_	start_char=8|end_char=15	none	none	[spk318]
+5	/	/	SYM	_	_	6	cc	_	SpaceAfter=No|start_char=16|end_char=17	none	none	[spk318]
+6	previous	previous	X	_	_	4	conj	_	SpaceAfter=No|start_char=17|end_char=25	none	none	[spk318]
+7	/	/	SYM	_	_	8	cc	_	SpaceAfter=No|start_char=25|end_char=26	none	none	[spk318]
+8	PHO	PHO	NOUN	_	_	4	conj	_	SpaceAfter=No|start_char=26|end_char=29	none	none	[spk318]
+9	]	]	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=29|end_char=30	none	none	[spk318]
+
+# sent_id = [spk318] <au9>
+# text = par exemple moi je donne mon nom
+1	par	par	ADP	_	_	2	case	_	start_char=0|end_char=3	none	none	[spk318]
+2	exemple	exemple	NOUN	_	Gender=Masc|Number=Sing	5	obl:mod	_	start_char=4|end_char=11	none	none	[spk318]
+3	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	5	dislocated	_	start_char=12|end_char=15	none	none	[spk318]
+4	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=16|end_char=18	none	none	[spk318]
+5	donne	donner	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=19|end_char=24	none	none	[spk318]
+6	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	7	det	_	start_char=25|end_char=28	none	none	[spk318]
+7	nom	nom	NOUN	_	Gender=Masc|Number=Sing	5	obj	_	SpaceAfter=No|start_char=29|end_char=32	none	none	[spk318]
+
+# sent_id = [spk318] <au9>
+# text = et que [=!mic /instantaneous/N] si moi je donne mon nom
+1	et	et	CCONJ	_	_	4	cc	_	start_char=0|end_char=2	none	none	[spk318]
+2	que	que	SCONJ	_	_	4	mark	_	start_char=3|end_char=6	none	none	[spk318]
+3	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=7|end_char=8	none	none	[spk318]
+4	=!mic	=!mic	X	_	_	0	root	_	start_char=8|end_char=13	none	none	[spk318]
+5	/	/	SYM	_	ExtPos=CCONJ	6	cc	_	SpaceAfter=No|start_char=14|end_char=15	none	none	[spk318]
+6	instantaneous	instantaneous	X	_	_	4	conj	_	SpaceAfter=No|start_char=15|end_char=28	none	none	[spk318]
+7	/	/	SYM	_	ExtPos=CCONJ	8	cc	_	SpaceAfter=No|start_char=28|end_char=29	none	none	[spk318]
+8	N	N	NOUN	_	Number=Sing	4	conj	_	SpaceAfter=No|start_char=29|end_char=30	none	none	[spk318]
+9	]	]	PUNCT	_	_	4	punct	_	start_char=30|end_char=31	none	none	[spk318]
+10	si	si	SCONJ	_	_	13	mark	_	start_char=32|end_char=34	none	none	[spk318]
+11	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	13	dislocated	_	start_char=35|end_char=38	none	none	[spk318]
+12	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	start_char=39|end_char=41	none	none	[spk318]
+13	donne	donner	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	acl	_	start_char=42|end_char=47	none	none	[spk318]
+14	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	15	det	_	start_char=48|end_char=51	none	none	[spk318]
+15	nom	nom	NOUN	_	Gender=Masc|Number=Sing	13	obj	_	SpaceAfter=No|start_char=52|end_char=55	none	none	[spk318]
+
+# sent_id = [spk318] <au9>
+# text = peut-être [=!tEt /previous/PHO] que elle elle va #
+1	peut-être	peut-être	ADV	_	_	3	advmod	_	start_char=0|end_char=9	none	none	[spk318]
+2	[	[	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=10|end_char=11	none	none	[spk318]
+3	=!tEt	=!tEt	SYM	_	ExtPos=PROPN	0	root	_	start_char=11|end_char=16	none	none	[spk318]
+4	/	/	SYM	_	ExtPos=CCONJ	5	cc	_	SpaceAfter=No|start_char=17|end_char=18	none	none	[spk318]
+5	previous	previous	X	_	Foreign=Yes	3	conj	_	SpaceAfter=No|start_char=18|end_char=26	none	none	[spk318]
+6	/	/	SYM	_	ExtPos=CCONJ	7	cc	_	SpaceAfter=No|start_char=26|end_char=27	none	none	[spk318]
+7	PHO	PHO	PROPN	_	_	3	conj	_	SpaceAfter=No|start_char=27|end_char=30	none	none	[spk318]
+8	]	]	PUNCT	_	_	3	punct	_	start_char=30|end_char=31	none	none	[spk318]
+9	que	que	SCONJ	_	_	12	mark	_	start_char=32|end_char=35	none	none	[spk318]
+10	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	start_char=36|end_char=40	none	none	[spk318]
+11	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	start_char=41|end_char=45	none	none	[spk318]
+12	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	start_char=46|end_char=48	none	none	[spk318]
+13	#	#	SYM	_	ExtPos=VERB	12	obj	_	SpaceAfter=No|start_char=49|end_char=50	none	none	[spk318]
+
+# sent_id = [spk318] <au9>
+# text = elle va donner son nom
+1	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=0|end_char=4	none	none	[spk318]
+2	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=5|end_char=7	none	none	[spk318]
+3	donner	donner	VERB	_	VerbForm=Inf	2	xcomp	_	start_char=8|end_char=14	none	none	[spk318]
+4	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	5	det	_	start_char=15|end_char=18	none	none	[spk318]
+5	nom	nom	NOUN	_	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No|start_char=19|end_char=22	none	none	[spk318]
+
+# sent_id = [spk316] <au10>
+# text = d'accord
+1	d'	de	ADP	_	ExtPos=ADP	0	root	_	SpaceAfter=No|start_char=0|end_char=2	none	none	[spk316]
+2	accord	accord	NOUN	_	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No|start_char=2|end_char=8	none	none	[spk316]
+
+# sent_id = [spk317] <au11>
+# text = et [=!i /instantaneous/N] et [=!i /instantaneous/N] elle veut pas le dire
+1	et	et	CCONJ	_	_	3	cc	_	start_char=0|end_char=2	none	none	[spk317]
+2	[	[	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=3|end_char=4	none	none	[spk317]
+3	=!i	=!i	SYM	_	ExtPos=PROPN	18	parataxis	_	start_char=4|end_char=7	none	none	[spk317]
+4	/	/	SYM	_	ExtPos=CCONJ	5	cc	_	SpaceAfter=No|start_char=8|end_char=9	none	none	[spk317]
+5	instantaneous	instantaneous	X	_	_	3	conj	_	SpaceAfter=No|start_char=9|end_char=22	none	none	[spk317]
+6	/	/	SYM	_	ExtPos=CCONJ	7	cc	_	SpaceAfter=No|start_char=22|end_char=23	none	none	[spk317]
+7	N	N	SYM	_	ExtPos=PROPN	3	conj	_	SpaceAfter=No|start_char=23|end_char=24	none	none	[spk317]
+8	]	]	PUNCT	_	_	3	punct	_	start_char=24|end_char=25	none	none	[spk317]
+9	et	et	CCONJ	_	_	11	cc	_	start_char=26|end_char=28	none	none	[spk317]
+10	[	[	PUNCT	_	_	11	punct	_	SpaceAfter=No|start_char=29|end_char=30	none	none	[spk317]
+11	=!i	=!i	SYM	_	ExtPos=PROPN	3	conj	_	start_char=30|end_char=33	none	none	[spk317]
+12	/	/	SYM	_	ExtPos=CCONJ	13	cc	_	SpaceAfter=No|start_char=34|end_char=35	none	none	[spk317]
+13	instantaneous	instantaneous	X	_	_	11	conj	_	SpaceAfter=No|start_char=35|end_char=48	none	none	[spk317]
+14	/	/	SYM	_	ExtPos=CCONJ	15	cc	_	SpaceAfter=No|start_char=48|end_char=49	none	none	[spk317]
+15	N	N	SYM	_	ExtPos=PROPN	11	conj	_	SpaceAfter=No|start_char=49|end_char=50	none	none	[spk317]
+16	]	]	PUNCT	_	_	11	punct	_	start_char=50|end_char=51	none	none	[spk317]
+17	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	18	nsubj	_	start_char=52|end_char=56	none	none	[spk317]
+18	veut	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=57|end_char=61	none	none	[spk317]
+19	pas	pas	ADV	_	Polarity=Neg	18	advmod	_	start_char=62|end_char=65	none	none	[spk317]
+20	le	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	21	obj	_	start_char=66|end_char=68	none	none	[spk317]
+21	dire	dire	VERB	_	VerbForm=Inf	18	xcomp	_	SpaceAfter=No|start_char=69|end_char=73	none	none	[spk317]
+
+# sent_id = [spk317] <au11>
+# text = de secret parce [=!pas /previous/PHO] que [=!mic /instantaneous/N] #
+1	de	de	ADP	_	_	2	case	_	start_char=0|end_char=2	none	none	[spk317]
+2	secret	secret	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=3|end_char=9	none	none	[spk317]
+3	parce	parce	ADV	_	_	5	case	_	start_char=10|end_char=15	none	none	[spk317]
+4	[	[	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=16|end_char=17	none	none	[spk317]
+5	=!pas	=!pas	SYM	_	_	2	nmod	_	start_char=17|end_char=22	none	none	[spk317]
+6	/	/	SYM	_	_	7	cc	_	SpaceAfter=No|start_char=23|end_char=24	none	none	[spk317]
+7	previous	previous	X	_	Foreign=Yes	5	conj	_	SpaceAfter=No|start_char=24|end_char=32	none	none	[spk317]
+8	/	/	SYM	_	_	9	cc	_	SpaceAfter=No|start_char=32|end_char=33	none	none	[spk317]
+9	PHO	PHO	NOUN	_	Gender=Masc	5	conj	_	SpaceAfter=No|start_char=33|end_char=36	none	none	[spk317]
+10	]	]	PUNCT	_	_	5	punct	_	start_char=36|end_char=37	none	none	[spk317]
+11	que	que	SCONJ	_	_	13	mark	_	start_char=38|end_char=41	none	none	[spk317]
+12	[	[	PUNCT	_	_	13	punct	_	SpaceAfter=No|start_char=42|end_char=43	none	none	[spk317]
+13	=!mic	=!mic	SYM	_	_	5	appos	_	start_char=43|end_char=48	none	none	[spk317]
+14	/	/	SYM	_	_	15	cc	_	SpaceAfter=No|start_char=49|end_char=50	none	none	[spk317]
+15	instantaneous	instantaneous	NOUN	_	Gender=Masc	13	conj	_	SpaceAfter=No|start_char=50|end_char=63	none	none	[spk317]
+16	/	/	SYM	_	_	17	cc	_	SpaceAfter=No|start_char=63|end_char=64	none	none	[spk317]
+17	N	N	NOUN	_	_	13	conj	_	SpaceAfter=No|start_char=64|end_char=65	none	none	[spk317]
+18	]	]	PUNCT	_	_	13	punct	_	start_char=65|end_char=66	none	none	[spk317]
+19	#	#	SYM	_	ExtPos=VERB	2	nmod	_	SpaceAfter=No|start_char=67|end_char=68	none	none	[spk317]
+
+# sent_id = [spk317] <au11>
+# text = parce [=!pas /previous/PHO] que [=!mic /instantaneous/N] #
+1	parce	parce	ADV	_	_	3	case	_	start_char=0|end_char=5	none	none	[spk317]
+2	[	[	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=6|end_char=7	none	none	[spk317]
+3	=!pas	=!pas	SYM	_	_	0	root	_	start_char=7|end_char=12	none	none	[spk317]
+4	/	/	SYM	_	_	5	cc	_	SpaceAfter=No|start_char=13|end_char=14	none	none	[spk317]
+5	previous	previous	X	_	_	3	nmod	_	SpaceAfter=No|start_char=14|end_char=22	none	none	[spk317]
+6	/	/	SYM	_	_	7	cc	_	SpaceAfter=No|start_char=22|end_char=23	none	none	[spk317]
+7	PHO	PHO	SYM	_	ExtPos=PROPN	3	nmod	_	SpaceAfter=No|start_char=23|end_char=26	none	none	[spk317]
+8	]	]	PUNCT	_	_	3	punct	_	start_char=26|end_char=27	none	none	[spk317]
+9	que	que	SCONJ	_	_	11	mark	_	start_char=28|end_char=31	none	none	[spk317]
+10	[	[	PUNCT	_	_	11	punct	_	SpaceAfter=No|start_char=32|end_char=33	none	none	[spk317]
+11	=!mic	=!mic	SYM	_	ExtPos=PROPN	3	parataxis	_	start_char=33|end_char=38	none	none	[spk317]
+12	/	/	SYM	_	ExtPos=CCONJ	13	cc	_	SpaceAfter=No|start_char=39|end_char=40	none	none	[spk317]
+13	instantaneous	instantaneous	SYM	_	ExtPos=NOUN	11	conj	_	SpaceAfter=No|start_char=40|end_char=53	none	none	[spk317]
+14	/	/	SYM	_	ExtPos=CCONJ	15	cc	_	SpaceAfter=No|start_char=53|end_char=54	none	none	[spk317]
+15	N	N	SYM	_	ExtPos=PROPN	11	conj	_	SpaceAfter=No|start_char=54|end_char=55	none	none	[spk317]
+16	]	]	PUNCT	_	_	11	punct	_	start_char=55|end_char=56	none	none	[spk317]
+17	#	#	SYM	_	ExtPos=VERB	3	nmod	_	SpaceAfter=No|start_char=57|end_char=58	none	none	[spk317]
+
+# sent_id = [spk316] <au12>
+# text = quel est son secret ? [=!pap /begin/N]
+1	quel	quel	ADJ	_	Gender=Masc|Number=Sing|PronType=Int	0	root	_	start_char=0|end_char=4	none	none	[spk316]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	start_char=5|end_char=8	none	none	[spk316]
+3	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	4	det	_	start_char=9|end_char=12	none	none	[spk316]
+4	secret	secret	NOUN	_	Gender=Masc|Number=Sing	1	nsubj	_	start_char=13|end_char=19	none	none	[spk316]
+5	?	?	PUNCT	_	_	1	punct	_	start_char=20|end_char=21	none	none	[spk316]
+
+# sent_id = [spk317] <au13>
+# text = et ben /elle sait,Elfie/ ben *** [=!pap /end/N]
+1	et	et	CCONJ	_	_	5	cc	_	start_char=0|end_char=2	none	none	[spk317]
+2	ben	ben	INTJ	_	_	5	discourse	_	start_char=3|end_char=6	none	none	[spk317]
+3	/	/	SYM	_	ExtPos=CCONJ	2	fixed	_	SpaceAfter=No|start_char=7|end_char=8	none	none	[spk317]
+4	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=8|end_char=12	none	none	[spk317]
+5	sait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=13|end_char=17	none	none	[spk317]
+6	,	,	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=17|end_char=18	none	none	[spk317]
+7	Elfie	Elfie	PROPN	_	_	5	obj	_	SpaceAfter=No|start_char=18|end_char=23	none	none	[spk317]
+8	/	/	SYM	_	ExtPos=CCONJ	9	cc	_	start_char=23|end_char=24	none	none	[spk317]
+9	ben	ben	INTJ	_	_	7	discourse	_	start_char=25|end_char=28	none	none	[spk317]
+10	***	***	PUNCT	_	_	12	punct	_	start_char=29|end_char=32	none	none	[spk317]
+11	[	[	PUNCT	_	_	12	punct	_	SpaceAfter=No|start_char=33|end_char=34	none	none	[spk317]
+12	=!pap	=!pap	X	_	_	7	appos	_	start_char=34|end_char=39	none	none	[spk317]
+13	/	/	SYM	_	_	14	cc	_	SpaceAfter=No|start_char=40|end_char=41	none	none	[spk317]
+14	end	end	NOUN	_	Gender=Masc|Number=Sing	12	conj	_	SpaceAfter=No|start_char=41|end_char=44	none	none	[spk317]
+15	/	/	SYM	_	ExtPos=CCONJ	16	cc	_	SpaceAfter=No|start_char=44|end_char=45	none	none	[spk317]
+16	N	N	NOUN	_	_	12	conj	_	SpaceAfter=No|start_char=45|end_char=46	none	none	[spk317]
+17	]	]	PUNCT	_	_	12	punct	_	SpaceAfter=No|start_char=46|end_char=47	none	none	[spk317]
+
+# sent_id = [spk317] <au13>
+# text = elle sait [=!i /instantaneous/N] seulement #
+1	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=0|end_char=4	none	none	[spk317]
+2	sait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=5|end_char=9	none	none	[spk317]
+3	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=10|end_char=11	none	none	[spk317]
+4	=!i	=!i	SYM	_	ExtPos=PROPN	2	obj	_	start_char=11|end_char=14	none	none	[spk317]
+5	/	/	SYM	_	ExtPos=CCONJ	6	cc	_	SpaceAfter=No|start_char=15|end_char=16	none	none	[spk317]
+6	instantaneous	instantaneous	NOUN	_	Gender=Masc|Number=Sing	4	conj	_	SpaceAfter=No|start_char=16|end_char=29	none	none	[spk317]
+7	/	/	SYM	_	ExtPos=CCONJ	8	cc	_	SpaceAfter=No|start_char=29|end_char=30	none	none	[spk317]
+8	N	N	NOUN	_	_	4	conj	_	SpaceAfter=No|start_char=30|end_char=31	none	none	[spk317]
+9	]	]	PUNCT	_	_	4	punct	_	start_char=31|end_char=32	none	none	[spk317]
+10	seulement	seulement	ADV	_	_	11	advmod	_	start_char=33|end_char=42	none	none	[spk317]
+11	#	#	SYM	_	ExtPos=VERB	2	discourse	_	SpaceAfter=No|start_char=43|end_char=44	none	none	[spk317]
+
+# sent_id = [spk317] <au13>
+# text = elle sait seulement [=!i /instantaneous/N] euh
+1	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=0|end_char=4	none	none	[spk317]
+2	sait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=5|end_char=9	none	none	[spk317]
+3	seulement	seulement	ADV	_	_	2	advmod	_	start_char=10|end_char=19	none	none	[spk317]
+4	[	[	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=20|end_char=21	none	none	[spk317]
+5	=!i	=!i	X	_	_	2	obj	_	start_char=21|end_char=24	none	none	[spk317]
+6	/	/	SYM	_	ExtPos=CCONJ	7	cc	_	SpaceAfter=No|start_char=25|end_char=26	none	none	[spk317]
+7	instantaneous	instantaneous	X	_	_	5	conj	_	SpaceAfter=No|start_char=26|end_char=39	none	none	[spk317]
+8	/	/	SYM	_	ExtPos=CCONJ	9	cc	_	SpaceAfter=No|start_char=39|end_char=40	none	none	[spk317]
+9	N	N	NOUN	_	_	5	conj	_	SpaceAfter=No|start_char=40|end_char=41	none	none	[spk317]
+10	]	]	PUNCT	_	_	5	punct	_	start_char=41|end_char=42	none	none	[spk317]
+11	euh	euh	INTJ	_	_	5	discourse	_	SpaceAfter=No|start_char=43|end_char=46	none	none	[spk317]
+
+# sent_id = [spk317] <au13>
+# text = quelque chose
+1	quelque	quelque	DET	_	Number=Sing|PronType=Ind	0	root	_	start_char=0|end_char=7	none	none	[spk317]
+2	chose	chose	NOUN	_	Gender=Fem|Number=Sing	1	fixed	_	SpaceAfter=No|start_char=8|end_char=13	none	none	[spk317]
+
+# sent_id = [spk316] <au14>
+# text = ouais #
+1	ouais	ouais	INTJ	_	_	0	root	_	start_char=0|end_char=5	none	none	[spk316]
+2	#	#	SYM	_	ExtPos=VERB	1	dep	_	SpaceAfter=No|start_char=6|end_char=7	none	none	[spk316]
+
+# sent_id = [spk317] <au15>
+# text = et [=!bb /instantaneous/N] # et il y a [=!ja /previous/PHO] # il y a [=!ja /previous/PHO] ###
+1	et	et	CCONJ	_	_	3	cc	_	start_char=0|end_char=2	none	none	[spk317]
+2	[	[	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=3|end_char=4	none	none	[spk317]
+3	=!bb	=!bb	SYM	_	_	0	root	_	start_char=4|end_char=8	none	none	[spk317]
+4	/	/	SYM	_	_	5	cc	_	SpaceAfter=No|start_char=9|end_char=10	none	none	[spk317]
+5	instantaneous	instantaneous	X	_	Foreign=Yes	3	conj	_	SpaceAfter=No|start_char=10|end_char=23	none	none	[spk317]
+6	/	/	SYM	_	_	7	cc	_	SpaceAfter=No|start_char=23|end_char=24	none	none	[spk317]
+7	N	N	SYM	_	ExtPos=PROPN	3	conj	_	SpaceAfter=No|start_char=24|end_char=25	none	none	[spk317]
+8	]	]	PUNCT	_	_	3	punct	_	start_char=25|end_char=26	none	none	[spk317]
+9	#	#	SYM	_	ExtPos=ADV	3	nmod	_	start_char=27|end_char=28	none	none	[spk317]
+10	et	et	CCONJ	_	_	13	cc	_	start_char=29|end_char=31	none	none	[spk317]
+11	il	lui	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	expl:subj	_	start_char=32|end_char=34	none	none	[spk317]
+12	y	y	PRON	_	Person=3|PronType=Prs	13	expl:comp	_	start_char=35|end_char=36	none	none	[spk317]
+13	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	parataxis	_	start_char=37|end_char=38	none	none	[spk317]
+14	[	[	PUNCT	_	_	15	punct	_	SpaceAfter=No|start_char=39|end_char=40	none	none	[spk317]
+15	=!ja	=!ja	SYM	_	_	13	obj	_	start_char=40|end_char=44	none	none	[spk317]
+16	/	/	SYM	_	_	17	cc	_	SpaceAfter=No|start_char=45|end_char=46	none	none	[spk317]
+17	previous	previous	X	_	Foreign=Yes	15	conj	_	SpaceAfter=No|start_char=46|end_char=54	none	none	[spk317]
+18	/	/	SYM	_	_	19	cc	_	SpaceAfter=No|start_char=54|end_char=55	none	none	[spk317]
+19	PHO	PHO	SYM	_	ExtPos=NOUN	15	conj	_	SpaceAfter=No|start_char=55|end_char=58	none	none	[spk317]
+20	]	]	PUNCT	_	_	15	punct	_	start_char=58|end_char=59	none	none	[spk317]
+21	#	#	SYM	_	_	24	obl:mod	_	start_char=60|end_char=61	none	none	[spk317]
+22	il	lui	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Prs	24	expl:subj	_	start_char=62|end_char=64	none	none	[spk317]
+23	y	y	PRON	_	Person=3|PronType=Prs	24	expl:comp	_	start_char=65|end_char=66	none	none	[spk317]
+24	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	parataxis	_	start_char=67|end_char=68	none	none	[spk317]
+25	[	[	PUNCT	_	_	26	punct	_	SpaceAfter=No|start_char=69|end_char=70	none	none	[spk317]
+26	=!ja	=!ja	SYM	_	ExtPos=ADV	24	obj	_	start_char=70|end_char=74	none	none	[spk317]
+27	/	/	SYM	_	_	28	cc	_	SpaceAfter=No|start_char=75|end_char=76	none	none	[spk317]
+28	previous	previous	X	_	_	26	conj	_	SpaceAfter=No|start_char=76|end_char=84	none	none	[spk317]
+29	/	/	SYM	_	_	30	cc	_	SpaceAfter=No|start_char=84|end_char=85	none	none	[spk317]
+30	PHO	PHO	SYM	_	ExtPos=NOUN	26	conj	_	SpaceAfter=No|start_char=85|end_char=88	none	none	[spk317]
+31	]	]	PUNCT	_	_	26	punct	_	start_char=88|end_char=89	none	none	[spk317]
+32	#	#	SYM	_	ExtPos=VERB	24	obj	_	SpaceAfter=No|start_char=90|end_char=91	none	none	[spk317]
+33	#	#	SYM	_	ExtPos=VERB	32	nmod	_	SpaceAfter=No|start_char=91|end_char=92	none	none	[spk317]
+34	#	#	SYM	_	ExtPos=VERB	3	nmod	_	SpaceAfter=No|start_char=92|end_char=93	none	none	[spk317]
+
+# sent_id = [spk317] <au15>
+# text = [=!pap /begin/N] il y a [=!ja /previous/PHO] aussi d'autres [=!dot /previous/PHO] choses [=!so /previous/PHO]
+1	[	[	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[spk317]
+2	=!pap	=!pap	SYM	_	_	10	dislocated	_	start_char=1|end_char=6	none	none	[spk317]
+3	/	/	SYM	_	_	4	cc	_	SpaceAfter=No|start_char=7|end_char=8	none	none	[spk317]
+4	begin	begin	X	_	Foreign=Yes	2	conj	_	SpaceAfter=No|start_char=8|end_char=13	none	none	[spk317]
+5	/	/	SYM	_	_	6	cc	_	SpaceAfter=No|start_char=13|end_char=14	none	none	[spk317]
+6	N	N	SYM	_	ExtPos=PROPN	2	conj	_	SpaceAfter=No|start_char=14|end_char=15	none	none	[spk317]
+7	]	]	PUNCT	_	_	2	punct	_	start_char=15|end_char=16	none	none	[spk317]
+8	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	expl:subj	_	start_char=17|end_char=19	none	none	[spk317]
+9	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	10	expl:comp	_	start_char=20|end_char=21	none	none	[spk317]
+10	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=22|end_char=23	none	none	[spk317]
+11	[	[	PUNCT	_	_	12	punct	_	SpaceAfter=No|start_char=24|end_char=25	none	none	[spk317]
+12	=!ja	=!ja	SYM	_	ExtPos=PROPN	10	obj	_	start_char=25|end_char=29	none	none	[spk317]
+13	/	/	SYM	_	_	14	cc	_	SpaceAfter=No|start_char=30|end_char=31	none	none	[spk317]
+14	previous	previous	SYM	_	ExtPos=NOUN	12	conj	_	SpaceAfter=No|start_char=31|end_char=39	none	none	[spk317]
+15	/	/	SYM	_	_	16	cc	_	SpaceAfter=No|start_char=39|end_char=40	none	none	[spk317]
+16	PHO	PHO	SYM	_	ExtPos=PROPN	12	conj	_	SpaceAfter=No|start_char=40|end_char=43	none	none	[spk317]
+17	]	]	PUNCT	_	_	12	punct	_	start_char=43|end_char=44	none	none	[spk317]
+18	aussi	aussi	ADV	_	_	20	advmod	_	start_char=45|end_char=50	none	none	[spk317]
+19	d'	de	ADP	_	_	20	case	_	SpaceAfter=No|start_char=51|end_char=53	none	none	[spk317]
+20	autres	autre	PRON	_	Number=Plur|Person=3|PronType=Ind	10	obl:arg	_	start_char=53|end_char=59	none	none	[spk317]
+21	[	[	PUNCT	_	_	22	punct	_	SpaceAfter=No|start_char=60|end_char=61	none	none	[spk317]
+22	=!dot	=!dot	SYM	_	ExtPos=NOUN	20	appos	_	start_char=61|end_char=66	none	none	[spk317]
+23	/	/	SYM	_	_	24	case	_	SpaceAfter=No|start_char=67|end_char=68	none	none	[spk317]
+24	previous	previous	SYM	_	ExtPos=NOUN	22	conj	_	SpaceAfter=No|start_char=68|end_char=76	none	none	[spk317]
+25	/	/	SYM	_	ExtPos=CCONJ	26	case	_	SpaceAfter=No|start_char=76|end_char=77	none	none	[spk317]
+26	PHO	PHO	SYM	_	ExtPos=NOUN	22	conj	_	SpaceAfter=No|start_char=77|end_char=80	none	none	[spk317]
+27	]	]	PUNCT	_	_	22	punct	_	start_char=80|end_char=81	none	none	[spk317]
+28	choses	chose	NOUN	_	Gender=Fem|Number=Plur	22	nmod	_	start_char=82|end_char=88	none	none	[spk317]
+29	[	[	PUNCT	_	_	30	punct	_	SpaceAfter=No|start_char=89|end_char=90	none	none	[spk317]
+30	=!so	=!so	SYM	_	ExtPos=PROPN	12	conj	_	start_char=90|end_char=94	none	none	[spk317]
+31	/	/	SYM	_	_	32	cc	_	SpaceAfter=No|start_char=95|end_char=96	none	none	[spk317]
+32	previous	previous	X	_	_	30	conj	_	SpaceAfter=No|start_char=96|end_char=104	none	none	[spk317]
+33	/	/	SYM	_	ExtPos=CCONJ	34	cc	_	SpaceAfter=No|start_char=104|end_char=105	none	none	[spk317]
+34	PHO	PHO	SYM	_	ExtPos=PROPN	30	conj	_	SpaceAfter=No|start_char=105|end_char=108	none	none	[spk317]
+35	]	]	PUNCT	_	_	30	punct	_	SpaceAfter=No|start_char=108|end_char=109	none	none	[spk317]
+
+# sent_id = [spk317] <au15>
+# text = [=!i /instantaneous/N] qui peuvent penser qu'a- qu'avait
+1	[	[	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[spk317]
+2	=!i	=!i	SYM	_	ExtPos=PROPN	0	root	_	start_char=1|end_char=4	none	none	[spk317]
+3	/	/	SYM	_	_	4	cc	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[spk317]
+4	instantaneous	instantaneous	X	_	_	2	nmod	_	SpaceAfter=No|start_char=6|end_char=19	none	none	[spk317]
+5	/N	/N	SYM	_	_	2	nmod	_	SpaceAfter=No|start_char=19|end_char=21	none	none	[spk317]
+6	]	]	PUNCT	_	_	2	punct	_	start_char=21|end_char=22	none	none	[spk317]
+7	qui	qui	PRON	_	PronType=Rel	8	nsubj	_	start_char=23|end_char=26	none	none	[spk317]
+8	peuvent	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	start_char=27|end_char=34	none	none	[spk317]
+9	penser	penser	VERB	_	VerbForm=Inf	8	xcomp	_	start_char=35|end_char=41	none	none	[spk317]
+10	qu'	que	SCONJ	_	_	11	mark	_	SpaceAfter=No|start_char=42|end_char=45	none	none	[spk317]
+11	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	ccomp	_	SpaceAfter=No|start_char=45|end_char=46	none	none	[spk317]
+12	-	-	PUNCT	_	_	11	punct	_	start_char=46|end_char=47	none	none	[spk317]
+13	qu'	que	PRON	_	PronType=Int	14	obj	_	SpaceAfter=No|start_char=48|end_char=51	none	none	[spk317]
+14	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	ccomp	_	SpaceAfter=No|start_char=51|end_char=56	none	none	[spk317]
+
+# sent_id = [spk316] <au16>
+# text = rien
+1	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	0	root	_	SpaceAfter=No|start_char=0|end_char=4	none	none	[spk316]
+
+# sent_id = [spk317] <au17>
+# text = rien
+1	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	0	root	_	SpaceAfter=No|start_char=0|end_char=4	none	none	[spk317]
+
+# sent_id = [spk316] <au18>
+# text = ouais #
+1	ouais	ouais	INTJ	_	_	0	root	_	start_char=0|end_char=5	none	none	[spk316]
+2	#	#	SYM	_	ExtPos=VERB	1	dep	_	SpaceAfter=No|start_char=6|end_char=7	none	none	[spk316]
+
+# sent_id = [spk316] <au18>
+# text = alors est-ce que [=!sk2 /previous/PHO] vous
+1	alors	alors	ADV	_	_	6	advmod	_	start_char=0|end_char=5	none	none	[spk316]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	SpaceAfter=No|start_char=6|end_char=9	none	none	[spk316]
+3	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	start_char=9|end_char=12	none	none	[spk316]
+4	que	que	SCONJ	_	_	6	mark	_	start_char=13|end_char=16	none	none	[spk316]
+5	[	[	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=17|end_char=18	none	none	[spk316]
+6	=!sk2	=!sk2	X	_	_	0	root	_	start_char=18|end_char=23	none	none	[spk316]
+7	/	/	SYM	_	ExtPos=CCONJ	8	cc	_	SpaceAfter=No|start_char=24|end_char=25	none	none	[spk316]
+8	previous	previous	X	_	_	6	conj	_	SpaceAfter=No|start_char=25|end_char=33	none	none	[spk316]
+9	/	/	SYM	_	ExtPos=CCONJ	10	cc	_	SpaceAfter=No|start_char=33|end_char=34	none	none	[spk316]
+10	PHO	PHO	PROPN	_	_	6	conj	_	SpaceAfter=No|start_char=34|end_char=37	none	none	[spk316]
+11	]	]	PUNCT	_	_	6	punct	_	start_char=37|end_char=38	none	none	[spk316]
+12	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	6	nmod	_	SpaceAfter=No|start_char=39|end_char=43	none	none	[spk316]
+
+# sent_id = [spk316] <au18>
+# text = vous croyez que vous [=!kvu /previous/PHO] savez rien ?
+1	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	2	nsubj	_	start_char=0|end_char=4	none	none	[spk316]
+2	croyez	croire	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=5|end_char=11	none	none	[spk316]
+3	que	que	SCONJ	_	_	12	mark	_	start_char=12|end_char=15	none	none	[spk316]
+4	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	12	nsubj	_	start_char=16|end_char=20	none	none	[spk316]
+5	[	[	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=21|end_char=22	none	none	[spk316]
+6	=!kvu	=!kvu	X	_	_	4	appos	_	start_char=22|end_char=27	none	none	[spk316]
+7	/	/	SYM	_	ExtPos=CCONJ	8	cc	_	SpaceAfter=No|start_char=28|end_char=29	none	none	[spk316]
+8	previous	previous	X	_	_	6	conj	_	SpaceAfter=No|start_char=29|end_char=37	none	none	[spk316]
+9	/	/	SYM	_	ExtPos=CCONJ	10	cc	_	SpaceAfter=No|start_char=37|end_char=38	none	none	[spk316]
+10	PHO	PHO	PROPN	_	_	6	conj	_	SpaceAfter=No|start_char=38|end_char=41	none	none	[spk316]
+11	]	]	PUNCT	_	_	6	punct	_	start_char=41|end_char=42	none	none	[spk316]
+12	savez	savoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=43|end_char=48	none	none	[spk316]
+13	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	12	obj	_	start_char=49|end_char=53	none	none	[spk316]
+14	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=54|end_char=55	none	none	[spk316]
+
+# sent_id = [spk317] <au19>
+# text = hum si on sait quelque chose
+1	hum	hum	INTJ	_	_	4	discourse	_	start_char=0|end_char=3	none	none	[spk317]
+2	si	si	SCONJ	_	_	4	mark	_	start_char=4|end_char=6	none	none	[spk317]
+3	on	on	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nsubj	_	start_char=7|end_char=9	none	none	[spk317]
+4	sait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=10|end_char=14	none	none	[spk317]
+5	quelque	quelque	DET	_	Number=Sing|PronType=Ind	4	obj	_	start_char=15|end_char=22	none	none	[spk317]
+6	chose	chose	NOUN	_	Gender=Fem|Number=Sing	5	fixed	_	SpaceAfter=No|start_char=23|end_char=28	none	none	[spk317]
+
+# sent_id = [spk316] <au20>
+# text = ben oui et toi ? #
+1	ben	ben	INTJ	_	_	4	discourse	_	start_char=0|end_char=3	none	none	[spk316]
+2	oui	oui	INTJ	_	_	4	discourse	_	start_char=4|end_char=7	none	none	[spk316]
+3	et	et	CCONJ	_	_	4	cc	_	start_char=8|end_char=10	none	none	[spk316]
+4	toi	toi	PRON	_	Emph=Yes|Number=Sing|Person=2|PronType=Prs	0	root	_	start_char=11|end_char=14	none	none	[spk316]
+5	?	?	PUNCT	_	_	4	punct	_	start_char=15|end_char=16	none	none	[spk316]
+
+# sent_id = [spk318] <au21>
+# text = oui
+1	oui	oui	INTJ	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=3	none	none	[spk318]
+
+# sent_id = [spk316] <au22>
+# text = tu sais quelque chose ?
+1	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	2	nsubj	_	start_char=0|end_char=2	none	none	[spk316]
+2	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=7	none	none	[spk316]
+3	quelque	quelque	DET	_	Number=Sing|PronType=Ind	2	obj	_	start_char=8|end_char=15	none	none	[spk316]
+4	chose	chose	NOUN	_	Gender=Fem|Number=Sing	3	fixed	_	start_char=16|end_char=21	none	none	[spk316]
+5	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=22|end_char=23	none	none	[spk316]
+
+# sent_id = [spk318] <au23>
+# text = oui
+1	oui	oui	INTJ	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=3	none	none	[spk318]
+
+# sent_id = [spk316] <au24>
+# text = qu'est-ce que [=!sk2 /previous/PHO] tu sais
+1	qu'	que	PRON	_	PronType=Int	0	root	_	SpaceAfter=No|start_char=0|end_char=3	none	none	[spk316]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	SpaceAfter=No|start_char=3|end_char=6	none	none	[spk316]
+3	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	1	expl:subj	_	start_char=6|end_char=9	none	none	[spk316]
+4	que	que	SCONJ	_	_	6	mark	_	start_char=10|end_char=13	none	none	[spk316]
+5	[	[	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=14|end_char=15	none	none	[spk316]
+6	=!sk2	=!sk2	X	_	_	1	dislocated	_	start_char=15|end_char=20	none	none	[spk316]
+7	/	/	SYM	_	ExtPos=CCONJ	8	cc	_	SpaceAfter=No|start_char=21|end_char=22	none	none	[spk316]
+8	previous	previous	X	_	Foreign=Yes	6	conj	_	SpaceAfter=No|start_char=22|end_char=30	none	none	[spk316]
+9	/	/	SYM	_	ExtPos=CCONJ	10	cc	_	SpaceAfter=No|start_char=30|end_char=31	none	none	[spk316]
+10	PHO	PHO	PROPN	_	_	6	conj	_	SpaceAfter=No|start_char=31|end_char=34	none	none	[spk316]
+11	]	]	PUNCT	_	_	6	punct	_	start_char=34|end_char=35	none	none	[spk316]
+12	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	13	nsubj	_	start_char=36|end_char=38	none	none	[spk316]
+13	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	1	advcl:cleft	_	SpaceAfter=No|start_char=39|end_char=43	none	none	[spk316]
+
+# sent_id = [spk316] <au24>
+# text = par exemple ?
+1	par	par	ADP	_	_	2	case	_	start_char=0|end_char=3	none	none	[spk316]
+2	exemple	exemple	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=4|end_char=11	none	none	[spk316]
+3	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=12|end_char=13	none	none	[spk316]
+
+# sent_id = [spk317] <au25>
+# text = et ben je sais lire écrire
+1	et	et	CCONJ	_	_	4	cc	_	start_char=0|end_char=2	none	none	[spk317]
+2	ben	ben	INTJ	_	_	4	discourse	_	start_char=3|end_char=6	none	none	[spk317]
+3	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=7|end_char=9	none	none	[spk317]
+4	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=10|end_char=14	none	none	[spk317]
+5	lire	lire	VERB	_	VerbForm=Inf	4	xcomp	_	start_char=15|end_char=19	none	none	[spk317]
+6	écrire	écrire	VERB	_	VerbForm=Inf	5	xcomp	_	SpaceAfter=No|start_char=20|end_char=26	none	none	[spk317]
+
+# sent_id = [spk317] <au25>
+# text = je sais [=!i /instantaneous/N] faire les maths [=!Abréviation de mathématiques /previous/COM]
+1	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=2	none	none	[spk317]
+2	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=7	none	none	[spk317]
+3	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=8|end_char=9	none	none	[spk317]
+4	=!i	=!i	X	_	_	2	obj	_	start_char=9|end_char=12	none	none	[spk317]
+5	/	/	SYM	_	ExtPos=CCONJ	6	cc	_	SpaceAfter=No|start_char=13|end_char=14	none	none	[spk317]
+6	instantaneous	instantaneous	NOUN	_	Gender=Masc|Number=Sing	4	conj	_	SpaceAfter=No|start_char=14|end_char=27	none	none	[spk317]
+7	/	/	SYM	_	ExtPos=CCONJ	8	cc	_	SpaceAfter=No|start_char=27|end_char=28	none	none	[spk317]
+8	N	N	NOUN	_	_	4	conj	_	SpaceAfter=No|start_char=28|end_char=29	none	none	[spk317]
+9	]	]	PUNCT	_	_	4	punct	_	start_char=29|end_char=30	none	none	[spk317]
+10	faire	faire	VERB	_	VerbForm=Inf	2	xcomp	_	start_char=31|end_char=36	none	none	[spk317]
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	start_char=37|end_char=40	none	none	[spk317]
+12	maths	math	NOUN	_	Gender=Masc|Number=Plur	10	obj	_	start_char=41|end_char=46	none	none	[spk317]
+13	[	[	PUNCT	_	_	15	punct	_	SpaceAfter=No|start_char=47|end_char=48	none	none	[spk317]
+14	=!	=!	SYM	_	_	15	punct	_	SpaceAfter=No|start_char=48|end_char=50	none	none	[spk317]
+15	Abréviation	abréviation	NOUN	_	Gender=Fem|Number=Sing	12	appos	_	start_char=50|end_char=61	none	none	[spk317]
+16	de	de	ADP	_	_	17	case	_	start_char=62|end_char=64	none	none	[spk317]
+17	mathématiques	mathématique	NOUN	_	Gender=Fem|Number=Plur	15	nmod	_	start_char=65|end_char=78	none	none	[spk317]
+18	/	/	SYM	_	_	19	cc	_	SpaceAfter=No|start_char=79|end_char=80	none	none	[spk317]
+19	previous	previou	NOUN	_	Gender=Masc|Number=Sing	17	conj	_	SpaceAfter=No|start_char=80|end_char=88	none	none	[spk317]
+20	/	/	SYM	_	ExtPos=CCONJ	21	cc	_	SpaceAfter=No|start_char=88|end_char=89	none	none	[spk317]
+21	COM	com	NOUN	_	_	15	conj	_	SpaceAfter=No|start_char=89|end_char=92	none	none	[spk317]
+22	]	]	PUNCT	_	_	15	punct	_	SpaceAfter=No|start_char=92|end_char=93	none	none	[spk317]
+
+# sent_id = [spk317] <au25>
+# text = les opérations
+1	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	start_char=0|end_char=3	none	none	[spk317]
+2	opérations	opération	NOUN	_	Gender=Fem|Number=Plur	0	root	_	SpaceAfter=No|start_char=4|end_char=14	none	none	[spk317]
+
+# sent_id = [spk316] <au26>
+# text = et toi ? # [=!pap /end/N]
+1	et	et	CCONJ	_	_	2	cc	_	start_char=0|end_char=2	none	none	[spk316]
+2	toi	toi	PRON	_	Emph=Yes|Number=Sing|Person=2|PronType=Prs	0	root	_	start_char=3|end_char=6	none	none	[spk316]
+3	?	?	PUNCT	_	_	2	punct	_	start_char=7|end_char=8	none	none	[spk316]
+
+# sent_id = [spk318] <au27>
+# text = moi je sais # pareil un peu près
+1	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	3	dislocated	_	start_char=0|end_char=3	none	none	[spk318]
+2	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=4|end_char=6	none	none	[spk318]
+3	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=7|end_char=11	none	none	[spk318]
+4	#	#	PUNCT	_	_	5	punct	_	start_char=12|end_char=13	none	none	[spk318]
+5	pareil	pareil	ADV	_	_	3	advmod	_	start_char=14|end_char=20	none	none	[spk318]
+6	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	8	advmod	_	start_char=21|end_char=23	none	none	[spk318]
+7	peu	peu	NOUN	_	_	6	fixed	_	start_char=24|end_char=27	none	none	[spk318]
+8	près	près	ADV	_	_	3	advmod	_	SpaceAfter=No|start_char=28|end_char=32	none	none	[spk318]
+
+# sent_id = [spk316] <au28>
+# text = voilà alors Elfie elle a votre âge
+1	voilà	voilà	VERB	_	_	5	discourse	_	start_char=0|end_char=5	none	none	[spk316]
+2	alors	alors	ADV	_	_	5	advmod	_	start_char=6|end_char=11	none	none	[spk316]
+3	Elfie	Elfie	PROPN	_	_	5	dislocated	_	start_char=12|end_char=17	none	none	[spk316]
+4	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=18|end_char=22	none	none	[spk316]
+5	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=23|end_char=24	none	none	[spk316]
+6	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	7	det	_	start_char=25|end_char=30	none	none	[spk316]
+7	âge	âge	NOUN	_	Gender=Masc|Number=Sing	5	obj	_	SpaceAfter=No|start_char=31|end_char=34	none	none	[spk316]
+
+# sent_id = [spk316] <au28>
+# text = elle dit qu'elle sait rien < est-ce que [=!sk2 /previous/PHO]
+1	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=0|end_char=4	none	none	[spk316]
+2	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=5|end_char=8	none	none	[spk316]
+3	qu'	que	SCONJ	_	_	5	mark	_	SpaceAfter=No|start_char=9|end_char=12	none	none	[spk316]
+4	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=12|end_char=16	none	none	[spk316]
+5	sait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=17|end_char=21	none	none	[spk316]
+6	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	5	obj	_	start_char=22|end_char=26	none	none	[spk316]
+7	<	<	SYM	_	ExtPos=VERB	12	cop	_	start_char=27|end_char=28	none	none	[spk316]
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	SpaceAfter=No|start_char=29|end_char=32	none	none	[spk316]
+9	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	12	nsubj	_	start_char=32|end_char=35	none	none	[spk316]
+10	que	que	SCONJ	_	_	12	mark	_	start_char=36|end_char=39	none	none	[spk316]
+11	[	[	PUNCT	_	_	12	punct	_	SpaceAfter=No|start_char=40|end_char=41	none	none	[spk316]
+12	=!sk2	=!sk2	X	_	_	5	ccomp	_	start_char=41|end_char=46	none	none	[spk316]
+13	/	/	SYM	_	ExtPos=CCONJ	14	cc	_	SpaceAfter=No|start_char=47|end_char=48	none	none	[spk316]
+14	previous	previous	X	_	_	12	conj	_	SpaceAfter=No|start_char=48|end_char=56	none	none	[spk316]
+15	/	/	SYM	_	ExtPos=CCONJ	16	cc	_	SpaceAfter=No|start_char=56|end_char=57	none	none	[spk316]
+16	PHO	PHO	PROPN	_	_	12	conj	_	SpaceAfter=No|start_char=57|end_char=60	none	none	[spk316]
+17	]	]	PUNCT	_	_	12	punct	_	SpaceAfter=No|start_char=60|end_char=61	none	none	[spk316]
+
+# sent_id = [spk317] <au29>
+# text = mais >
+1	mais	mais	CCONJ	_	_	0	root	_	start_char=0|end_char=4	none	none	[spk317]
+2	>	>	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[spk317]
+
+# sent_id = [spk316] <au30>
+# text = vous pensez que c'est [=!kse /previous/PHO] vrai ?
+1	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	2	nsubj	_	start_char=0|end_char=4	none	none	[spk316]
+2	pensez	penser	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=5|end_char=11	none	none	[spk316]
+3	que	que	SCONJ	_	_	7	mark	_	start_char=12|end_char=15	none	none	[spk316]
+4	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	nsubj	_	SpaceAfter=No|start_char=16|end_char=18	none	none	[spk316]
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=18|end_char=21	none	none	[spk316]
+6	[	[	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=22|end_char=23	none	none	[spk316]
+7	=	=	SYM	_	ExtPos=VERB	2	ccomp	_	SpaceAfter=No|start_char=23|end_char=24	none	none	[spk316]
+8	!kse	!kse	X	_	_	7	obj	_	start_char=24|end_char=28	none	none	[spk316]
+9	/	/	SYM	_	ExtPos=CCONJ	10	cc	_	SpaceAfter=No|start_char=29|end_char=30	none	none	[spk316]
+10	previous	previous	X	_	_	8	conj	_	SpaceAfter=No|start_char=30|end_char=38	none	none	[spk316]
+11	/	/	SYM	_	ExtPos=CCONJ	12	cc	_	SpaceAfter=No|start_char=38|end_char=39	none	none	[spk316]
+12	PHO	PHO	PROPN	_	_	8	conj	_	SpaceAfter=No|start_char=39|end_char=42	none	none	[spk316]
+13	]	]	PUNCT	_	_	7	punct	_	start_char=42|end_char=43	none	none	[spk316]
+14	vrai	vrai	ADJ	_	Gender=Masc|Number=Sing	8	amod	_	start_char=44|end_char=48	none	none	[spk316]
+15	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=49|end_char=50	none	none	[spk316]
+
+# sent_id = [spk318] <au31>
+# text = < non
+1	<	<	SYM	_	ExtPos=ADP	2	cc	_	start_char=0|end_char=1	none	none	[spk318]
+2	non	non	ADV	_	Polarity=Neg	0	root	_	SpaceAfter=No|start_char=2|end_char=5	none	none	[spk318]
+
+# sent_id = [spk317] <au32>
+# text = non &gt; c'est pas vrai
+1	non	non	ADV	_	Polarity=Neg	2	discourse	_	start_char=0|end_char=3	none	none	[spk317]
+2	&gt	&gt	NOUN	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|start_char=4|end_char=7	none	none	[spk317]
+3	;	;	PUNCT	_	_	2	punct	_	start_char=7|end_char=8	none	none	[spk317]
+
+# sent_id = [spk317] <au32>
+# text = elle peut [=!i /instantaneous/N] elle peut [=!i /instantaneous/N]
+1	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=0|end_char=4	none	none	[spk317]
+2	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=5|end_char=9	none	none	[spk317]
+3	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=10|end_char=11	none	none	[spk317]
+4	=!i	=!i	SYM	_	ExtPos=PROPN	2	obj	_	start_char=11|end_char=14	none	none	[spk317]
+5	/	/	SYM	_	ExtPos=CCONJ	6	cc	_	SpaceAfter=No|start_char=15|end_char=16	none	none	[spk317]
+6	instantaneous	instantaneous	X	_	_	4	conj	_	SpaceAfter=No|start_char=16|end_char=29	none	none	[spk317]
+7	/	/	SYM	_	ExtPos=CCONJ	8	cc	_	SpaceAfter=No|start_char=29|end_char=30	none	none	[spk317]
+8	N	N	SYM	_	ExtPos=PROPN	4	conj	_	SpaceAfter=No|start_char=30|end_char=31	none	none	[spk317]
+9	]	]	PUNCT	_	_	4	punct	_	start_char=31|end_char=32	none	none	[spk317]
+10	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	start_char=33|end_char=37	none	none	[spk317]
+11	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	parataxis	_	start_char=38|end_char=42	none	none	[spk317]
+12	[	[	PUNCT	_	_	13	punct	_	SpaceAfter=No|start_char=43|end_char=44	none	none	[spk317]
+13	=!i	=!i	SYM	_	ExtPos=PROPN	11	parataxis	_	start_char=44|end_char=47	none	none	[spk317]
+14	/	/	SYM	_	ExtPos=CCONJ	15	cc	_	SpaceAfter=No|start_char=48|end_char=49	none	none	[spk317]
+15	instantaneous	instantaneous	X	_	_	13	conj	_	SpaceAfter=No|start_char=49|end_char=62	none	none	[spk317]
+16	/	/	SYM	_	ExtPos=CCONJ	17	cc	_	SpaceAfter=No|start_char=62|end_char=63	none	none	[spk317]
+17	N	N	SYM	_	ExtPos=PROPN	13	conj	_	SpaceAfter=No|start_char=63|end_char=64	none	none	[spk317]
+18	]	]	PUNCT	_	_	13	punct	_	SpaceAfter=No|start_char=64|end_char=65	none	none	[spk317]
+
+# sent_id = [spk317] <au32>
+# text = aussi apprendre [=!apRa~d /previous/PHO] hein ?
+1	aussi	aussi	ADV	_	_	2	advmod	_	start_char=0|end_char=5	none	none	[spk317]
+2	apprendre	apprendre	VERB	_	VerbForm=Inf	0	root	_	start_char=6|end_char=15	none	none	[spk317]
+3	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=16|end_char=17	none	none	[spk317]
+4	=!apRa~d	=!apRa~d	X	_	_	2	obj	_	start_char=17|end_char=25	none	none	[spk317]
+5	/	/	SYM	_	ExtPos=CCONJ	6	cc	_	SpaceAfter=No|start_char=26|end_char=27	none	none	[spk317]
+6	previous	previous	X	_	_	4	conj	_	SpaceAfter=No|start_char=27|end_char=35	none	none	[spk317]
+7	/	/	SYM	_	ExtPos=CCONJ	8	cc	_	SpaceAfter=No|start_char=35|end_char=36	none	none	[spk317]
+8	PHO	PHO	PROPN	_	_	4	conj	_	SpaceAfter=No|start_char=36|end_char=39	none	none	[spk317]
+9	]	]	PUNCT	_	_	4	punct	_	start_char=39|end_char=40	none	none	[spk317]
+10	hein	hein	INTJ	_	_	4	discourse	_	start_char=41|end_char=45	none	none	[spk317]
+11	?	?	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=46|end_char=47	none	none	[spk317]
+
+# sent_id = [spk317] <au32>
+# text = elle peut aussi [=!i /instantaneous/N] être une bonne élève hein ?
+1	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=0|end_char=4	none	none	[spk317]
+2	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=5|end_char=9	none	none	[spk317]
+3	aussi	aussi	ADV	_	_	2	advmod	_	start_char=10|end_char=15	none	none	[spk317]
+4	[	[	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=16|end_char=17	none	none	[spk317]
+5	=!i	=!i	X	_	_	2	obj	_	start_char=17|end_char=20	none	none	[spk317]
+6	/	/	SYM	_	ExtPos=CCONJ	7	cc	_	SpaceAfter=No|start_char=21|end_char=22	none	none	[spk317]
+7	instantaneous	instantaneous	NOUN	_	Gender=Masc|Number=Sing	5	conj	_	SpaceAfter=No|start_char=22|end_char=35	none	none	[spk317]
+8	/	/	SYM	_	ExtPos=CCONJ	9	cc	_	SpaceAfter=No|start_char=35|end_char=36	none	none	[spk317]
+9	N	N	NOUN	_	Gender=Masc|Number=Sing	5	conj	_	SpaceAfter=No|start_char=36|end_char=37	none	none	[spk317]
+10	]	]	PUNCT	_	_	5	punct	_	start_char=37|end_char=38	none	none	[spk317]
+11	être	être	AUX	_	VerbForm=Inf	14	cop	_	start_char=39|end_char=43	none	none	[spk317]
+12	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	start_char=44|end_char=47	none	none	[spk317]
+13	bonne	bon	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	start_char=48|end_char=53	none	none	[spk317]
+14	élève	élève	NOUN	_	Gender=Fem|Number=Sing	2	conj	_	start_char=54|end_char=59	none	none	[spk317]
+15	hein	hein	INTJ	_	_	14	discourse	_	start_char=60|end_char=64	none	none	[spk317]
+16	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=65|end_char=66	none	none	[spk317]
+
+# sent_id = [spk317] <au32>
+# text = pour aussi apprendre beaucoup beaucoup [=!b2oku /previous/PHO]
+1	pour	pour	ADP	_	_	3	mark	_	start_char=0|end_char=4	none	none	[spk317]
+2	aussi	aussi	ADV	_	_	3	advmod	_	start_char=5|end_char=10	none	none	[spk317]
+3	apprendre	apprendre	VERB	_	VerbForm=Inf	0	root	_	start_char=11|end_char=20	none	none	[spk317]
+4	beaucoup	beaucoup	ADV	_	_	3	advmod	_	start_char=21|end_char=29	none	none	[spk317]
+5	beaucoup	beaucoup	ADV	_	_	3	advmod	_	start_char=30|end_char=38	none	none	[spk317]
+6	[	[	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=39|end_char=40	none	none	[spk317]
+7	=!b2oku	=!b2oku	SYM	_	ExtPos=PROPN	3	parataxis	_	start_char=40|end_char=47	none	none	[spk317]
+8	/	/	SYM	_	ExtPos=CCONJ	9	cc	_	SpaceAfter=No|start_char=48|end_char=49	none	none	[spk317]
+9	previous	previous	X	_	_	7	conj	_	SpaceAfter=No|start_char=49|end_char=57	none	none	[spk317]
+10	/	/	SYM	_	ExtPos=CCONJ	11	cc	_	SpaceAfter=No|start_char=57|end_char=58	none	none	[spk317]
+11	PHO	PHO	PROPN	_	_	7	conj	_	SpaceAfter=No|start_char=58|end_char=61	none	none	[spk317]
+12	]	]	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=61|end_char=62	none	none	[spk317]
+
+# sent_id = [spk317] <au32>
+# text = [=!i /instantaneous/N] beaucoup de choses hein ?
+1	[	[	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[spk317]
+2	=!i	=!i	SYM	_	ExtPos=PROPN	0	root	_	start_char=1|end_char=4	none	none	[spk317]
+3	/	/	SYM	_	ExtPos=ADP	4	cc	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[spk317]
+4	instantaneous	instantaneous	NOUN	_	Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No|start_char=6|end_char=19	none	none	[spk317]
+5	/	/	SYM	_	ExtPos=ADP	6	cc	_	SpaceAfter=No|start_char=19|end_char=20	none	none	[spk317]
+6	N	N	SYM	_	ExtPos=PROPN	2	conj	_	SpaceAfter=No|start_char=20|end_char=21	none	none	[spk317]
+7	]	]	PUNCT	_	_	2	punct	_	start_char=21|end_char=22	none	none	[spk317]
+8	beaucoup	beaucoup	ADV	_	ExtPos=PRON	2	nmod	_	start_char=23|end_char=31	none	none	[spk317]
+9	de	de	ADP	_	_	10	case	_	start_char=32|end_char=34	none	none	[spk317]
+10	choses	chose	NOUN	_	Gender=Fem|Number=Plur	8	obl:arg	_	start_char=35|end_char=41	none	none	[spk317]
+11	hein	hein	INTJ	_	_	2	discourse	_	start_char=42|end_char=46	none	none	[spk317]
+12	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=47|end_char=48	none	none	[spk317]
+
+# sent_id = [spk316] <au33>
+# text = ouais alors qui c'est
+1	ouais	ouais	INTJ	_	_	5	discourse	_	start_char=0|end_char=5	none	none	[spk316]
+2	alors	alors	ADV	_	_	5	discourse	_	start_char=6|end_char=11	none	none	[spk316]
+3	qui	qui	PRON	_	PronType=Rel	5	dislocated	_	start_char=12|end_char=15	none	none	[spk316]
+4	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No|start_char=16|end_char=18	none	none	[spk316]
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=18|end_char=21	none	none	[spk316]
+
+# sent_id = [spk316] <au33>
+# text = à votre avis
+1	à	à	ADP	_	_	3	case	_	start_char=0|end_char=1	none	none	[spk316]
+2	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	3	det	_	start_char=2|end_char=7	none	none	[spk316]
+3	avis	avis	NOUN	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|start_char=8|end_char=12	none	none	[spk316]
+
+# sent_id = [spk316] <au33>
+# text = pourquoi elle dit qu'elle ne sait rien ?
+1	pourquoi	pourquoi	ADV	_	PronType=Int	3	advmod	_	start_char=0|end_char=8	none	none	[spk316]
+2	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=9|end_char=13	none	none	[spk316]
+3	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=14|end_char=17	none	none	[spk316]
+4	qu'	que	SCONJ	_	_	7	mark	_	SpaceAfter=No|start_char=18|end_char=21	none	none	[spk316]
+5	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	start_char=21|end_char=25	none	none	[spk316]
+6	ne	ne	ADV	_	Polarity=Neg	7	advmod	_	start_char=26|end_char=28	none	none	[spk316]
+7	sait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	start_char=29|end_char=33	none	none	[spk316]
+8	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	7	obj	_	start_char=34|end_char=38	none	none	[spk316]
+9	?	?	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=39|end_char=40	none	none	[spk316]
+
+# sent_id = [spk318] <au34>
+# text = parce [=!pas /previous/PHO] que elle a peur de
+1	parce	parce	ADV	_	_	3	case	_	start_char=0|end_char=5	none	none	[spk318]
+2	[	[	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=6|end_char=7	none	none	[spk318]
+3	=!pas	=!pas	SYM	_	ExtPos=PROPN	0	root	_	start_char=7|end_char=12	none	none	[spk318]
+4	/	/	SYM	_	ExtPos=CCONJ	5	cc	_	SpaceAfter=No|start_char=13|end_char=14	none	none	[spk318]
+5	previous	previous	X	_	_	3	conj	_	SpaceAfter=No|start_char=14|end_char=22	none	none	[spk318]
+6	/	/	SYM	_	ExtPos=CCONJ	7	cc	_	SpaceAfter=No|start_char=22|end_char=23	none	none	[spk318]
+7	PHO	PHO	PROPN	_	_	3	conj	_	SpaceAfter=No|start_char=23|end_char=26	none	none	[spk318]
+8	]	]	PUNCT	_	_	3	punct	_	start_char=26|end_char=27	none	none	[spk318]
+9	que	que	SCONJ	_	_	11	mark	_	start_char=28|end_char=31	none	none	[spk318]
+10	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	start_char=32|end_char=36	none	none	[spk318]
+11	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	advcl:cleft	_	start_char=37|end_char=38	none	none	[spk318]
+12	peur	peur	NOUN	_	Gender=Fem|Number=Sing	11	obj:lvc	_	start_char=39|end_char=43	none	none	[spk318]
+13	de	de	ADP	_	_	11	advmod	_	SpaceAfter=No|start_char=44|end_char=46	none	none	[spk318]
+
+# sent_id = [spk318] <au34>
+# text = /qu'il [=!ki /previous/PHO] se moque [=!smok /previous/PHO] , qu'ils [=!ki /previous/PHO] se moquent [=!smok /previous/PHO] /
+1	/	/	SYM	_	_	12	cc	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[spk318]
+2	qu'	que	SCONJ	_	_	1	fixed	_	SpaceAfter=No|start_char=1|end_char=4	none	none	[spk318]
+3	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	start_char=4|end_char=6	none	none	[spk318]
+4	[	[	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=7|end_char=8	none	none	[spk318]
+5	=!ki	=!ki	X	_	_	3	appos	_	start_char=8|end_char=12	none	none	[spk318]
+6	/	/	SYM	_	ExtPos=CCONJ	7	cc	_	SpaceAfter=No|start_char=13|end_char=14	none	none	[spk318]
+7	previous	previous	X	_	Foreign=Yes	5	conj	_	SpaceAfter=No|start_char=14|end_char=22	none	none	[spk318]
+8	/	/	SYM	_	ExtPos=CCONJ	9	cc	_	SpaceAfter=No|start_char=22|end_char=23	none	none	[spk318]
+9	PHO	PHO	X	_	_	5	conj	_	SpaceAfter=No|start_char=23|end_char=26	none	none	[spk318]
+10	]	]	PUNCT	_	_	5	punct	_	start_char=26|end_char=27	none	none	[spk318]
+11	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	12	expl:pass	_	start_char=28|end_char=30	none	none	[spk318]
+12	moque	moquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=31|end_char=36	none	none	[spk318]
+13	[	[	PUNCT	_	_	14	punct	_	SpaceAfter=No|start_char=37|end_char=38	none	none	[spk318]
+14	=!smok	=!smok	SYM	_	_	12	parataxis	_	start_char=38|end_char=44	none	none	[spk318]
+15	/	/	SYM	_	ExtPos=CCONJ	16	cc	_	SpaceAfter=No|start_char=45|end_char=46	none	none	[spk318]
+16	previous	previous	X	_	Foreign=Yes	14	conj	_	SpaceAfter=No|start_char=46|end_char=54	none	none	[spk318]
+17	/	/	SYM	_	ExtPos=CCONJ	18	cc	_	SpaceAfter=No|start_char=54|end_char=55	none	none	[spk318]
+18	PHO	PHO	X	_	_	14	conj	_	SpaceAfter=No|start_char=55|end_char=58	none	none	[spk318]
+19	]	]	PUNCT	_	_	14	punct	_	start_char=58|end_char=59	none	none	[spk318]
+20	,	,	PUNCT	_	_	31	punct	_	start_char=60|end_char=61	none	none	[spk318]
+21	qu'	que	SCONJ	_	_	31	mark	_	SpaceAfter=No|start_char=62|end_char=65	none	none	[spk318]
+22	ils	eux	PRON	_	Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	31	nsubj	_	start_char=65|end_char=68	none	none	[spk318]
+23	[	[	PUNCT	_	_	24	punct	_	SpaceAfter=No|start_char=69|end_char=70	none	none	[spk318]
+24	=!ki	=!ki	SYM	_	ExtPos=NOUN	22	appos	_	start_char=70|end_char=74	none	none	[spk318]
+25	/	/	SYM	_	ExtPos=CCONJ	26	cc	_	SpaceAfter=No|start_char=75|end_char=76	none	none	[spk318]
+26	previous	previous	X	_	Foreign=Yes	24	conj	_	SpaceAfter=No|start_char=76|end_char=84	none	none	[spk318]
+27	/	/	SYM	_	ExtPos=CCONJ	28	cc	_	SpaceAfter=No|start_char=84|end_char=85	none	none	[spk318]
+28	PHO	PHO	X	_	_	24	conj	_	SpaceAfter=No|start_char=85|end_char=88	none	none	[spk318]
+29	]	]	PUNCT	_	_	24	punct	_	start_char=88|end_char=89	none	none	[spk318]
+30	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	31	expl:pass	_	start_char=90|end_char=92	none	none	[spk318]
+31	moquent	moquer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	conj	_	start_char=93|end_char=100	none	none	[spk318]
+32	[	[	PUNCT	_	_	33	punct	_	SpaceAfter=No|start_char=101|end_char=102	none	none	[spk318]
+33	=!smok	=!smok	SYM	_	ExtPos=PROPN	31	parataxis	_	start_char=102|end_char=108	none	none	[spk318]
+34	/	/	SYM	_	ExtPos=CCONJ	35	cc	_	SpaceAfter=No|start_char=109|end_char=110	none	none	[spk318]
+35	previous	previous	X	_	_	33	conj	_	SpaceAfter=No|start_char=110|end_char=118	none	none	[spk318]
+36	/	/	SYM	_	ExtPos=CCONJ	37	cc	_	SpaceAfter=No|start_char=118|end_char=119	none	none	[spk318]
+37	PHO	PHO	SYM	_	ExtPos=PROPN	33	conj	_	SpaceAfter=No|start_char=119|end_char=122	none	none	[spk318]
+38	]	]	PUNCT	_	_	33	punct	_	start_char=122|end_char=123	none	none	[spk318]
+39	/	/	SYM	_	ExtPos=CCONJ	12	punct	_	SpaceAfter=No|start_char=124|end_char=125	none	none	[spk318]
+
+# sent_id = [spk318] <au34>
+# text = de elle
+1	de	de	ADP	_	_	2	case	_	start_char=0|end_char=2	none	none	[spk318]
+2	elle	lui	PRON	_	Emph=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	0	root	_	SpaceAfter=No|start_char=3|end_char=7	none	none	[spk318]
+
+# sent_id = [spk316] <au35>
+# text = ouais
+1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=5	none	none	[spk316]
+
+# sent_id = [spk316] <au35>
+# text = elle a surtout peur #
+1	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=0|end_char=4	none	none	[spk316]
+2	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=5|end_char=6	none	none	[spk316]
+3	surtout	surtout	ADV	_	_	2	advmod	_	start_char=7|end_char=14	none	none	[spk316]
+4	peur	peur	NOUN	_	Gender=Fem|Number=Sing	2	obj:lvc	_	start_char=15|end_char=19	none	none	[spk316]
+5	#	#	SYM	_	ExtPos=VERB	2	obj	_	SpaceAfter=No|start_char=20|end_char=21	none	none	[spk316]
+
+# sent_id = [spk316] <au35>
+# text = elle le dit un moment donné
+1	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=0|end_char=4	none	none	[spk316]
+2	le	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	start_char=5|end_char=7	none	none	[spk316]
+3	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=8|end_char=11	none	none	[spk316]
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	start_char=12|end_char=14	none	none	[spk316]
+5	moment	moment	NOUN	_	Gender=Masc|Number=Sing	3	obj	_	start_char=15|end_char=21	none	none	[spk316]
+6	donné	donner	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	acl	_	SpaceAfter=No|start_char=22|end_char=27	none	none	[spk316]
+
+# sent_id = [spk316] <au35>
+# text = de poser ?
+1	de	de	ADP	_	_	2	mark	_	start_char=0|end_char=2	none	none	[spk316]
+2	poser	poser	VERB	_	VerbForm=Inf	0	root	_	start_char=3|end_char=8	none	none	[spk316]
+3	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=9|end_char=10	none	none	[spk316]
+
+# sent_id = [spk317] <au36>
+# text = une question
+1	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	2	det	_	start_char=0|end_char=3	none	none	[spk317]
+2	question	question	NOUN	_	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No|start_char=4|end_char=12	none	none	[spk317]
+
+# sent_id = [spk316] <au37>
+# text = ou
+1	ou	ou	CCONJ	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=2	none	none	[spk316]
+
+# sent_id = [spk317] <au38>
+# text = et et une question
+1	et	et	CCONJ	_	_	4	cc	_	start_char=0|end_char=2	none	none	[spk317]
+2	et	et	CCONJ	_	_	1	fixed	_	start_char=3|end_char=5	none	none	[spk317]
+3	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	start_char=6|end_char=9	none	none	[spk317]
+4	question	question	NOUN	_	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No|start_char=10|end_char=18	none	none	[spk317]
+
+# sent_id = [spk316] <au39>
+# text = de de poser des < questions
+1	de	de	ADP	_	_	3	mark	_	start_char=0|end_char=2	none	none	[spk316]
+2	de	de	ADP	_	_	3	mark	_	start_char=3|end_char=5	none	none	[spk316]
+3	poser	poser	VERB	_	VerbForm=Inf	0	root	_	start_char=6|end_char=11	none	none	[spk316]
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	6	det	_	start_char=12|end_char=15	none	none	[spk316]
+5	<	<	SYM	_	ExtPos=VERB	4	fixed	_	start_char=16|end_char=17	none	none	[spk316]
+6	questions	question	NOUN	_	Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No|start_char=18|end_char=27	none	none	[spk316]
+
+# sent_id = [spk317] <au40>
+# text = -tions >
+1	-tions	tion	NOUN	_	Gender=Masc	0	root	_	start_char=0|end_char=6	none	none	[spk317]
+2	>	>	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=7|end_char=8	none	none	[spk317]
+
+# sent_id = [spk316] <au41>
+# text = est-ce que [=!sk2 /previous/PHO] vous vous avez peur
+1	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	SpaceAfter=No|start_char=0|end_char=3	none	none	[spk316]
+2	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	expl:subj	_	start_char=3|end_char=6	none	none	[spk316]
+3	que	que	SCONJ	_	_	13	mark	_	start_char=7|end_char=10	none	none	[spk316]
+4	[	[	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=11|end_char=12	none	none	[spk316]
+5	=!sk2	=!sk2	X	_	_	13	nsubj	_	start_char=12|end_char=17	none	none	[spk316]
+6	/	/	SYM	_	ExtPos=CCONJ	7	cc	_	SpaceAfter=No|start_char=18|end_char=19	none	none	[spk316]
+7	previous	previous	X	_	_	5	conj	_	SpaceAfter=No|start_char=19|end_char=27	none	none	[spk316]
+8	/	/	SYM	_	ExtPos=CCONJ	9	cc	_	SpaceAfter=No|start_char=27|end_char=28	none	none	[spk316]
+9	PHO	PHO	PROPN	_	_	5	conj	_	SpaceAfter=No|start_char=28|end_char=31	none	none	[spk316]
+10	]	]	PUNCT	_	_	5	punct	_	start_char=31|end_char=32	none	none	[spk316]
+11	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	13	nsubj	_	start_char=33|end_char=37	none	none	[spk316]
+12	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	13	iobj	_	start_char=38|end_char=42	none	none	[spk316]
+13	avez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=43|end_char=47	none	none	[spk316]
+14	peur	peur	NOUN	_	Gender=Fem|Number=Sing	13	obj:lvc	_	SpaceAfter=No|start_char=48|end_char=52	none	none	[spk316]
+
+# sent_id = [spk316] <au41>
+# text = de poser des questions ?
+1	de	de	ADP	_	_	2	mark	_	start_char=0|end_char=2	none	none	[spk316]
+2	poser	poser	VERB	_	VerbForm=Inf	0	root	_	start_char=3|end_char=8	none	none	[spk316]
+3	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	4	det	_	start_char=9|end_char=12	none	none	[spk316]
+4	questions	question	NOUN	_	Gender=Fem|Number=Plur	2	obj	_	start_char=13|end_char=22	none	none	[spk316]
+5	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=23|end_char=24	none	none	[spk316]
+
+# sent_id = [spk317] <au42>
+# text = moi parfois [=!i /instantaneous/N] j'ai peur
+1	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	11	dislocated	_	start_char=0|end_char=3	none	none	[spk317]
+2	parfois	parfois	ADV	_	_	1	advmod	_	start_char=4|end_char=11	none	none	[spk317]
+3	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=12|end_char=13	none	none	[spk317]
+4	=!i	=!i	SYM	_	ExtPos=PROPN	1	appos	_	start_char=13|end_char=16	none	none	[spk317]
+5	/	/	SYM	_	ExtPos=CCONJ	6	cc	_	SpaceAfter=No|start_char=17|end_char=18	none	none	[spk317]
+6	instantaneous	instantaneous	X	_	_	4	conj	_	SpaceAfter=No|start_char=18|end_char=31	none	none	[spk317]
+7	/	/	SYM	_	ExtPos=CCONJ	8	cc	_	SpaceAfter=No|start_char=31|end_char=32	none	none	[spk317]
+8	N	N	NOUN	_	_	4	conj	_	SpaceAfter=No|start_char=32|end_char=33	none	none	[spk317]
+9	]	]	PUNCT	_	_	4	punct	_	start_char=33|end_char=34	none	none	[spk317]
+10	j'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	SpaceAfter=No|start_char=35|end_char=37	none	none	[spk317]
+11	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=37|end_char=39	none	none	[spk317]
+12	peur	peur	NOUN	_	Gender=Fem|Number=Sing	11	obj:lvc	_	SpaceAfter=No|start_char=40|end_char=44	none	none	[spk317]
+
+# sent_id = [spk317] <au42>
+# text = que je connais [=!Skone /previous/PHO] personne
+1	que	que	SCONJ	_	_	3	mark	_	start_char=0|end_char=3	none	none	[spk317]
+2	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=4|end_char=6	none	none	[spk317]
+3	connais	connaître	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=7|end_char=14	none	none	[spk317]
+4	[	[	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=15|end_char=16	none	none	[spk317]
+5	=!Skone	=!Skone	X	_	_	3	obj	_	start_char=16|end_char=23	none	none	[spk317]
+6	/	/	SYM	_	ExtPos=CCONJ	7	cc	_	SpaceAfter=No|start_char=24|end_char=25	none	none	[spk317]
+7	previous	previous	X	_	_	5	conj	_	SpaceAfter=No|start_char=25|end_char=33	none	none	[spk317]
+8	/	/	SYM	_	ExtPos=CCONJ	9	cc	_	SpaceAfter=No|start_char=33|end_char=34	none	none	[spk317]
+9	PHO	PHO	PROPN	_	_	5	conj	_	SpaceAfter=No|start_char=34|end_char=37	none	none	[spk317]
+10	]	]	PUNCT	_	_	5	punct	_	start_char=37|end_char=38	none	none	[spk317]
+11	personne	personne	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	5	conj	_	SpaceAfter=No|start_char=39|end_char=47	none	none	[spk317]
+
+# sent_id = [spk317] <au42>
+# text = quand je connais [=!Skone /previous/PHO] pas la personne
+1	quand	quand	SCONJ	_	_	3	mark	_	start_char=0|end_char=5	none	none	[spk317]
+2	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=6|end_char=8	none	none	[spk317]
+3	connais	connaître	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=9|end_char=16	none	none	[spk317]
+4	[	[	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=17|end_char=18	none	none	[spk317]
+5	=!Skone	=!Skone	X	_	_	3	obj	_	start_char=18|end_char=25	none	none	[spk317]
+6	/	/	SYM	_	ExtPos=CCONJ	7	cc	_	SpaceAfter=No|start_char=26|end_char=27	none	none	[spk317]
+7	previous	previous	X	_	_	5	conj	_	SpaceAfter=No|start_char=27|end_char=35	none	none	[spk317]
+8	/	/	SYM	_	ExtPos=CCONJ	9	cc	_	SpaceAfter=No|start_char=35|end_char=36	none	none	[spk317]
+9	PHO	PHO	PROPN	_	_	5	conj	_	SpaceAfter=No|start_char=36|end_char=39	none	none	[spk317]
+10	]	]	PUNCT	_	_	5	punct	_	start_char=39|end_char=40	none	none	[spk317]
+11	pas	pas	ADV	_	Polarity=Neg	13	advmod	_	start_char=41|end_char=44	none	none	[spk317]
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	start_char=45|end_char=47	none	none	[spk317]
+13	personne	personne	NOUN	_	Gender=Fem|Number=Sing	3	obj	_	SpaceAfter=No|start_char=48|end_char=56	none	none	[spk317]
+

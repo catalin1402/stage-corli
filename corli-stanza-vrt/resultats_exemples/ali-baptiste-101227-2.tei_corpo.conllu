@@ -1,0 +1,839 @@
+# sent_id = [CHI] <au0>
+# text = c'est toi xxx .
+1	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	SpaceAfter=No|start_char=0|end_char=2	0.563	1.0808	[CHI]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=2|end_char=5	1.0808	1.5986	[CHI]
+3	toi	toi	PRON	_	Emph=Yes|Number=Sing|Person=2|PronType=Prs	0	root	_	start_char=6|end_char=9	1.5986	2.1164	[CHI]
+4	xxx	xxx	X	_	_	3	dep	_	start_char=10|end_char=13	2.1164	2.6342	[CHI]
+5	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=14|end_char=15	2.6342	3.152	[CHI]
+
+# sent_id = [FAT] <au1>
+# text = c'est bon Baptiste ?
+1	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	SpaceAfter=No|start_char=0|end_char=2	7.587	7.7947999999999995	[FAT]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=2|end_char=5	7.7947999999999995	8.0026	[FAT]
+3	bon	bon	ADJ	_	Gender=Masc|Number=Sing	0	root	_	start_char=6|end_char=9	8.0026	8.2104	[FAT]
+4	Baptiste	Baptiste	PROPN	_	_	3	dislocated	_	start_char=10|end_char=18	8.2104	8.4182	[FAT]
+5	?	?	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=19|end_char=20	8.4182	8.626000000000001	[FAT]
+
+# sent_id = [CHI] <au2>
+# text = oui c'est bon .
+1	oui	oui	INTJ	_	_	4	discourse	_	start_char=0|end_char=3	9.99	10.1862	[CHI]
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No|start_char=4|end_char=6	10.1862	10.382399999999999	[CHI]
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=6|end_char=9	10.382399999999999	10.578599999999998	[CHI]
+4	bon	bon	ADJ	_	Gender=Masc|Number=Sing	0	root	_	start_char=10|end_char=13	10.578599999999998	10.774799999999997	[CHI]
+5	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=14|end_char=15	10.774799999999997	10.970999999999997	[CHI]
+
+# sent_id = [FAT] <au3>
+# text = c'est bon l'orangina ?
+1	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	SpaceAfter=No|start_char=0|end_char=2	11.041	11.202666666666667	[FAT]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=2|end_char=5	11.202666666666667	11.364333333333335	[FAT]
+3	bon	bon	ADJ	_	Gender=Masc|Number=Sing	0	root	_	start_char=6|end_char=9	11.364333333333335	11.526000000000002	[FAT]
+4	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No|start_char=10|end_char=12	11.526000000000002	11.687666666666669	[FAT]
+5	orangina	orangina	NOUN	_	Gender=Masc|Number=Sing	3	dislocated	_	start_char=12|end_char=20	11.687666666666669	11.849333333333336	[FAT]
+6	?	?	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=21|end_char=22	11.849333333333336	12.011000000000003	[FAT]
+
+# sent_id = [CHI] <au4>
+# text = ouais xxx .
+1	ouais	ouais	INTJ	_	_	0	root	_	start_char=0|end_char=5	12.423	12.817666666666666	[CHI]
+2	xxx	xxx	X	_	_	1	dep	_	start_char=6|end_char=9	12.817666666666666	13.212333333333332	[CHI]
+3	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=10|end_char=11	13.212333333333332	13.606999999999998	[CHI]
+
+# sent_id = [CHI] <au5>
+# text = <à la tienne> [=! crie] !
+1	<à	<à	PUNCT	_	_	3	punct	_	start_char=0|end_char=2	14.06	14.219625	[CHI]
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	start_char=3|end_char=5	14.219625	14.37925	[CHI]
+3	tienne>	tienne>	NOUN	_	Gender=Fem|Number=Sing	6	dislocated	_	start_char=6|end_char=13	14.37925	14.538875	[CHI]
+4	[	[	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=14|end_char=15	14.538875	14.698500000000001	[CHI]
+5	=!	=!	X	_	_	6	nsubj	_	start_char=15|end_char=17	14.698500000000001	14.858125000000001	[CHI]
+6	crie	crier	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=18|end_char=22	14.858125000000001	15.017750000000001	[CHI]
+7	]	]	PUNCT	_	_	6	punct	_	start_char=22|end_char=23	15.017750000000001	15.177375000000001	[CHI]
+8	!	!	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=24|end_char=25	15.177375000000001	15.337000000000002	[CHI]
+
+# sent_id = [FAT] <au6>
+# text = ouais ben à la tienne ouais .
+1	ouais	ouais	INTJ	_	_	0	root	_	start_char=0|end_char=5	15.546	15.687000142857142	[FAT]
+2	ben	ben	INTJ	_	_	1	discourse	_	start_char=6|end_char=9	15.687000142857142	15.828000285714285	[FAT]
+3	à	à	ADP	_	_	5	case	_	start_char=10|end_char=11	15.828000285714285	15.969000428571428	[FAT]
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	start_char=12|end_char=14	15.969000428571428	16.11000057142857	[FAT]
+5	tienne	tenir	INTJ	_	_	1	discourse	_	start_char=15|end_char=21	16.11000057142857	16.251000714285713	[FAT]
+6	ouais	ouais	INTJ	_	_	5	discourse	_	start_char=22|end_char=27	16.251000714285713	16.392000857142854	[FAT]
+7	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=28|end_char=29	16.392000857142854	16.533000999999995	[FAT]
+
+# sent_id = [FAT] <au7>
+# text = est-c(e) que <tu veux> [>] +/?
+1	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	SpaceAfter=No|start_char=0|end_char=3	18.164	18.24575	[FAT]
+2	-c(e	-c(e	X	_	_	0	root	_	SpaceAfter=No|start_char=3|end_char=7	18.24575	18.3275	[FAT]
+3	)	)	PUNCT	_	_	2	punct	_	start_char=7|end_char=8	18.3275	18.40925	[FAT]
+4	que	que	SCONJ	_	_	5	case	_	start_char=9|end_char=12	18.40925	18.491	[FAT]
+5	<tu	<tu	PROPN	_	_	2	nmod	_	start_char=13|end_char=16	18.491	18.57275	[FAT]
+6	veux>	veux>	X	_	_	5	flat:name	_	start_char=17|end_char=22	18.57275	18.6545	[FAT]
+7	[	[	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=23|end_char=24	18.6545	18.73625	[FAT]
+8	>	>	SYM	_	ExtPos=VERB	5	parataxis	_	SpaceAfter=No|start_char=24|end_char=25	18.73625	18.817999999999998	[FAT]
+9	]	]	PUNCT	_	_	8	punct	_	start_char=25|end_char=26	18.817999999999998	18.899749999999997	[FAT]
+10	+	+	SYM	_	ExtPos=VERB	5	flat:foreign	_	SpaceAfter=No|start_char=27|end_char=28	18.899749999999997	18.981499999999997	[FAT]
+11	/	/	SYM	_	ExtPos=VERB	10	fixed	_	SpaceAfter=No|start_char=28|end_char=29	18.981499999999997	19.063249999999996	[FAT]
+12	?	?	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=29|end_char=30	19.063249999999996	19.144999999999996	[FAT]
+
+# sent_id = [CHI] <au8>
+# text = <la la la> [<] <la la la la la la la la> [=! chante] ouh !
+1	<la	<la	X	_	_	0	root	_	start_char=0|end_char=3	18.57	18.79174995	[CHI]
+2	la	la	X	_	Foreign=Yes	1	flat:foreign	_	start_char=4|end_char=6	18.79174995	19.0134999	[CHI]
+3	la>	la>	X	_	_	1	flat:foreign	_	start_char=7|end_char=10	19.0134999	19.23524985	[CHI]
+4	[	[	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=11|end_char=12	19.23524985	19.4569998	[CHI]
+5	<	<	SYM	_	ExtPos=VERB	1	flat:foreign	_	SpaceAfter=No|start_char=12|end_char=13	19.4569998	19.678749749999998	[CHI]
+6	]	]	PUNCT	_	_	7	punct	_	start_char=13|end_char=14	19.678749749999998	19.900499699999997	[CHI]
+7	<la	<la	X	_	_	1	flat:foreign	_	start_char=15|end_char=18	19.900499699999997	20.122249649999997	[CHI]
+8	la	la	INTJ	_	_	7	fixed	_	start_char=19|end_char=21	20.122249649999997	20.343999599999997	[CHI]
+9	la	la	INTJ	_	_	7	flat:foreign	_	start_char=22|end_char=24	20.343999599999997	20.565749549999996	[CHI]
+10	la	la	INTJ	_	_	7	flat:foreign	_	start_char=25|end_char=27	20.565749549999996	20.787499499999996	[CHI]
+11	la	la	INTJ	_	_	7	flat:foreign	_	start_char=28|end_char=30	20.787499499999996	21.009249449999995	[CHI]
+12	la	la	INTJ	_	_	7	flat:foreign	_	start_char=31|end_char=33	21.009249449999995	21.230999399999995	[CHI]
+13	la	la	INTJ	_	_	7	flat:foreign	_	start_char=34|end_char=36	21.230999399999995	21.452749349999994	[CHI]
+14	la>	la>	X	_	_	7	flat:foreign	_	start_char=37|end_char=40	21.452749349999994	21.674499299999994	[CHI]
+15	[	[	PUNCT	_	_	16	punct	_	SpaceAfter=No|start_char=41|end_char=42	21.674499299999994	21.896249249999993	[CHI]
+16	=!	=!	SYM	_	_	1	flat:foreign	_	start_char=42|end_char=44	21.896249249999993	22.117999199999993	[CHI]
+
+# sent_id = [CHI] <au8>
+# text = <la la la> [<] <la la la la la la la la> [=! chante] ouh !
+1	chante	chanter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=45|end_char=51	22.117999199999993	22.339749149999992	[CHI]
+2	]	]	PUNCT	_	_	3	punct	_	start_char=51|end_char=52	22.339749149999992	22.561499099999992	[CHI]
+3	ouh	ouh	INTJ	_	_	1	discourse	_	start_char=53|end_char=56	22.561499099999992	22.78324904999999	[CHI]
+4	!	!	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=57|end_char=58	22.78324904999999	23.00499899999999	[CHI]
+
+# sent_id = [FAT] <au9>
+# text = tu veux [^ Syntctx=I expecCons=z realCons=o obliOpt=0] un morceau d(e) pain Baptiste ?
+1	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	2	nsubj	_	start_char=0|end_char=2	24.038	24.11829411764706	[FAT]
+2	veux	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=7	24.11829411764706	24.19858823529412	[FAT]
+3	[	[	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=8|end_char=9	24.19858823529412	24.27888235294118	[FAT]
+4	^	^	PUNCT	_	_	5	punct	_	start_char=9|end_char=10	24.27888235294118	24.359176470588242	[FAT]
+5	Syntctx=I	Syntctx=I	X	_	Foreign=Yes	2	obj	_	start_char=11|end_char=20	24.359176470588242	24.439470588235302	[FAT]
+6	expecCons=z	expecCons=z	X	_	Foreign=Yes	5	flat:foreign	_	start_char=21|end_char=32	24.439470588235302	24.519764705882363	[FAT]
+7	realCons=o	realCons=o	X	_	Foreign=Yes	5	flat:foreign	_	start_char=33|end_char=43	24.519764705882363	24.600058823529423	[FAT]
+8	obliOpt=0	obliOpt=0	X	_	_	5	flat:foreign	_	SpaceAfter=No|start_char=44|end_char=53	24.600058823529423	24.680352941176483	[FAT]
+9	]	]	PUNCT	_	_	5	punct	_	start_char=53|end_char=54	24.680352941176483	24.760647058823544	[FAT]
+10	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	start_char=55|end_char=57	24.760647058823544	24.840941176470604	[FAT]
+11	morceau	morceau	NOUN	_	Gender=Masc|Number=Sing	2	obj	_	start_char=58|end_char=65	24.840941176470604	24.921235294117665	[FAT]
+12	d(	d(	ADP	_	_	13	punct	_	SpaceAfter=No|start_char=66|end_char=68	24.921235294117665	25.001529411764725	[FAT]
+13	e	e	NOUN	_	Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No|start_char=68|end_char=69	25.001529411764725	25.081823529411786	[FAT]
+14	)	)	PUNCT	_	_	13	punct	_	start_char=69|end_char=70	25.081823529411786	25.162117647058846	[FAT]
+15	pain	pain	NOUN	_	Gender=Masc|Number=Sing	11	appos	_	start_char=71|end_char=75	25.162117647058846	25.242411764705906	[FAT]
+16	Baptiste	Baptiste	PROPN	_	_	15	appos	_	start_char=76|end_char=84	25.242411764705906	25.322705882352967	[FAT]
+17	?	?	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=85|end_char=86	25.322705882352967	25.403000000000027	[FAT]
+
+# sent_id = [CHI] <au10>
+# text = oui un morceau .
+1	oui	oui	INTJ	_	_	3	discourse	_	start_char=0|end_char=3	29.372999	29.89699925	[CHI]
+2	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	start_char=4|end_char=6	29.89699925	30.4209995	[CHI]
+3	morceau	morceau	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=7|end_char=14	30.4209995	30.94499975	[CHI]
+4	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=15|end_char=16	30.94499975	31.469	[CHI]
+
+# sent_id = [CHI] <au11>
+# text = j(e) veux [^ Syntctx=I expecCons=z realCons=o obliOpt=0] un (g)ros .
+1	j(	j(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=2	31.427999	31.532874	[CHI]
+2	e	e	SYM	_	_	4	discourse	_	SpaceAfter=No|start_char=2|end_char=3	31.532874	31.637749	[CHI]
+3	)	)	PUNCT	_	_	2	punct	_	start_char=3|end_char=4	31.637749	31.742624	[CHI]
+4	veux	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=5|end_char=9	31.742624	31.847499	[CHI]
+5	[	[	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=10|end_char=11	31.847499	31.952374	[CHI]
+6	^	^	PUNCT	_	_	7	punct	_	start_char=11|end_char=12	31.952374	32.057249	[CHI]
+7	Syntctx=I	Syntctx=I	X	_	_	4	parataxis	_	start_char=13|end_char=22	32.057249	32.162124	[CHI]
+8	expecCons=z	expecCons=z	SYM	_	_	7	flat:foreign	_	start_char=23|end_char=34	32.162124	32.266999	[CHI]
+9	realCons=o	realCons=o	X	_	_	7	flat:foreign	_	start_char=35|end_char=45	32.266999	32.371874	[CHI]
+10	obliOpt=0	obliOpt=0	X	_	_	7	flat:foreign	_	SpaceAfter=No|start_char=46|end_char=55	32.371874	32.476749	[CHI]
+11	]	]	PUNCT	_	_	7	punct	_	start_char=55|end_char=56	32.476749	32.581624	[CHI]
+12	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	start_char=57|end_char=59	32.581624	32.686499	[CHI]
+13	(	(	PUNCT	_	_	14	punct	_	SpaceAfter=No|start_char=60|end_char=61	32.686499	32.791374	[CHI]
+14	g)	g)	NOUN	_	_	7	appos	_	SpaceAfter=No|start_char=61|end_char=63	32.791374	32.896249	[CHI]
+15	ros	ros	NOUN	_	Gender=Masc	14	nmod	_	start_char=63|end_char=66	32.896249	33.001124	[CHI]
+16	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=67|end_char=68	33.001124	33.105999	[CHI]
+
+# sent_id = [CHI] <au12>
+# text = un (g)ros chocolat .
+1	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	reparandum	_	start_char=0|end_char=2	33.453999	33.72399933333334	[CHI]
+2	(	(	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=3|end_char=4	33.72399933333334	33.993999666666674	[CHI]
+3	g)	g)	NOUN	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|start_char=4|end_char=6	33.993999666666674	34.26400000000001	[CHI]
+4	ros	ros	INTJ	_	_	3	discourse	_	start_char=6|end_char=9	34.26400000000001	34.534000333333346	[CHI]
+5	chocolat	chocolat	NOUN	_	Gender=Masc|Number=Sing	3	nmod	_	start_char=10|end_char=18	34.534000333333346	34.80400066666668	[CHI]
+6	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=19|end_char=20	34.80400066666668	35.07400100000002	[CHI]
+
+# sent_id = [MOT] <au13>
+# text = tu veux [^ Syntctx=I expecCons=z realCons=o obliOpt=0] un gros chocolat ou un gros morceau d(e) pain ?
+1	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	2	nsubj	_	start_char=0|end_char=2	37.442001	37.54871519047619	[MOT]
+2	veux	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=7	37.54871519047619	37.65542938095238	[MOT]
+3	[	[	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=8|end_char=9	37.65542938095238	37.76214357142857	[MOT]
+4	^	^	PUNCT	_	_	5	punct	_	start_char=9|end_char=10	37.76214357142857	37.868857761904756	[MOT]
+5	Syntctx=I	Syntctx=I	X	_	Foreign=Yes	2	obj	_	start_char=11|end_char=20	37.868857761904756	37.975571952380946	[MOT]
+6	expecCons=z	expecCons=z	X	_	_	5	flat:foreign	_	start_char=21|end_char=32	37.975571952380946	38.082286142857136	[MOT]
+7	realCons=o	realCons=o	X	_	Foreign=Yes	5	flat:foreign	_	start_char=33|end_char=43	38.082286142857136	38.189000333333325	[MOT]
+8	obliOpt=0	obliOpt=0	X	_	_	5	flat:foreign	_	SpaceAfter=No|start_char=44|end_char=53	38.189000333333325	38.295714523809515	[MOT]
+9	]	]	PUNCT	_	_	5	punct	_	start_char=53|end_char=54	38.295714523809515	38.402428714285705	[MOT]
+10	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	start_char=55|end_char=57	38.402428714285705	38.509142904761894	[MOT]
+11	gros	gros	ADJ	_	Gender=Masc	12	amod	_	start_char=58|end_char=62	38.509142904761894	38.615857095238084	[MOT]
+12	chocolat	chocolat	NOUN	_	Gender=Masc|Number=Sing	5	appos	_	start_char=63|end_char=71	38.615857095238084	38.722571285714274	[MOT]
+13	ou	ou	CCONJ	_	_	16	cc	_	start_char=72|end_char=74	38.722571285714274	38.829285476190464	[MOT]
+14	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	start_char=75|end_char=77	38.829285476190464	38.93599966666665	[MOT]
+15	gros	gros	ADJ	_	Gender=Masc	16	amod	_	start_char=78|end_char=82	38.93599966666665	39.04271385714284	[MOT]
+16	morceau	morceau	NOUN	_	Gender=Masc|Number=Sing	5	conj	_	start_char=83|end_char=90	39.04271385714284	39.14942804761903	[MOT]
+17	d(	d(	ADP	_	_	18	punct	_	SpaceAfter=No|start_char=91|end_char=93	39.14942804761903	39.25614223809522	[MOT]
+18	e	e	NOUN	_	Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No|start_char=93|end_char=94	39.25614223809522	39.36285642857141	[MOT]
+19	)	)	PUNCT	_	_	18	punct	_	start_char=94|end_char=95	39.36285642857141	39.4695706190476	[MOT]
+20	pain	pain	NOUN	_	Gender=Masc|Number=Sing	16	appos	_	start_char=96|end_char=100	39.4695706190476	39.57628480952379	[MOT]
+21	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=101|end_char=102	39.57628480952379	39.68299899999998	[MOT]
+
+# sent_id = [CHI] <au14>
+# text = un (g)ros .
+1	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	reparandum	_	start_char=0|end_char=2	41.784	41.9966	[CHI]
+2	(	(	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=3|end_char=4	41.9966	42.2092	[CHI]
+3	g)	g)	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No|start_char=4|end_char=6	42.2092	42.421800000000005	[CHI]
+4	ros	ros	NOUN	_	Gender=Masc|Number=Sing	3	nmod	_	start_char=6|end_char=9	42.421800000000005	42.63440000000001	[CHI]
+5	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=10|end_char=11	42.63440000000001	42.84700000000001	[CHI]
+
+# sent_id = [CHI] <au15>
+# text = un (g)ros hum .
+1	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	reparandum	_	start_char=0|end_char=2	43.084999	43.299666	[CHI]
+2	(	(	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=3|end_char=4	43.299666	43.514333	[CHI]
+3	g)	g)	X	_	_	0	root	_	SpaceAfter=No|start_char=4|end_char=6	43.514333	43.729	[CHI]
+4	ros	ros	X	_	Foreign=Yes	3	flat:name	_	start_char=6|end_char=9	43.729	43.943667	[CHI]
+5	hum	hum	INTJ	_	_	3	discourse	_	start_char=10|end_char=13	43.943667	44.158333999999996	[CHI]
+6	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=14|end_char=15	44.158333999999996	44.373000999999995	[CHI]
+
+# sent_id = [CHI] <au16>
+# text = et un chocolat .
+1	et	et	CCONJ	_	_	3	cc	_	start_char=0|end_char=2	45.441002	45.86925125	[CHI]
+2	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	start_char=3|end_char=5	45.86925125	46.2975005	[CHI]
+3	chocolat	chocolat	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=6|end_char=14	46.2975005	46.72574975	[CHI]
+4	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=15|end_char=16	46.72574975	47.153999	[CHI]
+
+# sent_id = [MOT] <au17>
+# text = tu veux du chocolat ?
+1	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	2	nsubj	_	start_char=0|end_char=2	47.884998	48.01942685714286	[MOT]
+2	veux	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=7	48.01942685714286	48.15385571428572	[MOT]
+3-4	du	_	_	_	_	_	_	_	start_char=8|end_char=10	48.15385571428572	48.288284571428576	[MOT]
+3	de	de	ADP	_	_	5	case	_	_	48.288284571428576	48.422713428571434	[MOT]
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_	48.422713428571434	48.55714228571429	[MOT]
+5	chocolat	chocolat	NOUN	_	Gender=Masc|Number=Sing	2	obl:arg	_	start_char=11|end_char=19	48.55714228571429	48.69157114285715	[MOT]
+6	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=20|end_char=21	48.69157114285715	48.82600000000001	[MOT]
+
+# sent_id = [CHI] <au18>
+# text = oui .
+1	oui	oui	INTJ	_	_	0	root	_	start_char=0|end_char=3	48.866001	49.081001	[CHI]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=4|end_char=5	49.081001	49.296001000000004	[CHI]
+
+# sent_id = [FAT] <au19>
+# text = i(l)s sont [^ Syntctx=P expecCons=t realCons=o obliOpt=0] où les p(e)tits Kinder i(l)s sont finis ?
+1	i(	i(	SYM	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=2	57.394001	57.46558429166667	[FAT]
+2	l	l	NOUN	_	_	8	parataxis	_	SpaceAfter=No|start_char=2|end_char=3	57.46558429166667	57.53716758333334	[FAT]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=3|end_char=4	57.53716758333334	57.60875087500001	[FAT]
+4	s	s	X	_	ExtPos=PROPN	8	nsubj	_	start_char=4|end_char=5	57.60875087500001	57.68033416666668	[FAT]
+5	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=6|end_char=10	57.68033416666668	57.75191745833335	[FAT]
+6	[	[	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=11|end_char=12	57.75191745833335	57.82350075000002	[FAT]
+7	^	^	PUNCT	_	_	8	punct	_	start_char=12|end_char=13	57.82350075000002	57.89508404166669	[FAT]
+8	Syntctx	Syntctx	SYM	_	ExtPos=PROPN	0	root	_	SpaceAfter=No|start_char=14|end_char=21	57.89508404166669	57.96666733333336	[FAT]
+9	=P	=P	SYM	_	_	8	flat:foreign	_	start_char=21|end_char=23	57.96666733333336	58.03825062500003	[FAT]
+10	expecCons=t	expecCons=t	SYM	_	_	8	nmod	_	start_char=24|end_char=35	58.03825062500003	58.1098339166667	[FAT]
+11	realCons=o	realCons=o	X	_	Foreign=Yes	8	flat:foreign	_	start_char=36|end_char=46	58.1098339166667	58.18141720833337	[FAT]
+12	obliOpt=0	obliOpt=0	SYM	_	ExtPos=PROPN	8	flat:foreign	_	SpaceAfter=No|start_char=47|end_char=56	58.18141720833337	58.25300050000004	[FAT]
+13	]	]	PUNCT	_	_	8	punct	_	start_char=56|end_char=57	58.25300050000004	58.32458379166671	[FAT]
+14	où	où	PRON	_	PronType=Rel	23	obl:mod	_	start_char=58|end_char=60	58.32458379166671	58.39616708333338	[FAT]
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	start_char=61|end_char=64	58.39616708333338	58.46775037500005	[FAT]
+16	p(e)tits	p(e)tits	X	_	Foreign=Yes	23	nsubj:pass	_	start_char=65|end_char=73	58.46775037500005	58.53933366666672	[FAT]
+17	Kinder	Kinder	X	_	Foreign=Yes	16	flat:foreign	_	start_char=74|end_char=80	58.53933366666672	58.61091695833339	[FAT]
+18	i(	i(	SYM	_	_	19	punct	_	SpaceAfter=No|start_char=81|end_char=83	58.61091695833339	58.68250025000006	[FAT]
+19	l	le	X	_	_	16	flat:foreign	_	SpaceAfter=No|start_char=83|end_char=84	58.68250025000006	58.75408354166673	[FAT]
+20	)	)	PUNCT	_	_	16	punct	_	SpaceAfter=No|start_char=84|end_char=85	58.75408354166673	58.8256668333334	[FAT]
+21	s	s	X	_	_	23	nsubj:pass	_	start_char=85|end_char=86	58.8256668333334	58.89725012500007	[FAT]
+22	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	aux:pass	_	start_char=87|end_char=91	58.89725012500007	58.96883341666674	[FAT]
+23	finis	finir	VERB	_	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	8	acl:relcl	_	start_char=92|end_char=97	58.96883341666674	59.04041670833341	[FAT]
+24	?	?	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=98|end_char=99	59.04041670833341	59.11200000000008	[FAT]
+
+# sent_id = [MOT] <au20>
+# text = oh non i(l)s sont là .
+1	oh	oh	INTJ	_	_	7	discourse	_	start_char=0|end_char=2	59.095001	59.228445444444446	[MOT]
+2	non	non	ADV	_	Polarity=Neg	7	discourse	_	start_char=3|end_char=6	59.228445444444446	59.36188988888889	[MOT]
+3	i(	i(	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=7|end_char=9	59.36188988888889	59.49533433333333	[MOT]
+4	l	le	PROPN	_	_	7	dislocated	_	SpaceAfter=No|start_char=9|end_char=10	59.49533433333333	59.628778777777775	[MOT]
+5	)	)	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=10|end_char=11	59.628778777777775	59.76222322222222	[MOT]
+6	s	s	X	_	_	7	nsubj	_	start_char=11|end_char=12	59.76222322222222	59.89566766666666	[MOT]
+7	sont	être	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=13|end_char=17	59.89566766666666	60.029112111111104	[MOT]
+8	là	là	ADV	_	_	7	advmod	_	start_char=18|end_char=20	60.029112111111104	60.16255655555555	[MOT]
+9	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=21|end_char=22	60.16255655555555	60.29600099999999	[MOT]
+
+# sent_id = [MOT] <au21>
+# text = comment [^ Syntctx=P expecCons=t realCons=o obliOpt=0] on demande Baptiste ?
+1	comment	comment	ADV	_	PronType=Int	11	advmod	_	start_char=0|end_char=7	63.308998	63.428229	[MOT]
+2	[	[	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=8|end_char=9	63.428229	63.54746	[MOT]
+3	^	^	PUNCT	_	_	4	punct	_	start_char=9|end_char=10	63.54746	63.666691	[MOT]
+4	Syntctx	Syntctx	PROPN	_	_	11	nsubj	_	SpaceAfter=No|start_char=11|end_char=18	63.666691	63.785922	[MOT]
+5	=P	=P	SYM	_	_	4	flat:foreign	_	start_char=18|end_char=20	63.785922	63.905153	[MOT]
+6	expecCons=t	expecCons=t	X	_	_	4	flat:foreign	_	start_char=21|end_char=32	63.905153	64.024384	[MOT]
+7	realCons=o	realCons=o	X	_	_	4	flat:foreign	_	start_char=33|end_char=43	64.024384	64.143615	[MOT]
+8	obliOpt=0	obliOpt=0	X	_	_	4	flat:foreign	_	SpaceAfter=No|start_char=44|end_char=53	64.143615	64.262846	[MOT]
+9	]	]	PUNCT	_	_	4	punct	_	start_char=53|end_char=54	64.262846	64.382077	[MOT]
+10	on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nsubj	_	start_char=55|end_char=57	64.382077	64.501308	[MOT]
+11	demande	demander	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=58|end_char=65	64.501308	64.620539	[MOT]
+12	Baptiste	Baptiste	PROPN	_	_	11	obj	_	start_char=66|end_char=74	64.620539	64.73977	[MOT]
+13	?	?	PUNCT	_	_	11	punct	_	SpaceAfter=No|start_char=75|end_char=76	64.73977	64.85900099999999	[MOT]
+
+# sent_id = [CHI] <au22>
+# text = je sais p(l)us .
+1	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=2	65.858002	66.07942985714286	[CHI]
+2	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=7	66.07942985714286	66.30085771428571	[CHI]
+3	p(	p(	X	_	_	2	obj	_	SpaceAfter=No|start_char=8|end_char=10	66.30085771428571	66.52228557142857	[CHI]
+4	l	le	X	_	_	2	obj	_	SpaceAfter=No|start_char=10|end_char=11	66.52228557142857	66.74371342857143	[CHI]
+5	)	)	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=11|end_char=12	66.74371342857143	66.96514128571428	[CHI]
+6	us	us	INTJ	_	_	2	discourse	_	start_char=12|end_char=14	66.96514128571428	67.18656914285714	[CHI]
+7	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=15|end_char=16	67.18656914285714	67.407997	[CHI]
+
+# sent_id = [MOT] <au23>
+# text = comment ?
+1	comment	comment	ADV	_	PronType=Int	0	root	_	start_char=0|end_char=7	67.57	67.8400005	[MOT]
+2	?	?	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=8|end_char=9	67.8400005	68.11000100000001	[MOT]
+
+# sent_id = [CHI] <au24>
+# text = xxx !
+1	xxx	xxx	X	_	_	0	root	_	start_char=0|end_char=3	68.232002	68.8095015	[CHI]
+2	!	!	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=4|end_char=5	68.8095015	69.387001	[CHI]
+
+# sent_id = [MOT] <au25>
+# text = s'il te plaît .
+1	s'	si	SCONJ	_	_	4	mark	_	SpaceAfter=No|start_char=0|end_char=2	69.491997	69.6033984	[MOT]
+2	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=2|end_char=4	69.6033984	69.71479980000001	[MOT]
+3	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	4	obj	_	start_char=5|end_char=7	69.71479980000001	69.82620120000001	[MOT]
+4	plaît	plaire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=8|end_char=13	69.82620120000001	69.93760260000002	[MOT]
+5	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=14|end_char=15	69.93760260000002	70.04900400000002	[MOT]
+
+# sent_id = [FAT] <au26>
+# text = s'il te plaît qui ?
+1	s'	si	SCONJ	_	_	4	mark	_	SpaceAfter=No|start_char=0|end_char=2	70.316002	70.47750233333333	[FAT]
+2	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=2|end_char=4	70.47750233333333	70.63900266666667	[FAT]
+3	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	4	iobj	_	start_char=5|end_char=7	70.63900266666667	70.800503	[FAT]
+4	plaît	plaire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=8|end_char=13	70.800503	70.96200333333334	[FAT]
+5	qui	qui	PRON	_	PronType=Rel	4	nsubj	_	start_char=14|end_char=17	70.96200333333334	71.12350366666668	[FAT]
+6	?	?	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=18|end_char=19	71.12350366666668	71.28500400000001	[FAT]
+
+# sent_id = [CHI] <au27>
+# text = ouh <xxx> [>] .
+1	ouh	ouh	INTJ	_	_	2	discourse	_	start_char=0|end_char=3	73.300003	73.508836	[CHI]
+2	<xxx>	<xxx>	X	_	_	0	root	_	start_char=4|end_char=9	73.508836	73.717669	[CHI]
+3	[	[	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=10|end_char=11	73.717669	73.926502	[CHI]
+4	>	>	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=11|end_char=12	73.926502	74.135335	[CHI]
+5	]	]	PUNCT	_	_	2	punct	_	start_char=12|end_char=13	74.135335	74.344168	[CHI]
+6	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=14|end_char=15	74.344168	74.553001	[CHI]
+
+# sent_id = [FAT] <au28>
+# text = <s'il te plaît> [<] qui ?
+1	<s'	<s'	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=3	73.850998	73.95866488888889	[FAT]
+2	il	lui	X	_	_	0	root	_	start_char=3|end_char=5	73.95866488888889	74.06633177777778	[FAT]
+3	te	toi	X	_	Foreign=Yes	2	flat:foreign	_	start_char=6|end_char=8	74.06633177777778	74.17399866666666	[FAT]
+4	plaît>	plaît>	X	_	_	2	flat:foreign	_	start_char=9|end_char=15	74.17399866666666	74.28166555555555	[FAT]
+5	[	[	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=16|end_char=17	74.28166555555555	74.38933244444443	[FAT]
+6	<	<	SYM	_	ExtPos=VERB	2	conj	_	SpaceAfter=No|start_char=17|end_char=18	74.38933244444443	74.49699933333332	[FAT]
+7	]	]	PUNCT	_	_	6	punct	_	start_char=18|end_char=19	74.49699933333332	74.6046662222222	[FAT]
+8	qui	qui	PRON	_	PronType=Rel	2	dep	_	start_char=20|end_char=23	74.6046662222222	74.71233311111109	[FAT]
+9	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=24|end_char=25	74.71233311111109	74.81999999999998	[FAT]
+
+# sent_id = [CHI] <au29>
+# text = xxx chocolat .
+1	xxx	xxx	X	_	_	2	dep	_	start_char=0|end_char=3	74.786003	75.30266833333333	[CHI]
+2	chocolat	chocolat	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=4|end_char=12	75.30266833333333	75.81933366666667	[CHI]
+3	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=13|end_char=14	75.81933366666667	76.335999	[CHI]
+
+# sent_id = [CHI] <au30>
+# text = ah oui c'est ça !
+1	ah	ah	INTJ	_	_	5	discourse	_	start_char=0|end_char=2	76.404999	76.57049966666668	[CHI]
+2	oui	oui	INTJ	_	_	5	discourse	_	start_char=3|end_char=6	76.57049966666668	76.73600033333335	[CHI]
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No|start_char=7|end_char=9	76.73600033333335	76.90150100000002	[CHI]
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=9|end_char=12	76.90150100000002	77.0670016666667	[CHI]
+5	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	0	root	_	start_char=13|end_char=15	77.0670016666667	77.23250233333337	[CHI]
+6	!	!	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=16|end_char=17	77.23250233333337	77.39800300000005	[CHI]
+
+# sent_id = [MOT] <au31>
+# text = s'il te plaît qui Baptiste ?
+1	s'	si	SCONJ	_	_	4	mark	_	SpaceAfter=No|start_char=0|end_char=2	80.028	80.249429	[MOT]
+2	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=2|end_char=4	80.249429	80.470858	[MOT]
+3	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	4	iobj	_	start_char=5|end_char=7	80.470858	80.69228700000001	[MOT]
+4	plaît	plaire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=8|end_char=13	80.69228700000001	80.91371600000001	[MOT]
+5	qui	qui	PRON	_	PronType=Rel	4	nsubj	_	start_char=14|end_char=17	80.91371600000001	81.13514500000001	[MOT]
+6	Baptiste	Baptiste	PROPN	_	_	4	nsubj	_	start_char=18|end_char=26	81.13514500000001	81.35657400000001	[MOT]
+7	?	?	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=27|end_char=28	81.35657400000001	81.57800300000001	[MOT]
+
+# sent_id = [MOT] <au32>
+# text = comment [^ Syntctx=P expecCons=t realCons=o obliOpt=0] on dit ?
+1	comment	comment	ADV	_	PronType=Int	11	advmod	_	start_char=0|end_char=7	81.119003	81.20608616666667	[MOT]
+2	[	[	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=8|end_char=9	81.20608616666667	81.29316933333334	[MOT]
+3	^	^	PUNCT	_	_	4	punct	_	start_char=9|end_char=10	81.29316933333334	81.38025250000001	[MOT]
+4	Syntctx	Syntctx	PROPN	_	_	11	nsubj	_	SpaceAfter=No|start_char=11|end_char=18	81.38025250000001	81.46733566666668	[MOT]
+5	=P	=P	SYM	_	_	4	punct	_	start_char=18|end_char=20	81.46733566666668	81.55441883333336	[MOT]
+6	expecCons=t	expecCons=t	X	_	_	4	flat:foreign	_	start_char=21|end_char=32	81.55441883333336	81.64150200000003	[MOT]
+7	realCons=o	realCons=o	X	_	_	4	flat:foreign	_	start_char=33|end_char=43	81.64150200000003	81.7285851666667	[MOT]
+8	obliOpt=0	obliOpt=0	X	_	_	4	flat:foreign	_	SpaceAfter=No|start_char=44|end_char=53	81.7285851666667	81.81566833333338	[MOT]
+9	]	]	PUNCT	_	_	4	punct	_	start_char=53|end_char=54	81.81566833333338	81.90275150000005	[MOT]
+10	on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nsubj	_	start_char=55|end_char=57	81.90275150000005	81.98983466666672	[MOT]
+11	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=58|end_char=61	81.98983466666672	82.0769178333334	[MOT]
+12	?	?	PUNCT	_	_	11	punct	_	SpaceAfter=No|start_char=62|end_char=63	82.0769178333334	82.16400100000007	[MOT]
+
+# sent_id = [CHI] <au33>
+# text = s'il te plaît maman .
+1	s'	si	SCONJ	_	_	4	mark	_	SpaceAfter=No|start_char=0|end_char=2	82.877998	83.14783200000001	[CHI]
+2	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=2|end_char=4	83.14783200000001	83.41766600000001	[CHI]
+3	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	4	obj	_	start_char=5|end_char=7	83.41766600000001	83.68750000000001	[CHI]
+4	plaît	plaire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=8|end_char=13	83.68750000000001	83.95733400000002	[CHI]
+5	maman	maman	NOUN	_	Gender=Fem|Number=Sing	4	obj	_	start_char=14|end_char=19	83.95733400000002	84.22716800000002	[CHI]
+6	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=20|end_char=21	84.22716800000002	84.49700200000002	[CHI]
+
+# sent_id = [FAT] <au34>
+# text = <voilà> [>] .
+1	<voilà>	<voilà>	PROPN	_	_	0	root	_	start_char=0|end_char=7	84.531998	84.7211978	[FAT]
+2	[	[	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=8|end_char=9	84.7211978	84.9103976	[FAT]
+3	>	>	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=9|end_char=10	84.9103976	85.0995974	[FAT]
+4	]	]	PUNCT	_	_	1	punct	_	start_char=10|end_char=11	85.0995974	85.28879719999999	[FAT]
+5	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=12|end_char=13	85.28879719999999	85.47799699999999	[FAT]
+
+# sent_id = [MOT] <au35>
+# text = <c'est bien mon> [<] chéri .
+1	<c'	<c'	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=0|end_char=3	84.572998	84.70199833333334	[MOT]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=3|end_char=6	84.70199833333334	84.83099866666667	[MOT]
+3	bien	bien	INTJ	_	_	8	discourse	_	start_char=7|end_char=11	84.83099866666667	84.95999900000001	[MOT]
+4	mon>	mon>	X	_	_	8	dislocated	_	start_char=12|end_char=16	84.95999900000001	85.08899933333335	[MOT]
+5	[	[	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=17|end_char=18	85.08899933333335	85.21799966666669	[MOT]
+6	<	<	SYM	_	ExtPos=VERB	8	discourse	_	SpaceAfter=No|start_char=18|end_char=19	85.21799966666669	85.34700000000002	[MOT]
+7	]	]	PUNCT	_	_	6	punct	_	start_char=19|end_char=20	85.34700000000002	85.47600033333336	[MOT]
+8	chéri	chérir	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=21|end_char=26	85.47600033333336	85.6050006666667	[MOT]
+9	.	.	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=27|end_char=28	85.6050006666667	85.73400100000003	[MOT]
+
+# sent_id = [MOT] <au36>
+# text = tiens .
+1	tiens	tenir	INTJ	_	_	0	root	_	start_char=0|end_char=5	87.602997	87.84099950000001	[MOT]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=6|end_char=7	87.84099950000001	88.079002	[MOT]
+
+# sent_id = [CHI] <au37>
+# text = merci !
+1	merci	merci	INTJ	_	_	0	root	_	start_char=0|end_char=5	90.197998	90.65349950000001	[CHI]
+2	!	!	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=6|end_char=7	90.65349950000001	91.109001	[CHI]
+
+# sent_id = [CHI] <au38>
+# text = i(l) y a xxx # dessus .
+1	i(	i(	SYM	_	_	2	case	_	SpaceAfter=No|start_char=0|end_char=2	91.462997	91.70488611111111	[CHI]
+2	l	l	NOUN	_	_	5	dislocated	_	SpaceAfter=No|start_char=2|end_char=3	91.70488611111111	91.94677522222221	[CHI]
+3	)	)	PUNCT	_	_	2	punct	_	start_char=3|end_char=4	91.94677522222221	92.18866433333332	[CHI]
+4	y	y	PRON	_	Person=3|PronType=Prs	5	expl:comp	_	start_char=5|end_char=6	92.18866433333332	92.43055344444443	[CHI]
+5	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=7|end_char=8	92.43055344444443	92.67244255555553	[CHI]
+6	xxx	xxx	X	_	_	5	obj	_	start_char=9|end_char=12	92.67244255555553	92.91433166666664	[CHI]
+7	#	#	SYM	_	ExtPos=VERB	5	obj	_	start_char=13|end_char=14	92.91433166666664	93.15622077777775	[CHI]
+8	dessus	dessus	ADV	_	_	5	advmod	_	start_char=15|end_char=21	93.15622077777775	93.39810988888885	[CHI]
+9	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=22|end_char=23	93.39810988888885	93.63999899999996	[CHI]
+
+# sent_id = [MOT] <au39>
+# text = tu veux du pain ?
+1	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	2	nsubj	_	start_char=0|end_char=2	94.459	94.57757157142858	[MOT]
+2	veux	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=7	94.57757157142858	94.69614314285715	[MOT]
+3-4	du	_	_	_	_	_	_	_	start_char=8|end_char=10	94.69614314285715	94.81471471428573	[MOT]
+3	de	de	ADP	_	_	5	case	_	_	94.81471471428573	94.9332862857143	[MOT]
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_	94.9332862857143	95.05185785714288	[MOT]
+5	pain	pain	NOUN	_	Gender=Masc|Number=Sing	2	obl:arg	_	start_char=11|end_char=15	95.05185785714288	95.17042942857145	[MOT]
+6	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=16|end_char=17	95.17042942857145	95.28900100000003	[MOT]
+
+# sent_id = [MOT] <au40>
+# text = d'accord .
+1	d'	de	ADP	_	ExtPos=ADP	0	root	_	SpaceAfter=No|start_char=0|end_char=2	95.597	95.89300033333333	[MOT]
+2	accord	accord	NOUN	_	Gender=Masc|Number=Sing	1	fixed	_	start_char=2|end_char=8	95.89300033333333	96.18900066666667	[MOT]
+3	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=9|end_char=10	96.18900066666667	96.48500100000001	[MOT]
+
+# sent_id = [MOT] <au41>
+# text = p(e)tit morceau de pain avec ?
+1	p(	p(	X	_	_	5	punct	_	SpaceAfter=No|start_char=0|end_char=2	96.379997	96.541886	[MOT]
+2	e	e	X	_	_	5	reparandum	_	SpaceAfter=No|start_char=2|end_char=3	96.541886	96.70377500000001	[MOT]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=3|end_char=4	96.70377500000001	96.86566400000001	[MOT]
+4	tit	tit	INTJ	_	_	5	discourse	_	start_char=4|end_char=7	96.86566400000001	97.02755300000001	[MOT]
+5	morceau	morceau	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=8|end_char=15	97.02755300000001	97.18944200000001	[MOT]
+6	de	de	ADP	_	_	7	case	_	start_char=16|end_char=18	97.18944200000001	97.35133100000002	[MOT]
+7	pain	pain	NOUN	_	Gender=Masc|Number=Sing	5	nmod	_	start_char=19|end_char=23	97.35133100000002	97.51322000000002	[MOT]
+8	avec	avec	ADP	_	_	5	dep	_	start_char=24|end_char=28	97.51322000000002	97.67510900000002	[MOT]
+9	?	?	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=29|end_char=30	97.67510900000002	97.83699800000002	[MOT]
+
+# sent_id = [CHI] <au42>
+# text = xxx .
+1	xxx	xxx	X	_	_	0	root	_	start_char=0|end_char=3	97.901001	99.1954995	[CHI]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=4|end_char=5	99.1954995	100.489998	[CHI]
+
+# sent_id = [MOT] <au43>
+# text = tiens mon chat .
+1	tiens	tenir	INTJ	_	_	3	discourse	_	start_char=0|end_char=5	100.710999	100.97074925	[MOT]
+2	mon	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	3	det	_	start_char=6|end_char=9	100.97074925	101.2304995	[MOT]
+3	chat	chat	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=10|end_char=14	101.2304995	101.49024974999999	[MOT]
+4	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=15|end_char=16	101.49024974999999	101.74999999999999	[MOT]
+
+# sent_id = [MOT] <au44>
+# text = tiens !
+1	tiens	tenir	INTJ	_	_	0	root	_	start_char=0|end_char=5	104.397003	104.7800025	[MOT]
+2	!	!	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=6|end_char=7	104.7800025	105.163002	[MOT]
+
+# sent_id = [CHI] <au45>
+# text = ah c'est quoi ?
+1	ah	ah	INTJ	_	_	4	discourse	_	start_char=0|end_char=2	113.470001	113.8218	[CHI]
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No|start_char=3|end_char=5	113.8218	114.173599	[CHI]
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=5|end_char=8	114.173599	114.525398	[CHI]
+4	quoi	quoi	PRON	_	PronType=Int	0	root	_	start_char=9|end_char=13	114.525398	114.877197	[CHI]
+5	?	?	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=14|end_char=15	114.877197	115.228996	[CHI]
+
+# sent_id = [CHI] <au46>
+# text = ça c'est chocolat ?
+1	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	dislocated	_	start_char=0|end_char=2	119.025002	119.3524022	[CHI]
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No|start_char=3|end_char=5	119.3524022	119.6798024	[CHI]
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=5|end_char=8	119.6798024	120.0072026	[CHI]
+4	chocolat	chocolat	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=9|end_char=17	120.0072026	120.3346028	[CHI]
+5	?	?	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=18|end_char=19	120.3346028	120.662003	[CHI]
+
+# sent_id = [CHI] <au47>
+# text = xxx .
+1	xxx	xxx	X	_	_	0	root	_	start_char=0|end_char=3	120.783997	121.3674965	[CHI]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=4|end_char=5	121.3674965	121.950996	[CHI]
+
+# sent_id = [CHI] <au48>
+# text = xxx .
+1	xxx	xxx	X	_	_	0	root	_	start_char=0|end_char=3	124.905998	125.60250099999999	[CHI]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=4|end_char=5	125.60250099999999	126.299004	[CHI]
+
+# sent_id = [FAT] <au49>
+# text = qu'est-c(e) que tu fais là ?
+1	qu'	que	PRON	_	PronType=Int	0	root	_	SpaceAfter=No|start_char=0|end_char=3	128.128006	128.24089388888888	[FAT]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	SpaceAfter=No|start_char=3|end_char=6	128.24089388888888	128.35378177777775	[FAT]
+3	-c(e	c((	INTJ	_	_	1	discourse	_	SpaceAfter=No|start_char=6|end_char=10	128.35378177777775	128.46666966666663	[FAT]
+4	)	)	PUNCT	_	_	3	punct	_	start_char=10|end_char=11	128.46666966666663	128.5795575555555	[FAT]
+5	que	que	SCONJ	_	_	7	mark	_	start_char=12|end_char=15	128.5795575555555	128.6924454444444	[FAT]
+6	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	7	nsubj	_	start_char=16|end_char=18	128.6924454444444	128.80533333333327	[FAT]
+7	fais	faire	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	1	advcl:cleft	_	start_char=19|end_char=23	128.80533333333327	128.91822122222214	[FAT]
+8	là	là	ADV	_	_	7	advmod	_	start_char=24|end_char=26	128.91822122222214	129.03110911111102	[FAT]
+9	?	?	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=27|end_char=28	129.03110911111102	129.1439969999999	[FAT]
+
+# sent_id = [CHI] <au50>
+# text = xxx .
+1	xxx	xxx	X	_	_	0	root	_	start_char=0|end_char=3	129.852005	131.1030045	[CHI]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=4|end_char=5	131.1030045	132.354004	[CHI]
+
+# sent_id = [MOT] <au51>
+# text = non <pas par terre> [>] non .
+1	non	non	ADV	_	Polarity=Neg	2	advmod	_	start_char=0|end_char=3	132.457993	132.61477188888887	[MOT]
+2	<pas	<pas	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=4|end_char=8	132.61477188888887	132.77155077777775	[MOT]
+3	par	par	ADP	_	_	4	case	_	start_char=9|end_char=12	132.77155077777775	132.92832966666663	[MOT]
+4	terre>	terre>	NOUN	_	_	2	nmod	_	start_char=13|end_char=19	132.92832966666663	133.0851085555555	[MOT]
+5	[	[	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=20|end_char=21	133.0851085555555	133.2418874444444	[MOT]
+6	>	>	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=21|end_char=22	133.2418874444444	133.39866633333327	[MOT]
+7	]	]	PUNCT	_	_	8	punct	_	start_char=22|end_char=23	133.39866633333327	133.55544522222215	[MOT]
+8	non	non	ADV	_	Polarity=Neg	2	discourse	_	start_char=24|end_char=27	133.55544522222215	133.71222411111103	[MOT]
+9	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=28|end_char=29	133.71222411111103	133.8690029999999	[MOT]
+
+# sent_id = [FAT] <au52>
+# text = <t(u) es parti> [<] ?
+1	<t	<t	X	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=2	132.695999	132.7575987	[FAT]
+2	(	(	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=2|end_char=3	132.7575987	132.81919839999998	[FAT]
+3	u	u	X	_	_	1	appos	_	SpaceAfter=No|start_char=3|end_char=4	132.81919839999998	132.88079809999996	[FAT]
+4	)	)	PUNCT	_	_	3	punct	_	start_char=4|end_char=5	132.88079809999996	132.94239779999995	[FAT]
+5	es	es	X	_	_	1	flat:foreign	_	start_char=6|end_char=8	132.94239779999995	133.00399749999994	[FAT]
+6	parti>	parti>	X	_	_	1	flat:foreign	_	start_char=9|end_char=15	133.00399749999994	133.06559719999993	[FAT]
+7	[	[	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=16|end_char=17	133.06559719999993	133.12719689999992	[FAT]
+8	<	<	SYM	_	ExtPos=ADP	1	parataxis	_	SpaceAfter=No|start_char=17|end_char=18	133.12719689999992	133.1887965999999	[FAT]
+9	]	]	PUNCT	_	_	8	punct	_	start_char=18|end_char=19	133.1887965999999	133.2503962999999	[FAT]
+10	?	?	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=20|end_char=21	133.2503962999999	133.31199599999988	[FAT]
+
+# sent_id = [MOT] <au53>
+# text = on mange pas par terre <Baptiste> [>] .
+1	on	on	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	start_char=0|end_char=2	134.292999	134.4380994	[MOT]
+2	mange	manger	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=8	134.4380994	134.5831998	[MOT]
+3	pas	pas	ADV	_	Polarity=Neg	2	advmod	_	start_char=9|end_char=12	134.5831998	134.72830019999998	[MOT]
+4	par	par	ADP	_	_	5	case	_	start_char=13|end_char=16	134.72830019999998	134.87340059999997	[MOT]
+5	terre	terre	NOUN	_	Gender=Fem|Number=Sing	2	obl:arg	_	start_char=17|end_char=22	134.87340059999997	135.01850099999996	[MOT]
+6	<Baptiste>	<Baptiste>	PROPN	_	_	5	nmod:appos	_	start_char=23|end_char=33	135.01850099999996	135.16360139999995	[MOT]
+7	[	[	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=34|end_char=35	135.16360139999995	135.30870179999994	[MOT]
+8	>	>	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=35|end_char=36	135.30870179999994	135.45380219999993	[MOT]
+9	]	]	PUNCT	_	_	2	punct	_	start_char=36|end_char=37	135.45380219999993	135.59890259999992	[MOT]
+10	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=38|end_char=39	135.59890259999992	135.7440029999999	[MOT]
+
+# sent_id = [FAT] <au54>
+# text = <Baptiste allez> [<] tu vas [^ Syntctx=I expecCons=z realCons=o obliOpt=0] aller sur la table .
+1	<Baptiste	<Baptiste	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=0|end_char=9	135.029999	135.11673557894738	[FAT]
+2	allez>	allez>	X	_	_	1	appos	_	start_char=10|end_char=16	135.11673557894738	135.20347215789477	[FAT]
+3	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=17|end_char=18	135.20347215789477	135.29020873684215	[FAT]
+4	<	<	SYM	_	ExtPos=ADP	7	discourse	_	SpaceAfter=No|start_char=18|end_char=19	135.29020873684215	135.37694531578953	[FAT]
+5	]	]	PUNCT	_	_	4	punct	_	start_char=19|end_char=20	135.37694531578953	135.4636818947369	[FAT]
+6	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	7	nsubj	_	start_char=21|end_char=23	135.4636818947369	135.5504184736843	[FAT]
+7	vas	aller	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	1	parataxis	_	start_char=24|end_char=27	135.5504184736843	135.63715505263167	[FAT]
+8	[	[	PUNCT	_	_	10	punct	_	SpaceAfter=No|start_char=28|end_char=29	135.63715505263167	135.72389163157905	[FAT]
+9	^	^	PUNCT	_	_	10	punct	_	start_char=29|end_char=30	135.72389163157905	135.81062821052643	[FAT]
+10	Syntctx=I	Syntctx=I	X	_	_	7	obj	_	start_char=31|end_char=40	135.81062821052643	135.8973647894738	[FAT]
+11	expecCons=z	expecCons=z	X	_	_	10	flat:foreign	_	start_char=41|end_char=52	135.8973647894738	135.9841013684212	[FAT]
+12	realCons=o	realCons=o	X	_	_	10	flat:foreign	_	start_char=53|end_char=63	135.9841013684212	136.07083794736857	[FAT]
+13	obliOpt=0	obliOpt=0	X	_	_	10	flat:foreign	_	SpaceAfter=No|start_char=64|end_char=73	136.07083794736857	136.15757452631595	[FAT]
+14	]	]	PUNCT	_	_	10	punct	_	start_char=73|end_char=74	136.15757452631595	136.24431110526334	[FAT]
+15	aller	aller	VERB	_	VerbForm=Inf	7	xcomp	_	start_char=75|end_char=80	136.24431110526334	136.33104768421072	[FAT]
+16	sur	sur	ADP	_	_	18	case	_	start_char=81|end_char=84	136.33104768421072	136.4177842631581	[FAT]
+17	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	start_char=85|end_char=87	136.4177842631581	136.50452084210548	[FAT]
+18	table	table	NOUN	_	Gender=Fem|Number=Sing	15	obl:mod	_	start_char=88|end_char=93	136.50452084210548	136.59125742105286	[FAT]
+19	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=94|end_char=95	136.59125742105286	136.67799400000024	[FAT]
+
+# sent_id = [MOT] <au55>
+# text = sauf dans certains pays mais +...
+1	sauf	sauf	ADP	_	_	4	case	_	start_char=0|end_char=4	137.188995	137.44856671428573	[MOT]
+2	dans	dans	ADP	_	_	4	case	_	start_char=5|end_char=9	137.44856671428573	137.70813842857146	[MOT]
+3	certains	certain	DET	_	Gender=Masc|Number=Plur|PronType=Ind	4	det	_	start_char=10|end_char=18	137.70813842857146	137.9677101428572	[MOT]
+4	pays	pays	NOUN	_	Gender=Masc|Number=Plur	0	root	_	start_char=19|end_char=23	137.9677101428572	138.2272818571429	[MOT]
+5	mais	mais	CCONJ	_	_	6	cc	_	start_char=24|end_char=28	138.2272818571429	138.48685357142864	[MOT]
+6	+	+	SYM	_	ExtPos=VERB	4	conj	_	SpaceAfter=No|start_char=29|end_char=30	138.48685357142864	138.74642528571437	[MOT]
+7	...	...	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=30|end_char=33	138.74642528571437	139.0059970000001	[MOT]
+
+# sent_id = [MOT] <au56>
+# text = +, ici c'est ouh !
+1	+	+	SYM	_	ExtPos=VERB	5	discourse	_	SpaceAfter=No|start_char=0|end_char=1	139.046997	139.27756814285715	[MOT]
+2	,	,	PUNCT	_	_	1	punct	_	start_char=1|end_char=2	139.27756814285715	139.5081392857143	[MOT]
+3	ici	ici	ADV	_	_	5	advmod	_	start_char=3|end_char=6	139.5081392857143	139.73871042857144	[MOT]
+4	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No|start_char=7|end_char=9	139.73871042857144	139.96928157142858	[MOT]
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=9|end_char=12	139.96928157142858	140.19985271428573	[MOT]
+6	ouh	ouh	INTJ	_	_	5	discourse	_	start_char=13|end_char=16	140.19985271428573	140.43042385714287	[MOT]
+7	!	!	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=17|end_char=18	140.43042385714287	140.660995	[MOT]
+
+# sent_id = [MOT] <au57>
+# text = sur une chaise Baptiste .
+1	sur	sur	ADP	_	_	3	case	_	start_char=0|end_char=3	140.800003	141.0346038	[MOT]
+2	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	3	det	_	start_char=4|end_char=7	141.0346038	141.26920460000002	[MOT]
+3	chaise	chaise	NOUN	_	Gender=Fem|Number=Sing	0	root	_	start_char=8|end_char=14	141.26920460000002	141.50380540000003	[MOT]
+4	Baptiste	Baptiste	PROPN	_	_	3	appos	_	start_char=15|end_char=23	141.50380540000003	141.73840620000004	[MOT]
+5	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=24|end_char=25	141.73840620000004	141.97300700000005	[MOT]
+
+# sent_id = [MOT] <au58>
+# text = va manger là bas vers la table .
+1	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=0|end_char=2	141.996002	142.165002625	[MOT]
+2	manger	manger	VERB	_	VerbForm=Inf	1	xcomp	_	start_char=3|end_char=9	142.165002625	142.33400325	[MOT]
+3	là	là	ADV	_	_	2	advmod	_	start_char=10|end_char=12	142.33400325	142.503003875	[MOT]
+4	bas	bas	ADJ	_	Gender=Masc|Number=Sing	2	xcomp	_	start_char=13|end_char=16	142.503003875	142.67200449999999	[MOT]
+5	vers	vers	ADP	_	_	7	case	_	start_char=17|end_char=21	142.67200449999999	142.84100512499998	[MOT]
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	start_char=22|end_char=24	142.84100512499998	143.01000574999998	[MOT]
+7	table	table	NOUN	_	Gender=Fem|Number=Sing	2	obl:mod	_	start_char=25|end_char=30	143.01000574999998	143.17900637499997	[MOT]
+8	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=31|end_char=32	143.17900637499997	143.34800699999997	[MOT]
+
+# sent_id = [MOT] <au59>
+# text = allez tu vas [^ Syntctx=I expecCons=z realCons=o obliOpt=0] à table !
+1	allez	aller	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=0|end_char=5	144.445999	144.51784561538463	[MOT]
+2	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	start_char=6|end_char=8	144.51784561538463	144.58969223076926	[MOT]
+3	vas	aller	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	1	ccomp	_	start_char=9|end_char=12	144.58969223076926	144.6615388461539	[MOT]
+4	[	[	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=13|end_char=14	144.6615388461539	144.73338546153852	[MOT]
+5	^	^	PUNCT	_	_	6	punct	_	start_char=14|end_char=15	144.73338546153852	144.80523207692315	[MOT]
+6	Syntctx=I	Syntctx=I	X	_	_	3	obj	_	start_char=16|end_char=25	144.80523207692315	144.87707869230778	[MOT]
+7	expecCons=z	expecCons=z	X	_	_	6	flat:foreign	_	start_char=26|end_char=37	144.87707869230778	144.9489253076924	[MOT]
+8	realCons=o	realCons=o	X	_	_	6	flat:foreign	_	start_char=38|end_char=48	144.9489253076924	145.02077192307704	[MOT]
+9	obliOpt=0	obliOpt=0	X	_	_	6	flat:foreign	_	SpaceAfter=No|start_char=49|end_char=58	145.02077192307704	145.09261853846166	[MOT]
+10	]	]	PUNCT	_	_	6	punct	_	start_char=58|end_char=59	145.09261853846166	145.1644651538463	[MOT]
+11	à	à	ADP	_	_	12	case	_	start_char=60|end_char=61	145.1644651538463	145.23631176923092	[MOT]
+12	table	table	NOUN	_	Gender=Fem|Number=Sing	6	nmod	_	start_char=62|end_char=67	145.23631176923092	145.30815838461555	[MOT]
+13	!	!	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=68|end_char=69	145.30815838461555	145.38000500000018	[MOT]
+
+# sent_id = [MOT] <au60>
+# text = baptiste tu obéis ?
+1	baptiste	baptiste	NOUN	_	Gender=Masc|Number=Sing	3	vocative	_	start_char=0|end_char=8	147.470001	147.70500175	[MOT]
+2	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	start_char=9|end_char=11	147.70500175	147.9400025	[MOT]
+3	obéis	ober	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=12|end_char=17	147.9400025	148.17500324999997	[MOT]
+4	?	?	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=18|end_char=19	148.17500324999997	148.41000399999996	[MOT]
+
+# sent_id = [MOT] <au61>
+# text = <s'il te plaît> [>] .
+1	<s'	<s'	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=0|end_char=3	150.158005	150.25663012500002	[MOT]
+2	il	lui	INTJ	_	_	4	discourse	_	start_char=3|end_char=5	150.25663012500002	150.35525525000003	[MOT]
+3	te	toi	PRON	_	Number=Sing|Person=2|PronType=Prs	4	dep	_	start_char=6|end_char=8	150.35525525000003	150.45388037500004	[MOT]
+4	plaît>	plaît>	X	_	_	0	root	_	start_char=9|end_char=15	150.45388037500004	150.55250550000005	[MOT]
+5	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=16|end_char=17	150.55250550000005	150.65113062500006	[MOT]
+6	>	>	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=17|end_char=18	150.65113062500006	150.74975575000008	[MOT]
+7	]	]	PUNCT	_	_	4	punct	_	start_char=18|end_char=19	150.74975575000008	150.8483808750001	[MOT]
+8	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=20|end_char=21	150.8483808750001	150.9470060000001	[MOT]
+
+# sent_id = [FAT] <au62>
+# text = <allez Baptiste> [<] .
+1	<allez	<allez	PROPN	_	_	0	root	_	start_char=0|end_char=6	150.158005	150.28950516666666	[FAT]
+2	Baptiste>	Baptiste>	PROPN	_	_	1	flat:name	_	start_char=7|end_char=16	150.28950516666666	150.4210053333333	[FAT]
+3	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=17|end_char=18	150.4210053333333	150.55250549999997	[FAT]
+4	<	<	SYM	_	ExtPos=ADP	1	nmod	_	SpaceAfter=No|start_char=18|end_char=19	150.55250549999997	150.68400566666662	[FAT]
+5	]	]	PUNCT	_	_	4	punct	_	start_char=19|end_char=20	150.68400566666662	150.81550583333328	[FAT]
+6	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=21|end_char=22	150.81550583333328	150.94700599999993	[FAT]
+
+# sent_id = [FAT] <au63>
+# text = s'il te plaît .
+1	s'	si	SCONJ	_	_	4	mark	_	SpaceAfter=No|start_char=0|end_char=2	151.167999	151.3212004	[FAT]
+2	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=2|end_char=4	151.3212004	151.4744018	[FAT]
+3	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	4	obj	_	start_char=5|end_char=7	151.4744018	151.6276032	[FAT]
+4	plaît	plaire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=8|end_char=13	151.6276032	151.7808046	[FAT]
+5	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=14|end_char=15	151.7808046	151.934006	[FAT]
+
+# sent_id = [FAT] <au64>
+# text = obéis [^ Syntctx=I expecCons=z realCons=o obliOpt=0] à maman .
+1	obéis	obéis	NOUN	_	Gender=Fem|Number=Sing	0	root	_	start_char=0|end_char=5	152.839996	152.94554245454546	[FAT]
+2	[	[	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=6|end_char=7	152.94554245454546	153.0510889090909	[FAT]
+3	^	^	PUNCT	_	_	4	punct	_	start_char=7|end_char=8	153.0510889090909	153.15663536363635	[FAT]
+4	Syntctx=I	Syntctx=I	X	_	_	1	appos	_	start_char=9|end_char=18	153.15663536363635	153.2621818181818	[FAT]
+5	expecCons=z	expecCons=z	SYM	_	_	4	flat:foreign	_	start_char=19|end_char=30	153.2621818181818	153.36772827272725	[FAT]
+6	realCons=o	realCons=o	X	_	_	4	flat:foreign	_	start_char=31|end_char=41	153.36772827272725	153.4732747272727	[FAT]
+7	obliOpt=0	obliOpt=0	X	_	_	4	flat:foreign	_	SpaceAfter=No|start_char=42|end_char=51	153.4732747272727	153.57882118181814	[FAT]
+8	]	]	PUNCT	_	_	4	punct	_	start_char=51|end_char=52	153.57882118181814	153.6843676363636	[FAT]
+9	à	à	ADP	_	_	10	case	_	start_char=53|end_char=54	153.6843676363636	153.78991409090904	[FAT]
+10	maman	maman	NOUN	_	Gender=Fem|Number=Sing	4	nmod	_	start_char=55|end_char=60	153.78991409090904	153.89546054545448	[FAT]
+11	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=61|end_char=62	153.89546054545448	154.00100699999993	[FAT]
+
+# sent_id = [MOT] <au65>
+# text = on va manger tous là-bas .
+1	on	on	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	start_char=0|end_char=2	154.807007	155.02967333333333	[MOT]
+2	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=5	155.02967333333333	155.25233966666667	[MOT]
+3	manger	manger	VERB	_	VerbForm=Inf	2	xcomp	_	start_char=6|end_char=12	155.25233966666667	155.475006	[MOT]
+4	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	3	obl:mod	_	start_char=13|end_char=17	155.475006	155.69767233333334	[MOT]
+5	là-bas	là-bas	ADV	_	_	3	advmod	_	start_char=18|end_char=24	155.69767233333334	155.92033866666668	[MOT]
+6	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=25|end_char=26	155.92033866666668	156.14300500000002	[MOT]
+
+# sent_id = [FAT] <au66>
+# text = on va tous aller là-bas oui t(u) as raison .
+1	on	on	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	start_char=0|end_char=2	156.246994	156.36016083333334	[FAT]
+2	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=5	156.36016083333334	156.47332766666668	[FAT]
+3	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	4	iobj	_	start_char=6|end_char=10	156.47332766666668	156.58649450000001	[FAT]
+4	aller	aller	VERB	_	VerbForm=Inf	2	xcomp	_	start_char=11|end_char=16	156.58649450000001	156.69966133333335	[FAT]
+5	là-bas	là-bas	ADV	_	_	4	advmod	_	start_char=17|end_char=23	156.69966133333335	156.8128281666667	[FAT]
+6	oui	oui	INTJ	_	_	10	discourse	_	start_char=24|end_char=27	156.8128281666667	156.92599500000003	[FAT]
+7	t(	t(	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=28|end_char=30	156.92599500000003	157.03916183333337	[FAT]
+8	u	u	INTJ	_	_	10	discourse	_	SpaceAfter=No|start_char=30|end_char=31	157.03916183333337	157.1523286666667	[FAT]
+9	)	)	PUNCT	_	_	8	punct	_	start_char=31|end_char=32	157.1523286666667	157.26549550000004	[FAT]
+10	as	avoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	4	advcl	_	start_char=33|end_char=35	157.26549550000004	157.37866233333338	[FAT]
+11	raison	raison	NOUN	_	Gender=Fem|Number=Sing	10	obj	_	start_char=36|end_char=42	157.37866233333338	157.49182916666672	[FAT]
+12	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=43|end_char=44	157.49182916666672	157.60499600000006	[FAT]
+
+# sent_id = [MOT] <au67>
+# text = alors qu'est-c(e) qu'i(l) t'a apporté le père noël Baptiste ?
+1	alors	alors	ADV	_	ExtPos=SCONJ	11	mark	_	start_char=0|end_char=5	169.673996	169.84199625	[MOT]
+2	qu'	que	SCONJ	_	_	1	fixed	_	SpaceAfter=No|start_char=6|end_char=9	169.84199625	170.0099965	[MOT]
+3	est-c(e	est-c(e	INTJ	_	_	11	discourse	_	SpaceAfter=No|start_char=9|end_char=16	170.0099965	170.17799675	[MOT]
+4	)	)	PUNCT	_	_	3	punct	_	start_char=16|end_char=17	170.17799675	170.345997	[MOT]
+5	qu'	que	SCONJ	_	_	11	mark	_	SpaceAfter=No|start_char=18|end_char=21	170.345997	170.51399725000002	[MOT]
+6	i(	i(	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=21|end_char=23	170.51399725000002	170.68199750000002	[MOT]
+7	l	le	X	_	_	11	dislocated	_	SpaceAfter=No|start_char=23|end_char=24	170.68199750000002	170.84999775000003	[MOT]
+8	)	)	PUNCT	_	_	7	punct	_	start_char=24|end_char=25	170.84999775000003	171.01799800000003	[MOT]
+9	t'	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	11	iobj	_	SpaceAfter=No|start_char=26|end_char=28	171.01799800000003	171.18599825000004	[MOT]
+10	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	start_char=28|end_char=29	171.18599825000004	171.35399850000005	[MOT]
+11	apporté	apporter	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	start_char=30|end_char=37	171.35399850000005	171.52199875000005	[MOT]
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	start_char=38|end_char=40	171.52199875000005	171.68999900000006	[MOT]
+13	père	père	NOUN	_	Gender=Masc|Number=Sing	11	obj	_	start_char=41|end_char=45	171.68999900000006	171.85799925000006	[MOT]
+14	noël	noël	PROPN	_	_	13	nmod:appos	_	start_char=46|end_char=50	171.85799925000006	172.02599950000007	[MOT]
+15	Baptiste	Baptiste	PROPN	_	_	14	flat:name	_	start_char=51|end_char=59	172.02599950000007	172.19399975000007	[MOT]
+16	?	?	PUNCT	_	_	11	punct	_	SpaceAfter=No|start_char=60|end_char=61	172.19399975000007	172.36200000000008	[MOT]
+
+# sent_id = [CHI] <au68>
+# text = des xxx .
+1-2	des	_	_	_	_	_	_	_	start_char=0|end_char=3	177.197006	177.49900499999998	[CHI]
+1	de	de	ADP	_	_	3	case	_	_	177.49900499999998	177.80100399999998	[CHI]
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_	177.80100399999998	178.10300299999997	[CHI]
+3	xxx	xxx	X	_	_	0	root	_	start_char=4|end_char=7	178.10300299999997	178.40500199999997	[CHI]
+4	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=8|end_char=9	178.40500199999997	178.70700099999996	[CHI]
+
+# sent_id = [MOT] <au69>
+# text = des quoi ?
+1	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	start_char=0|end_char=3	178.723999	178.97733066666666	[MOT]
+2	quoi	quoi	PRON	_	PronType=Ind	0	root	_	start_char=4|end_char=8	178.97733066666666	179.23066233333333	[MOT]
+3	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=9|end_char=10	179.23066233333333	179.483994	[MOT]
+
+# sent_id = [CHI] <au70>
+# text = des joujous .
+1-2	des	_	_	_	_	_	_	_	start_char=0|end_char=3	183.153	183.3817994	[CHI]
+1	de	de	ADP	_	_	3	case	_	_	183.3817994	183.61059880000002	[CHI]
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_	183.61059880000002	183.83939820000003	[CHI]
+3	joujous	joujou	NOUN	_	Gender=Masc|Number=Plur	0	root	_	start_char=4|end_char=11	183.83939820000003	184.06819760000005	[CHI]
+4	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=12|end_char=13	184.06819760000005	184.29699700000006	[CHI]
+
+# sent_id = [MOT] <au71>
+# text = des joujous ?
+1-2	des	_	_	_	_	_	_	_	start_char=0|end_char=3	184.307999	184.4694002	[MOT]
+1	de	de	ADP	_	_	3	case	_	_	184.4694002	184.6308014	[MOT]
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_	184.6308014	184.7922026	[MOT]
+3	joujous	joujou	NOUN	_	Gender=Masc|Number=Plur	0	root	_	start_char=4|end_char=11	184.7922026	184.9536038	[MOT]
+4	?	?	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=12|end_char=13	184.9536038	185.115005	[MOT]
+
+# sent_id = [CHI] <au72>
+# text = ouais .
+1	ouais	ouais	INTJ	_	_	0	root	_	start_char=0|end_char=5	185.248993	185.49249250000003	[CHI]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=6|end_char=7	185.49249250000003	185.735992	[CHI]
+
+# sent_id = [MOT] <au73>
+# text = Baptiste tu peux parl(er) pas faut pas parler xxx la bouche pleine .
+1	Baptiste	Baptiste	PROPN	_	_	3	dislocated	_	start_char=0|end_char=8	186.246994	186.41112773333333	[MOT]
+2	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	start_char=9|end_char=11	186.41112773333333	186.57526146666666	[MOT]
+3	peux	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=12|end_char=16	186.57526146666666	186.7393952	[MOT]
+4	parl(	parler	VERB	_	VerbForm=Inf	3	xcomp	_	SpaceAfter=No|start_char=17|end_char=22	186.7393952	186.90352893333332	[MOT]
+5	er	er	X	_	_	4	obj	_	SpaceAfter=No|start_char=22|end_char=24	186.90352893333332	187.06766266666665	[MOT]
+6	)	)	PUNCT	_	_	5	punct	_	start_char=24|end_char=25	187.06766266666665	187.23179639999998	[MOT]
+7	pas	pas	ADV	_	Polarity=Neg	8	advmod	_	start_char=26|end_char=29	187.23179639999998	187.3959301333333	[MOT]
+8	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	start_char=30|end_char=34	187.3959301333333	187.56006386666664	[MOT]
+9	pas	pas	ADV	_	Polarity=Neg	8	advmod	_	start_char=35|end_char=38	187.56006386666664	187.72419759999997	[MOT]
+10	parler	parler	VERB	_	VerbForm=Inf	8	xcomp	_	start_char=39|end_char=45	187.72419759999997	187.8883313333333	[MOT]
+11	xxx	xxx	X	_	_	13	reparandum	_	start_char=46|end_char=49	187.8883313333333	188.05246506666663	[MOT]
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	start_char=50|end_char=52	188.05246506666663	188.21659879999996	[MOT]
+13	bouche	bouche	NOUN	_	Gender=Fem|Number=Sing	10	obj	_	start_char=53|end_char=59	188.21659879999996	188.3807325333333	[MOT]
+14	pleine	plein	ADJ	_	Gender=Fem|Number=Sing	13	amod	_	start_char=60|end_char=66	188.3807325333333	188.54486626666662	[MOT]
+15	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=67|end_char=68	188.54486626666662	188.70899999999995	[MOT]
+
+# sent_id = [MOT] <au74>
+# text = xxx .
+1	xxx	xxx	X	_	_	0	root	_	start_char=0|end_char=3	188.841995	189.433998	[MOT]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=4|end_char=5	189.433998	190.026001	[MOT]
+
+# sent_id = [MOT] <au75>
+# text = xxx .
+1	xxx	xxx	X	_	_	0	root	_	start_char=0|end_char=3	190.850998	191.4834975	[MOT]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=4|end_char=5	191.4834975	192.115997	[MOT]
+
+# sent_id = [FAT] <au76>
+# text = tu viens ?
+1	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	2	nsubj	_	start_char=0|end_char=2	201.304993	201.411662	[FAT]
+2	viens	venir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=8	201.411662	201.51833100000002	[FAT]
+3	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=9|end_char=10	201.51833100000002	201.62500000000003	[FAT]
+
+# sent_id = [CHI] <au77>
+# text = hum !
+1	hum	hum	INTJ	_	_	0	root	_	start_char=0|end_char=3	201.625	201.7870025	[CHI]
+2	!	!	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=4|end_char=5	201.7870025	201.949005	[CHI]
+
+# sent_id = [MOT] <au78>
+# text = c'est toujours [^ Syntctx=P expecCons=z realCons=o obliOpt=0] allumé ou pas ?
+1	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	SpaceAfter=No|start_char=0|end_char=2	207.522003	207.6195362	[MOT]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=2|end_char=5	207.6195362	207.71706939999999	[MOT]
+3	toujours	toujours	ADV	_	_	6	advmod	_	start_char=6|end_char=14	207.71706939999999	207.81460259999997	[MOT]
+4	[	[	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=15|end_char=16	207.81460259999997	207.91213579999996	[MOT]
+5	^	^	PUNCT	_	_	6	punct	_	start_char=16|end_char=17	207.91213579999996	208.00966899999995	[MOT]
+6	Syntctx	Syntctx	PROPN	_	_	0	root	_	SpaceAfter=No|start_char=18|end_char=25	208.00966899999995	208.10720219999993	[MOT]
+7	=P	=P	SYM	_	_	6	flat:foreign	_	start_char=25|end_char=27	208.10720219999993	208.20473539999992	[MOT]
+8	expecCons=z	expecCons=z	X	_	_	6	appos	_	start_char=28|end_char=39	208.20473539999992	208.3022685999999	[MOT]
+9	realCons=o	realCons=o	X	_	_	6	flat:foreign	_	start_char=40|end_char=50	208.3022685999999	208.3998017999999	[MOT]
+10	obliOpt=0	obliOpt=0	X	_	_	6	flat:foreign	_	SpaceAfter=No|start_char=51|end_char=60	208.3998017999999	208.49733499999988	[MOT]
+11	]	]	PUNCT	_	_	12	punct	_	start_char=60|end_char=61	208.49733499999988	208.59486819999987	[MOT]
+12	allumé	allumer	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	6	acl	_	start_char=62|end_char=68	208.59486819999987	208.69240139999985	[MOT]
+13	ou	ou	CCONJ	_	_	14	cc	_	start_char=69|end_char=71	208.69240139999985	208.78993459999984	[MOT]
+14	pas	pas	ADV	_	Polarity=Neg	12	conj	_	start_char=72|end_char=75	208.78993459999984	208.88746779999983	[MOT]
+15	?	?	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=76|end_char=77	208.88746779999983	208.9850009999998	[MOT]
+
+# sent_id = [MOT] <au79>
+# text = le truc tu l'as [^ Syntctx=G expecCons=z realCons=o obliOpt=0] éteint ?
+1	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	start_char=0|end_char=2	210.309006	210.40340600000002	[MOT]
+2	truc	truc	NOUN	_	Gender=Masc|Number=Sing	5	dislocated	_	start_char=3|end_char=7	210.40340600000002	210.49780600000003	[MOT]
+3	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	5	nsubj	_	start_char=8|end_char=10	210.49780600000003	210.59220600000003	[MOT]
+4	l'	lui	PRON	_	Emph=No|Number=Sing|Person=3|PronType=Prs	5	obj	_	SpaceAfter=No|start_char=11|end_char=13	210.59220600000003	210.68660600000004	[MOT]
+5	as	avoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=13|end_char=15	210.68660600000004	210.78100600000005	[MOT]
+6	[	[	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=16|end_char=17	210.78100600000005	210.87540600000005	[MOT]
+7	^	^	PUNCT	_	_	8	punct	_	start_char=17|end_char=18	210.87540600000005	210.96980600000006	[MOT]
+8	Syntctx	Syntctx	PROPN	_	_	5	vocative	_	SpaceAfter=No|start_char=19|end_char=26	210.96980600000006	211.06420600000007	[MOT]
+9	=G	=G	SYM	_	_	10	punct	_	start_char=26|end_char=28	211.06420600000007	211.15860600000008	[MOT]
+10	expecCons=z	expecCons=z	X	_	_	8	flat:foreign	_	start_char=29|end_char=40	211.15860600000008	211.25300600000008	[MOT]
+11	realCons=o	realCons=o	X	_	_	8	flat:foreign	_	start_char=41|end_char=51	211.25300600000008	211.3474060000001	[MOT]
+12	obliOpt=0	obliOpt=0	X	_	_	8	flat:foreign	_	SpaceAfter=No|start_char=52|end_char=61	211.3474060000001	211.4418060000001	[MOT]
+13	]	]	PUNCT	_	_	8	punct	_	start_char=61|end_char=62	211.4418060000001	211.5362060000001	[MOT]
+14	éteint	éteindre	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	ccomp	_	start_char=63|end_char=69	211.5362060000001	211.6306060000001	[MOT]
+15	?	?	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=70|end_char=71	211.6306060000001	211.72500600000012	[MOT]
+
+# sent_id = [FAT] <au80>
+# text = ouais ouais ça enr(e)gistre .
+1	ouais	ouais	INTJ	_	_	7	discourse	_	start_char=0|end_char=5	211.992004	212.166127875	[FAT]
+2	ouais	ouais	INTJ	_	_	4	discourse	_	start_char=6|end_char=11	212.166127875	212.34025175	[FAT]
+3	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	start_char=12|end_char=14	212.34025175	212.51437562499999	[FAT]
+4	enr(	enr(	VERB	_	_	7	cop	_	SpaceAfter=No|start_char=15|end_char=19	212.51437562499999	212.68849949999998	[FAT]
+5	e	e	X	_	_	7	reparandum	_	SpaceAfter=No|start_char=19|end_char=20	212.68849949999998	212.86262337499997	[FAT]
+6	)	)	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=20|end_char=21	212.86262337499997	213.03674724999996	[FAT]
+7	gistre	gistre	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=21|end_char=27	213.03674724999996	213.21087112499995	[FAT]
+8	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=28|end_char=29	213.21087112499995	213.38499499999995	[FAT]
+

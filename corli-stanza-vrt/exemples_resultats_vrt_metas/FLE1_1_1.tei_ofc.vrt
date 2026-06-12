@@ -1,0 +1,417 @@
+<corpus id="captur-fle">
+<text id="text-3" support="" genre="lettre  ; essai argumenté" sphere="universitaire" domaine="" mode="écrit">
+<s id="text-3.s1">
+<!-- sent_id = 1 -->
+<!-- text = ORTOLANG/OFC https://repository.ortolang.fr/api/content/captur-fle/2 France;Grenoble France Grenoble CAPTUR-FLE captur-fle Sülün Aykurt-Buchwalter, Tatiana Aleksandrova Sülün Aykurt-Buchwalter. -->
+1	ORTOLANG	ortolang	NOUN	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|start_char=0|end_char=8	text-3.s1.w1
+2	/	/	SYM	_	ExtPos=CCONJ	3	cc	_	SpaceAfter=No|start_char=8|end_char=9	text-3.s1.w2
+3	OFC	OFC	NOUN	_	_	1	conj	_	SpacesAfter=\n|start_char=9|end_char=12	text-3.s1.w3
+4	https://repository.ortolang.fr/api/content/captur-fle/2	https:///epository.tent/2le/2.grant/cont/cont/cont	NOUN	_	_	1	nmod	_	SpacesAfter=\n|start_char=13|end_char=68	text-3.s1.w4
+5	France	France	PROPN	_	_	1	nmod	_	SpaceAfter=No|start_char=69|end_char=75	text-3.s1.w5
+6	;	;	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=75|end_char=76	text-3.s1.w6
+7	Grenoble	Grenoble	PROPN	_	_	1	nmod	_	SpacesAfter=\n|start_char=76|end_char=84	text-3.s1.w7
+8	France	France	PROPN	_	_	7	flat:name	_	SpacesAfter=\n|start_char=85|end_char=91	text-3.s1.w8
+9	Grenoble	Grenoble	PROPN	_	_	7	flat:name	_	SpacesAfter=\n|start_char=92|end_char=100	text-3.s1.w9
+10	CAPTUR	CAPTUR	PROPN	_	_	7	flat:name	_	SpaceAfter=No|start_char=101|end_char=107	text-3.s1.w10
+11	-FLE	-FLE	PROPN	_	_	7	flat:name	_	SpacesAfter=\n|start_char=107|end_char=111	text-3.s1.w11
+12	captur-fle	captur-fle	X	_	_	1	nmod	_	SpacesAfter=\n|start_char=112|end_char=122	text-3.s1.w12
+13	Sülün	Sülün	PROPN	_	_	12	flat:name	_	start_char=123|end_char=128	text-3.s1.w13
+14	Aykurt-Buchwalter	Aykurt-Buchwalter	PROPN	_	_	12	flat:name	_	SpaceAfter=No|start_char=129|end_char=146	text-3.s1.w14
+15	,	,	PUNCT	_	_	16	punct	_	start_char=146|end_char=147	text-3.s1.w15
+16	Tatiana	Tatiana	PROPN	_	Gender=Fem|Number=Sing	1	appos	_	start_char=148|end_char=155	text-3.s1.w16
+17	Aleksandrova	Aleksandrova	PROPN	_	_	16	flat:name	_	SpacesAfter=\n|start_char=156|end_char=168	text-3.s1.w17
+18	Sülün	Sülün	PROPN	_	_	16	flat:name	_	start_char=169|end_char=174	text-3.s1.w18
+19	Aykurt-Buchwalter	Aykurt-Buchwalter	PROPN	_	_	16	flat:name	_	SpaceAfter=No|start_char=175|end_char=192	text-3.s1.w19
+20	.	.	PUNCT	_	_	1	punct	_	start_char=192|end_char=193	text-3.s1.w20
+</s>
+<s id="text-3.s2">
+<!-- sent_id = 2 -->
+<!-- text = Apprendre à argumenter en FLE : structure du texte et expression des modalités dans les productions écrites d'apprenants turcophones. -->
+1	Apprendre	apprendre	VERB	_	VerbForm=Inf	0	root	_	start_char=194|end_char=203	text-3.s2.w1
+2	à	à	ADP	_	_	3	mark	_	start_char=204|end_char=205	text-3.s2.w2
+3	argumenter	argumenter	VERB	_	VerbForm=Inf	1	xcomp	_	start_char=206|end_char=216	text-3.s2.w3
+4	en	en	ADP	_	_	5	case	_	start_char=217|end_char=219	text-3.s2.w4
+5	FLE	FLE	PROPN	_	_	3	obl:mod	_	start_char=220|end_char=223	text-3.s2.w5
+6	:	:	PUNCT	_	_	7	punct	_	start_char=224|end_char=225	text-3.s2.w6
+7	structure	structure	NOUN	_	Gender=Fem|Number=Sing	1	parataxis	_	start_char=226|end_char=235	text-3.s2.w7
+8-9	du	_	_	_	_	_	_	_	start_char=236|end_char=238
+8	de	de	ADP	_	_	10	case	_	_	text-3.s2.w8
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_	text-3.s2.w9
+10	texte	texte	NOUN	_	Gender=Masc|Number=Sing	7	nmod	_	start_char=239|end_char=244	text-3.s2.w10
+11	et	et	CCONJ	_	_	12	cc	_	start_char=245|end_char=247	text-3.s2.w11
+12	expression	expression	NOUN	_	Gender=Fem|Number=Sing	7	conj	_	start_char=248|end_char=258	text-3.s2.w12
+13-14	des	_	_	_	_	_	_	_	start_char=259|end_char=262
+13	de	de	ADP	_	_	15	case	_	_	text-3.s2.w13
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_	text-3.s2.w14
+15	modalités	modalité	NOUN	_	Gender=Fem|Number=Plur	12	nmod	_	start_char=263|end_char=272	text-3.s2.w15
+16	dans	dans	ADP	_	_	18	case	_	start_char=273|end_char=277	text-3.s2.w16
+17	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	18	det	_	start_char=278|end_char=281	text-3.s2.w17
+18	productions	production	NOUN	_	Gender=Fem|Number=Plur	7	nmod	_	start_char=282|end_char=293	text-3.s2.w18
+19	écrites	écrire	VERB	_	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	18	acl	_	start_char=294|end_char=301	text-3.s2.w19
+20	d'	de	ADP	_	_	21	case	_	SpaceAfter=No|start_char=302|end_char=304	text-3.s2.w20
+21	apprenants	apprenant	NOUN	_	Gender=Masc|Number=Plur	18	nmod	_	start_char=304|end_char=314	text-3.s2.w21
+22	turcophones	turcophone	ADJ	_	Gender=Masc|Number=Plur	21	amod	_	SpaceAfter=No|start_char=315|end_char=326	text-3.s2.w22
+23	.	.	PUNCT	_	_	1	punct	_	start_char=326|end_char=327	text-3.s2.w23
+</s>
+<s id="text-3.s3">
+<!-- sent_id = 3 -->
+<!-- text = Linguistique. -->
+1	Linguistique	linguistique	NOUN	_	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No|start_char=328|end_char=340	text-3.s3.w1
+2	.	.	PUNCT	_	_	1	punct	_	start_char=340|end_char=341	text-3.s3.w2
+</s>
+<s id="text-3.s4">
+<!-- sent_id = 4 -->
+<!-- text = Université Grenoble Alpes [2020-..], 2023. -->
+1	Université	université	NOUN	_	Gender=Fem|Number=Sing	0	root	_	start_char=342|end_char=352	text-3.s4.w1
+2	Grenoble	Grenoble	PROPN	_	_	1	appos	_	start_char=353|end_char=361	text-3.s4.w2
+3	Alpes	Alpes	PROPN	_	_	2	flat:name	_	start_char=362|end_char=367	text-3.s4.w3
+4	[	[	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=368|end_char=369	text-3.s4.w4
+5	2020	2020	NUM	_	NumType=Card	1	nmod	_	SpaceAfter=No|start_char=369|end_char=373	text-3.s4.w5
+6	-..	-..	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=373|end_char=376	text-3.s4.w6
+7	]	]	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=376|end_char=377	text-3.s4.w7
+8	,	,	PUNCT	_	_	9	punct	_	start_char=377|end_char=378	text-3.s4.w8
+9	2023	2023	NUM	_	NumType=Card	1	nmod	_	SpaceAfter=No|start_char=379|end_char=383	text-3.s4.w9
+10	.	.	PUNCT	_	_	1	punct	_	start_char=383|end_char=384	text-3.s4.w10
+</s>
+<s id="text-3.s5">
+<!-- sent_id = 5 -->
+<!-- text = Français. -->
+1	Français	français	NOUN	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|start_char=385|end_char=393	text-3.s5.w1
+2	.	.	PUNCT	_	_	1	punct	_	start_char=393|end_char=394	text-3.s5.w2
+</s>
+<s id="text-3.s6">
+<!-- sent_id = 6 -->
+<!-- text = ⟨NNT : 2023GRALL006⟩. -->
+1	⟨	⟨	X	_	_	0	root	_	SpaceAfter=No|start_char=395|end_char=396	text-3.s6.w1
+2	NNT	NNT	NOUN	_	_	1	nmod	_	start_char=396|end_char=399	text-3.s6.w2
+3	:	:	PUNCT	_	_	4	punct	_	start_char=400|end_char=401	text-3.s6.w3
+4	2023GRALL006	2023GRALL006	NOUN	_	NumType=Card	1	nmod	_	SpaceAfter=No|start_char=402|end_char=414	text-3.s6.w4
+5	⟩	⟩	NOUN	_	_	4	nmod	_	SpaceAfter=No|start_char=414|end_char=415	text-3.s6.w5
+6	.	.	PUNCT	_	_	1	punct	_	start_char=415|end_char=416	text-3.s6.w6
+</s>
+<s id="text-3.s7">
+<!-- sent_id = 7 -->
+<!-- text = ⟨tel-04250136⟩ lettre ; -->
+1	⟨tel	⟨tel	NOUN	_	Gender=Masc	0	root	_	SpaceAfter=No|start_char=417|end_char=421	text-3.s7.w1
+2	-04250136	-04250136	NOUN	_	NumType=Card	1	nmod	_	SpaceAfter=No|start_char=421|end_char=430	text-3.s7.w2
+3	⟩	⟩	NOUN	_	_	1	nmod	_	SpacesAfter=\n|start_char=430|end_char=431	text-3.s7.w3
+4	lettre	lettre	NOUN	_	Gender=Fem|Number=Sing	1	nmod	_	start_char=432|end_char=438	text-3.s7.w4
+5	;	;	PUNCT	_	_	1	punct	_	start_char=439|end_char=440	text-3.s7.w5
+</s>
+<s id="text-3.s8">
+<!-- sent_id = 8 -->
+<!-- text = essai argumenté universitaire monolingue File formated for insertion into OFC (Open French Corpus) FLE1_1_1 -->
+1	essai	essai	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=441|end_char=446	text-3.s8.w1
+2	argumenté	argumenter	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	1	acl	_	SpacesAfter=\n|start_char=447|end_char=456	text-3.s8.w2
+3	universitaire	universitaire	ADJ	_	Gender=Masc|Number=Sing	1	amod	_	SpacesAfter=\n|start_char=457|end_char=470	text-3.s8.w3
+4	monolingue	monolingue	ADJ	_	Gender=Masc|Number=Sing	1	amod	_	SpacesAfter=\n|start_char=471|end_char=481	text-3.s8.w4
+5	File	File	X	_	Foreign=Yes	1	appos	_	start_char=482|end_char=486	text-3.s8.w5
+6	formated	formated	X	_	Foreign=Yes	5	flat:foreign	_	start_char=487|end_char=495	text-3.s8.w6
+7	for	for	X	_	Foreign=Yes	5	flat:foreign	_	start_char=496|end_char=499	text-3.s8.w7
+8	insertion	insertion	X	_	Foreign=Yes	5	flat:foreign	_	start_char=500|end_char=509	text-3.s8.w8
+9	into	into	X	_	Foreign=Yes	5	flat:foreign	_	start_char=510|end_char=514	text-3.s8.w9
+10	OFC	OFC	X	_	Foreign=Yes	5	flat:foreign	_	start_char=515|end_char=518	text-3.s8.w10
+11	(	(	PUNCT	_	_	12	punct	_	SpaceAfter=No|start_char=519|end_char=520	text-3.s8.w11
+12	Open	Open	X	_	Foreign=Yes	5	appos	_	start_char=520|end_char=524	text-3.s8.w12
+13	French	French	X	_	Foreign=Yes	12	flat:foreign	_	start_char=525|end_char=531	text-3.s8.w13
+14	Corpus	Corpus	X	_	Foreign=Yes	12	flat:foreign	_	SpaceAfter=No|start_char=532|end_char=538	text-3.s8.w14
+15	)	)	PUNCT	_	_	12	punct	_	SpacesAfter=\n|start_char=538|end_char=539	text-3.s8.w15
+16	FLE1_1_1	FLE1_1_1	X	_	_	1	appos	_	SpacesAfter=\n|start_char=540|end_char=548	text-3.s8.w16
+</s>
+<s id="text-3.s9">
+<!-- sent_id = 9 -->
+<!-- text = Cher Monsieur, Je m appelle XXX (prénom). -->
+1	Cher	cher	ADJ	_	Gender=Masc|Number=Sing	2	amod	_	start_char=549|end_char=553	text-3.s9.w1
+2	Monsieur	monsieur	NOUN	_	Gender=Masc|Number=Sing	6	dislocated	_	SpaceAfter=No|start_char=554|end_char=562	text-3.s9.w2
+3	,	,	PUNCT	_	_	2	punct	_	SpacesAfter=\n|start_char=562|end_char=563	text-3.s9.w3
+4	Je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=564|end_char=566	text-3.s9.w4
+5	m	mètre	PRON	_	Emph=No|Number=Sing|Person=3|PronType=Prs	6	obj	_	start_char=567|end_char=568	text-3.s9.w5
+6	appelle	appeler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=569|end_char=576	text-3.s9.w6
+7	XXX	XXX	X	_	_	6	obj	_	start_char=577|end_char=580	text-3.s9.w7
+8	(	(	PUNCT	_	_	9	punct	_	SpaceAfter=No|start_char=581|end_char=582	text-3.s9.w8
+9	prénom	prénom	NOUN	_	Gender=Masc|Number=Sing	6	parataxis	_	SpaceAfter=No|start_char=582|end_char=588	text-3.s9.w9
+10	)	)	PUNCT	_	_	9	punct	_	SpaceAfter=No|start_char=588|end_char=589	text-3.s9.w10
+11	.	.	PUNCT	_	_	6	punct	_	start_char=589|end_char=590	text-3.s9.w11
+</s>
+<s id="text-3.s10">
+<!-- sent_id = 10 -->
+<!-- text = Je suis une étudiante Erasmus qui vient de la Turquie. -->
+1	Je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=591|end_char=593	text-3.s10.w1
+2	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=594|end_char=598	text-3.s10.w2
+3	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	start_char=599|end_char=602	text-3.s10.w3
+4	étudiante	étudiante	NOUN	_	Gender=Fem|Number=Sing	0	root	_	start_char=603|end_char=612	text-3.s10.w4
+5	Erasmus	Erasmus	PROPN	_	_	4	appos	_	start_char=613|end_char=620	text-3.s10.w5
+6	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	start_char=621|end_char=624	text-3.s10.w6
+7	vient	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=625|end_char=630	text-3.s10.w7
+8	de	de	ADP	_	_	10	case	_	start_char=631|end_char=633	text-3.s10.w8
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	start_char=634|end_char=636	text-3.s10.w9
+10	Turquie	Turquie	PROPN	_	Gender=Fem|Number=Sing	7	obl:arg	_	SpaceAfter=No|start_char=637|end_char=644	text-3.s10.w10
+11	.	.	PUNCT	_	_	4	punct	_	start_char=644|end_char=645	text-3.s10.w11
+</s>
+<s id="text-3.s11">
+<!-- sent_id = 11 -->
+<!-- text = Pendant 7 mois, j habite dans votre ville. -->
+1	Pendant	pendant	ADP	_	_	3	case	_	start_char=646|end_char=653	text-3.s11.w1
+2	7	7	NUM	_	Number=Plur	3	nummod	_	SpacesAfter=\n|start_char=654|end_char=655	text-3.s11.w2
+3	mois	mois	NOUN	_	Gender=Masc|Number=Plur	6	obl:mod	_	SpaceAfter=No|start_char=656|end_char=660	text-3.s11.w3
+4	,	,	PUNCT	_	_	3	punct	_	start_char=660|end_char=661	text-3.s11.w4
+5	j	j	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=662|end_char=663	text-3.s11.w5
+6	habite	habiter	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=664|end_char=670	text-3.s11.w6
+7	dans	dans	ADP	_	_	9	case	_	start_char=671|end_char=675	text-3.s11.w7
+8	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	9	det	_	start_char=676|end_char=681	text-3.s11.w8
+9	ville	ville	NOUN	_	Gender=Fem|Number=Sing	6	obl:arg	_	SpaceAfter=No|start_char=682|end_char=687	text-3.s11.w9
+10	.	.	PUNCT	_	_	6	punct	_	SpacesAfter=\n|start_char=687|end_char=688	text-3.s11.w10
+</s>
+<s id="text-3.s12">
+<!-- sent_id = 12 -->
+<!-- text = Tout d abord, je devrais vous dire que cette programme me développe dans le cadre culturel, sociologique et éducatif. -->
+1	Tout	tout	ADV	_	_	2	advmod	_	start_char=689|end_char=693	text-3.s12.w1
+2	d	de	ADP	_	ExtPos=ADV	6	advmod	_	start_char=694|end_char=695	text-3.s12.w2
+3	abord	abord	NOUN	_	Gender=Masc|Number=Sing	2	fixed	_	SpaceAfter=No|start_char=696|end_char=701	text-3.s12.w3
+4	,	,	PUNCT	_	_	2	punct	_	start_char=701|end_char=702	text-3.s12.w4
+5	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=703|end_char=705	text-3.s12.w5
+6	devrais	devoir	VERB	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=706|end_char=713	text-3.s12.w6
+7	vous	vous	PRON	_	Emph=No|Number=Plur|Person=2|PronType=Prs	8	iobj	_	start_char=714|end_char=718	text-3.s12.w7
+8	dire	dire	VERB	_	VerbForm=Inf	6	xcomp	_	start_char=719|end_char=723	text-3.s12.w8
+9	que	que	SCONJ	_	_	13	mark	_	start_char=724|end_char=727	text-3.s12.w9
+10	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	11	det	_	start_char=728|end_char=733	text-3.s12.w10
+11	programme	programme	NOUN	_	Gender=Masc|Number=Sing	13	nsubj:pass	_	start_char=734|end_char=743	text-3.s12.w11
+12	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	13	obj	_	start_char=744|end_char=746	text-3.s12.w12
+13	développe	développer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	ccomp	_	start_char=747|end_char=756	text-3.s12.w13
+14	dans	dans	ADP	_	_	16	case	_	start_char=757|end_char=761	text-3.s12.w14
+15	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	start_char=762|end_char=764	text-3.s12.w15
+16	cadre	cadre	NOUN	_	Gender=Masc|Number=Sing	13	obl:mod	_	start_char=765|end_char=770	text-3.s12.w16
+17	culturel	culturel	ADJ	_	Gender=Masc|Number=Sing	16	amod	_	SpaceAfter=No|start_char=771|end_char=779	text-3.s12.w17
+18	,	,	PUNCT	_	_	19	punct	_	SpacesAfter=\n|start_char=779|end_char=780	text-3.s12.w18
+19	sociologique	sociologique	ADJ	_	Gender=Masc|Number=Sing	17	conj	_	start_char=781|end_char=793	text-3.s12.w19
+20	et	et	CCONJ	_	_	21	cc	_	start_char=794|end_char=796	text-3.s12.w20
+21	éducatif	éducatif	ADJ	_	Gender=Masc|Number=Sing	17	conj	_	SpaceAfter=No|start_char=797|end_char=805	text-3.s12.w21
+22	.	.	PUNCT	_	_	6	punct	_	start_char=805|end_char=806	text-3.s12.w22
+</s>
+<s id="text-3.s13">
+<!-- sent_id = 13 -->
+<!-- text = Bien sur, un grand merci pour vous. -->
+1	Bien	bien	ADV	_	_	6	advmod	_	start_char=807|end_char=811	text-3.s13.w1
+2	sur	sur	ADP	_	_	1	fixed	_	SpaceAfter=No|start_char=812|end_char=815	text-3.s13.w2
+3	,	,	PUNCT	_	_	1	punct	_	start_char=815|end_char=816	text-3.s13.w3
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	start_char=817|end_char=819	text-3.s13.w4
+5	grand	grand	ADJ	_	Gender=Masc|Number=Sing	6	amod	_	start_char=820|end_char=825	text-3.s13.w5
+6	merci	merci	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=826|end_char=831	text-3.s13.w6
+7	pour	pour	ADP	_	_	8	case	_	start_char=832|end_char=836	text-3.s13.w7
+8	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	6	nmod	_	SpaceAfter=No|start_char=837|end_char=841	text-3.s13.w8
+9	.	.	PUNCT	_	_	6	punct	_	start_char=841|end_char=842	text-3.s13.w9
+</s>
+<s id="text-3.s14">
+<!-- sent_id = 14 -->
+<!-- text = Ce que je bénéfice, je pourrais toucher grace a votre ville et ses organisations. -->
+1	Ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	dislocated	_	start_char=843|end_char=845	text-3.s14.w1
+2	que	que	PRON	_	PronType=Rel	4	obj	_	start_char=846|end_char=849	text-3.s14.w2
+3	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=850|end_char=852	text-3.s14.w3
+4	bénéfice	bénéfice	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	SpaceAfter=No|start_char=853|end_char=861	text-3.s14.w4
+5	,	,	PUNCT	_	_	1	punct	_	start_char=861|end_char=862	text-3.s14.w5
+6	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=863|end_char=865	text-3.s14.w6
+7	pourrais	pouvoir	VERB	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpacesAfter=\n|start_char=866|end_char=874	text-3.s14.w7
+8	toucher	toucher	VERB	_	VerbForm=Inf	7	xcomp	_	start_char=875|end_char=882	text-3.s14.w8
+9	grace	grace	NOUN	_	Gender=Fem|Number=Sing	8	obj:lvc	_	start_char=883|end_char=888	text-3.s14.w9
+10	a	à	ADP	_	Typo=Yes	12	case	_	start_char=889|end_char=890	text-3.s14.w10
+11	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	12	det	_	start_char=891|end_char=896	text-3.s14.w11
+12	ville	ville	NOUN	_	Gender=Fem|Number=Sing	8	obl:arg	_	start_char=897|end_char=902	text-3.s14.w12
+13	et	et	CCONJ	_	_	15	cc	_	start_char=903|end_char=905	text-3.s14.w13
+14	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	15	det	_	start_char=906|end_char=909	text-3.s14.w14
+15	organisations	organisation	NOUN	_	Gender=Fem|Number=Plur	12	conj	_	SpaceAfter=No|start_char=910|end_char=923	text-3.s14.w15
+16	.	.	PUNCT	_	_	7	punct	_	start_char=923|end_char=924	text-3.s14.w16
+</s>
+<s id="text-3.s15">
+<!-- sent_id = 15 -->
+<!-- text = Comme moi, les gens étrangers qui habitent a votre ville ou le visitent, annoncent votre nom au monde grace aux organisations. -->
+1	Comme	comme	ADP	_	_	2	case	_	start_char=925|end_char=930	text-3.s15.w1
+2	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	16	obl:mod	_	SpaceAfter=No|start_char=931|end_char=934	text-3.s15.w2
+3	,	,	PUNCT	_	_	2	punct	_	start_char=934|end_char=935	text-3.s15.w3
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	start_char=936|end_char=939	text-3.s15.w4
+5	gens	gens	NOUN	_	Gender=Masc|Number=Plur	16	nsubj	_	start_char=940|end_char=944	text-3.s15.w5
+6	étrangers	étranger	ADJ	_	Gender=Masc|Number=Plur	5	amod	_	start_char=945|end_char=954	text-3.s15.w6
+7	qui	qui	PRON	_	PronType=Rel	8	nsubj	_	start_char=955|end_char=958	text-3.s15.w7
+8	habitent	habiter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	start_char=959|end_char=967	text-3.s15.w8
+9	a	à	ADP	_	Typo=Yes	11	case	_	SpacesAfter=\n|start_char=968|end_char=969	text-3.s15.w9
+10	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	11	det	_	start_char=970|end_char=975	text-3.s15.w10
+11	ville	ville	NOUN	_	Gender=Fem|Number=Sing	8	obl:arg	_	start_char=976|end_char=981	text-3.s15.w11
+12	ou	ou	CCONJ	_	_	14	cc	_	start_char=982|end_char=984	text-3.s15.w12
+13	le	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obj	_	start_char=985|end_char=987	text-3.s15.w13
+14	visitent	visiter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	conj	_	SpaceAfter=No|start_char=988|end_char=996	text-3.s15.w14
+15	,	,	PUNCT	_	_	5	punct	_	start_char=996|end_char=997	text-3.s15.w15
+16	annoncent	annoncer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=998|end_char=1007	text-3.s15.w16
+17	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	18	det	_	start_char=1008|end_char=1013	text-3.s15.w17
+18	nom	nom	NOUN	_	Gender=Masc|Number=Sing	16	obj	_	start_char=1014|end_char=1017	text-3.s15.w18
+19-20	au	_	_	_	_	_	_	_	start_char=1018|end_char=1020
+19	à	à	ADP	_	_	21	case	_	_	text-3.s15.w19
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_	text-3.s15.w20
+21	monde	monde	NOUN	_	Gender=Masc|Number=Sing	16	obl:arg	_	start_char=1021|end_char=1026	text-3.s15.w21
+22	grace	grace	ADJ	_	Gender=Fem|Number=Sing	21	amod	_	start_char=1027|end_char=1032	text-3.s15.w22
+23-24	aux	_	_	_	_	_	_	_	start_char=1033|end_char=1036
+23	à	à	ADP	_	_	25	case	_	_	text-3.s15.w23
+24	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	25	det	_	_	text-3.s15.w24
+25	organisations	organisation	NOUN	_	Gender=Fem|Number=Plur	16	obl:arg	_	SpaceAfter=No|start_char=1037|end_char=1050	text-3.s15.w25
+26	.	.	PUNCT	_	_	16	punct	_	SpacesAfter=\n|start_char=1050|end_char=1051	text-3.s15.w26
+</s>
+<s id="text-3.s16">
+<!-- sent_id = 16 -->
+<!-- text = Malheureusement, je suis informée que le grand concert gratuit qui est normalement organisé chaque année était supprimé a cause de raisons financieres. -->
+1	Malheureusement	malheureusement	ADV	_	_	5	advmod	_	SpaceAfter=No|start_char=1052|end_char=1067	text-3.s16.w1
+2	,	,	PUNCT	_	_	1	punct	_	start_char=1067|end_char=1068	text-3.s16.w2
+3	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj:pass	_	start_char=1069|end_char=1071	text-3.s16.w3
+4	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux:pass	_	start_char=1072|end_char=1076	text-3.s16.w4
+5	informée	informer	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1077|end_char=1085	text-3.s16.w5
+6	que	que	SCONJ	_	_	18	mark	_	start_char=1086|end_char=1089	text-3.s16.w6
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	start_char=1090|end_char=1092	text-3.s16.w7
+8	grand	grand	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	start_char=1093|end_char=1098	text-3.s16.w8
+9	concert	concert	NOUN	_	Gender=Masc|Number=Sing	18	nsubj:pass	_	start_char=1099|end_char=1106	text-3.s16.w9
+10	gratuit	gratuit	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	start_char=1107|end_char=1114	text-3.s16.w10
+11	qui	qui	PRON	_	PronType=Rel	14	nsubj:pass	_	start_char=1115|end_char=1118	text-3.s16.w11
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux:pass	_	start_char=1119|end_char=1122	text-3.s16.w12
+13	normalement	normalement	ADV	_	_	14	advmod	_	start_char=1123|end_char=1134	text-3.s16.w13
+14	organisé	organiser	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	9	acl:relcl	_	SpacesAfter=\n|start_char=1135|end_char=1143	text-3.s16.w14
+15	chaque	chaque	DET	_	Number=Sing|PronType=Ind	16	det	_	start_char=1144|end_char=1150	text-3.s16.w15
+16	année	année	NOUN	_	Gender=Fem|Number=Sing	14	obl:mod	_	start_char=1151|end_char=1156	text-3.s16.w16
+17	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	18	aux:pass	_	start_char=1157|end_char=1162	text-3.s16.w17
+18	supprimé	supprimer	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	5	csubj:pass	_	start_char=1163|end_char=1171	text-3.s16.w18
+19	a	à	ADP	_	Typo=Yes	18	advmod	_	start_char=1172|end_char=1173	text-3.s16.w19
+20	cause	cause	NOUN	_	Gender=Fem|Number=Sing	19	fixed	_	start_char=1174|end_char=1179	text-3.s16.w20
+21	de	de	ADP	_	_	22	case	_	start_char=1180|end_char=1182	text-3.s16.w21
+22	raisons	raison	NOUN	_	Gender=Fem|Number=Plur	19	obl:arg	_	start_char=1183|end_char=1190	text-3.s16.w22
+23	financieres	financier	ADJ	_	Gender=Fem|Number=Plur	22	amod	_	SpaceAfter=No|start_char=1191|end_char=1202	text-3.s16.w23
+24	.	.	PUNCT	_	_	5	punct	_	start_char=1202|end_char=1203	text-3.s16.w24
+</s>
+<s id="text-3.s17">
+<!-- sent_id = 17 -->
+<!-- text = Je pourrais comprendre qu il y a une dépense mais il est impossible d agréer qu un revenu aussi vient. -->
+1	Je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1204|end_char=1206	text-3.s17.w1
+2	pourrais	pouvoir	VERB	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1207|end_char=1215	text-3.s17.w2
+3	comprendre	comprendre	VERB	_	VerbForm=Inf	2	xcomp	_	start_char=1216|end_char=1226	text-3.s17.w3
+4	qu	que	SCONJ	_	_	7	mark	_	start_char=1227|end_char=1229	text-3.s17.w4
+5	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	expl:subj	_	start_char=1230|end_char=1232	text-3.s17.w5
+6	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	7	expl:comp	_	start_char=1233|end_char=1234	text-3.s17.w6
+7	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	SpacesAfter=\n|start_char=1235|end_char=1236	text-3.s17.w7
+8	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	9	det	_	start_char=1237|end_char=1240	text-3.s17.w8
+9	dépense	dépense	NOUN	_	Gender=Fem|Number=Sing	7	obj	_	start_char=1241|end_char=1248	text-3.s17.w9
+10	mais	mais	CCONJ	_	_	13	cc	_	start_char=1249|end_char=1253	text-3.s17.w10
+11	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	expl:subj	_	start_char=1254|end_char=1256	text-3.s17.w11
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=1257|end_char=1260	text-3.s17.w12
+13	impossible	impossible	ADJ	_	Gender=Masc|Number=Sing	7	conj	_	start_char=1261|end_char=1271	text-3.s17.w13
+14	d	de	ADP	_	_	15	mark	_	start_char=1272|end_char=1273	text-3.s17.w14
+15	agréer	agréer	VERB	_	VerbForm=Inf	13	csubj	_	start_char=1274|end_char=1280	text-3.s17.w15
+16	qu	que	SCONJ	_	_	20	mark	_	start_char=1281|end_char=1283	text-3.s17.w16
+17	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	start_char=1284|end_char=1286	text-3.s17.w17
+18	revenu	revenu	NOUN	_	Gender=Masc|Number=Sing	20	nsubj	_	start_char=1287|end_char=1293	text-3.s17.w18
+19	aussi	aussi	ADV	_	_	20	advmod	_	start_char=1294|end_char=1299	text-3.s17.w19
+20	vient	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	ccomp	_	SpaceAfter=No|start_char=1300|end_char=1305	text-3.s17.w20
+21	.	.	PUNCT	_	_	2	punct	_	SpacesAfter=\n|start_char=1305|end_char=1306	text-3.s17.w21
+</s>
+<s id="text-3.s18">
+<!-- sent_id = 18 -->
+<!-- text = Donner la zone de confiance aux commerçants et les artistes fait mobiliser les taux economique dans le long terme. -->
+1	Donner	donner	VERB	_	VerbForm=Inf	13	advcl	_	start_char=1307|end_char=1313	text-3.s18.w1
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	start_char=1314|end_char=1316	text-3.s18.w2
+3	zone	zone	NOUN	_	Gender=Fem|Number=Sing	1	obj	_	start_char=1317|end_char=1321	text-3.s18.w3
+4	de	de	ADP	_	_	5	case	_	start_char=1322|end_char=1324	text-3.s18.w4
+5	confiance	confiance	NOUN	_	Gender=Fem|Number=Sing	3	nmod	_	start_char=1325|end_char=1334	text-3.s18.w5
+6-7	aux	_	_	_	_	_	_	_	start_char=1335|end_char=1338
+6	à	à	ADP	_	_	8	case	_	_	text-3.s18.w6
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_	text-3.s18.w7
+8	commerçants	commerçant	NOUN	_	Gender=Masc|Number=Plur	1	obl:arg	_	start_char=1339|end_char=1350	text-3.s18.w8
+9	et	et	CCONJ	_	_	11	cc	_	start_char=1351|end_char=1353	text-3.s18.w9
+10	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	start_char=1354|end_char=1357	text-3.s18.w10
+11	artistes	artiste	NOUN	_	Gender=Masc|Number=Plur	8	conj	_	start_char=1358|end_char=1366	text-3.s18.w11
+12	fait	faire	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux:caus	_	start_char=1367|end_char=1371	text-3.s18.w12
+13	mobiliser	mobiliser	VERB	_	VerbForm=Inf	0	root	_	start_char=1372|end_char=1381	text-3.s18.w13
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	start_char=1382|end_char=1385	text-3.s18.w14
+15	taux	taux	NOUN	_	Gender=Masc|Number=Plur	13	obj:agent	_	start_char=1386|end_char=1390	text-3.s18.w15
+16	economique	economique	ADJ	_	Gender=Masc|Number=Sing	15	amod	_	SpacesAfter=\n|start_char=1391|end_char=1401	text-3.s18.w16
+17	dans	dans	ADP	_	_	20	case	_	start_char=1402|end_char=1406	text-3.s18.w17
+18	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	start_char=1407|end_char=1409	text-3.s18.w18
+19	long	long	ADJ	_	Gender=Masc|Number=Sing	20	amod	_	start_char=1410|end_char=1414	text-3.s18.w19
+20	terme	terme	NOUN	_	Gender=Masc|Number=Sing	13	obl:mod	_	SpaceAfter=No|start_char=1415|end_char=1420	text-3.s18.w20
+21	.	.	PUNCT	_	_	13	punct	_	start_char=1420|end_char=1421	text-3.s18.w21
+</s>
+<s id="text-3.s19">
+<!-- sent_id = 19 -->
+<!-- text = Ce type des organisations vous gagner la réputation. -->
+1	Ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	start_char=1422|end_char=1424	text-3.s19.w1
+2	type	type	NOUN	_	Gender=Masc|Number=Sing	7	nsubj	_	start_char=1425|end_char=1429	text-3.s19.w2
+3-4	des	_	_	_	_	_	_	_	start_char=1430|end_char=1433
+3	de	de	ADP	_	_	5	case	_	_	text-3.s19.w3
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	_	text-3.s19.w4
+5	organisations	organisation	NOUN	_	Gender=Fem|Number=Plur	2	nmod	_	start_char=1434|end_char=1447	text-3.s19.w5
+6	vous	vous	PRON	_	Emph=No|Number=Plur|Person=2|PronType=Prs	7	iobj	_	start_char=1448|end_char=1452	text-3.s19.w6
+7	gagner	gagner	VERB	_	VerbForm=Inf	0	root	_	start_char=1453|end_char=1459	text-3.s19.w7
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	start_char=1460|end_char=1462	text-3.s19.w8
+9	réputation	réputation	NOUN	_	Gender=Fem|Number=Sing	7	obj	_	SpaceAfter=No|start_char=1463|end_char=1473	text-3.s19.w9
+10	.	.	PUNCT	_	_	7	punct	_	start_char=1473|end_char=1474	text-3.s19.w10
+</s>
+<s id="text-3.s20">
+<!-- sent_id = 20 -->
+<!-- text = Les nombres de touristes va augmenter en réalisant votre publicité. -->
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	start_char=1475|end_char=1478	text-3.s20.w1
+2	nombres	nombre	NOUN	_	Gender=Masc|Number=Plur	5	nsubj	_	start_char=1479|end_char=1486	text-3.s20.w2
+3	de	de	ADP	_	_	4	case	_	SpacesAfter=\n|start_char=1487|end_char=1489	text-3.s20.w3
+4	touristes	touriste	NOUN	_	Gender=Masc|Number=Plur	2	nmod	_	start_char=1490|end_char=1499	text-3.s20.w4
+5	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1500|end_char=1502	text-3.s20.w5
+6	augmenter	augmenter	VERB	_	VerbForm=Inf	5	xcomp	_	start_char=1503|end_char=1512	text-3.s20.w6
+7	en	en	ADP	_	_	8	mark	_	start_char=1513|end_char=1515	text-3.s20.w7
+8	réalisant	réaliser	VERB	_	Tense=Pres|VerbForm=Part	6	advcl	_	start_char=1516|end_char=1525	text-3.s20.w8
+9	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	10	det	_	start_char=1526|end_char=1531	text-3.s20.w9
+10	publicité	publicité	NOUN	_	Gender=Fem|Number=Sing	8	obj	_	SpaceAfter=No|start_char=1532|end_char=1541	text-3.s20.w10
+11	.	.	PUNCT	_	_	5	punct	_	start_char=1541|end_char=1542	text-3.s20.w11
+</s>
+<s id="text-3.s21">
+<!-- sent_id = 21 -->
+<!-- text = Puis vous pourriez financer votre dépense selon le lien géometrique en gagnant plus que la dépense. -->
+1	Puis	puis	CCONJ	_	_	3	cc	_	start_char=1543|end_char=1547	text-3.s21.w1
+2	vous	vous	PRON	_	Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	start_char=1548|end_char=1552	text-3.s21.w2
+3	pourriez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1553|end_char=1561	text-3.s21.w3
+4	financer	financer	VERB	_	VerbForm=Inf	3	xcomp	_	start_char=1562|end_char=1570	text-3.s21.w4
+5	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	6	det	_	start_char=1571|end_char=1576	text-3.s21.w5
+6	dépense	dépense	NOUN	_	Gender=Fem|Number=Sing	4	obj	_	SpacesAfter=\n|start_char=1577|end_char=1584	text-3.s21.w6
+7	selon	selon	ADP	_	_	9	case	_	start_char=1585|end_char=1590	text-3.s21.w7
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	start_char=1591|end_char=1593	text-3.s21.w8
+9	lien	lien	NOUN	_	Gender=Masc|Number=Sing	4	obl:mod	_	start_char=1594|end_char=1598	text-3.s21.w9
+10	géometrique	géometrique	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	start_char=1599|end_char=1610	text-3.s21.w10
+11	en	en	ADP	_	_	12	mark	_	start_char=1611|end_char=1613	text-3.s21.w11
+12	gagnant	gagner	VERB	_	Tense=Pres|VerbForm=Part	4	advcl	_	start_char=1614|end_char=1621	text-3.s21.w12
+13	plus	plus	ADV	_	_	12	obj	_	start_char=1622|end_char=1626	text-3.s21.w13
+14	que	que	SCONJ	_	_	16	case	_	start_char=1627|end_char=1630	text-3.s21.w14
+15	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	start_char=1631|end_char=1633	text-3.s21.w15
+16	dépense	dépense	NOUN	_	Gender=Fem|Number=Sing	13	obj	_	SpaceAfter=No|start_char=1634|end_char=1641	text-3.s21.w16
+17	.	.	PUNCT	_	_	3	punct	_	SpacesAfter=\n|start_char=1641|end_char=1642	text-3.s21.w17
+</s>
+<s id="text-3.s22">
+<!-- sent_id = 22 -->
+<!-- text = Je crois que vous m aggriez et vous pourriez voir d autres cadres de cette organisation. -->
+1	Je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1643|end_char=1645	text-3.s22.w1
+2	crois	croire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1646|end_char=1651	text-3.s22.w2
+3	que	que	SCONJ	_	_	6	mark	_	start_char=1652|end_char=1655	text-3.s22.w3
+4	vous	vous	PRON	_	Emph=No|Number=Plur|Person=2|PronType=Prs	6	nsubj	_	start_char=1656|end_char=1660	text-3.s22.w4
+5	m	mètre	PRON	_	Emph=No|Number=Plur|Person=2|PronType=Prs	6	obj	_	start_char=1661|end_char=1662	text-3.s22.w5
+6	aggriez	aggrier	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=1663|end_char=1670	text-3.s22.w6
+7	et	et	CCONJ	_	_	9	cc	_	start_char=1671|end_char=1673	text-3.s22.w7
+8	vous	vous	PRON	_	Emph=No|Number=Plur|Person=2|PronType=Prs	9	nsubj	_	start_char=1674|end_char=1678	text-3.s22.w8
+9	pourriez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=1679|end_char=1687	text-3.s22.w9
+10	voir	voir	VERB	_	VerbForm=Inf	9	xcomp	_	start_char=1688|end_char=1692	text-3.s22.w10
+11	d	de	ADP	_	_	13	case	_	start_char=1693|end_char=1694	text-3.s22.w11
+12	autres	autre	ADJ	_	Gender=Masc|Number=Plur	13	amod	_	start_char=1695|end_char=1701	text-3.s22.w12
+13	cadres	cadre	NOUN	_	Gender=Masc|Number=Plur	10	obl:arg	_	start_char=1702|end_char=1708	text-3.s22.w13
+14	de	de	ADP	_	_	16	case	_	start_char=1709|end_char=1711	text-3.s22.w14
+15	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	16	det	_	start_char=1712|end_char=1717	text-3.s22.w15
+16	organisation	organisation	NOUN	_	Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No|start_char=1718|end_char=1730	text-3.s22.w16
+17	.	.	PUNCT	_	_	2	punct	_	start_char=1730|end_char=1731	text-3.s22.w17
+</s>
+<s id="text-3.s23">
+<!-- sent_id = 23 -->
+<!-- text = Je propose mes salutations. -->
+1	Je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	SpacesAfter=\n|start_char=1732|end_char=1734	text-3.s23.w1
+2	propose	proposer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1735|end_char=1742	text-3.s23.w2
+3	mes	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	4	det	_	start_char=1743|end_char=1746	text-3.s23.w3
+4	salutations	salutation	NOUN	_	Gender=Fem|Number=Plur	2	obj	_	SpaceAfter=No|start_char=1747|end_char=1758	text-3.s23.w4
+5	.	.	PUNCT	_	_	2	punct	_	SpacesAfter=\n|start_char=1758|end_char=1759	text-3.s23.w5
+</s>
+</text>
+</corpus>

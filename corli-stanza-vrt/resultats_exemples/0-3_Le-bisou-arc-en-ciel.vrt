@@ -1,0 +1,493 @@
+<corpus id="corpus">
+<text id="text-1" support="" genre="" sphere="" domaine="" mode="">
+<s id="text-1.s1">
+<!-- sent_id = 1 -->
+<!-- text = « Aïe !!! -->
+1	«	«	PUNCT	_	_	2	punct	_	start_char=0|end_char=1	text-1.s1.w1
+2	Aïe	Aïe	PROPN	_	_	0	root	_	start_char=2|end_char=5	text-1.s1.w2
+3	!	!	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=6|end_char=7	text-1.s1.w3
+4	!!	!!	PUNCT	_	_	2	punct	_	start_char=7|end_char=9	text-1.s1.w4
+</s>
+<s id="text-1.s2">
+<!-- sent_id = 2 -->
+<!-- text = Je me suis fait mal ! -->
+1	Je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=10|end_char=12	text-1.s2.w1
+2	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	4	obj	_	start_char=13|end_char=15	text-1.s2.w2
+3	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux:tense	_	start_char=16|end_char=20	text-1.s2.w3
+4	fait	faire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	start_char=21|end_char=25	text-1.s2.w4
+5	mal	mal	NOUN	_	Gender=Masc|Number=Sing	4	obj:lvc	_	start_char=26|end_char=29	text-1.s2.w5
+6	!	!	PUNCT	_	_	4	punct	_	start_char=30|end_char=31	text-1.s2.w6
+</s>
+<s id="text-1.s3">
+<!-- sent_id = 3 -->
+<!-- text = » « Tiens, Lola, un bisou jaune pour te soigner… -->
+1	»	»	PUNCT	_	_	8	punct	_	SpacesAfter=\n|start_char=32|end_char=33	text-1.s3.w1
+2	«	«	PUNCT	_	_	8	punct	_	start_char=34|end_char=35	text-1.s3.w2
+3	Tiens	tenir	INTJ	_	_	8	discourse	_	SpaceAfter=No|start_char=36|end_char=41	text-1.s3.w3
+4	,	,	PUNCT	_	_	3	punct	_	start_char=41|end_char=42	text-1.s3.w4
+5	Lola	Lola	PROPN	_	_	8	dislocated	_	SpaceAfter=No|start_char=43|end_char=47	text-1.s3.w5
+6	,	,	PUNCT	_	_	5	punct	_	start_char=47|end_char=48	text-1.s3.w6
+7	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	start_char=49|end_char=51	text-1.s3.w7
+8	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=52|end_char=57	text-1.s3.w8
+9	jaune	jaune	ADJ	_	Number=Sing	8	amod	_	start_char=58|end_char=63	text-1.s3.w9
+10	pour	pour	ADP	_	_	12	mark	_	start_char=64|end_char=68	text-1.s3.w10
+11	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	12	obj	_	start_char=69|end_char=71	text-1.s3.w11
+12	soigner	soigner	VERB	_	VerbForm=Inf	8	acl	_	SpaceAfter=No|start_char=72|end_char=79	text-1.s3.w12
+13	…	…	PUNCT	_	_	8	punct	_	start_char=79|end_char=80	text-1.s3.w13
+</s>
+<s id="text-1.s4">
+<!-- sent_id = 4 -->
+<!-- text = » « Pourquoi un bisou jaune, Malo ? » « Parce que c’est le bisous-bobo, doux comme un petit poussin jaune ! -->
+1	»	»	PUNCT	_	_	5	punct	_	SpacesAfter=\n|start_char=81|end_char=82	text-1.s4.w1
+2	«	«	PUNCT	_	_	5	punct	_	start_char=83|end_char=84	text-1.s4.w2
+3	Pourquoi	pourquoi	ADV	_	PronType=Int	5	advmod	_	start_char=85|end_char=93	text-1.s4.w3
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	start_char=94|end_char=96	text-1.s4.w4
+5	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=97|end_char=102	text-1.s4.w5
+6	jaune	jaune	ADJ	_	Number=Sing	5	amod	_	SpaceAfter=No|start_char=103|end_char=108	text-1.s4.w6
+7	,	,	PUNCT	_	_	8	punct	_	start_char=108|end_char=109	text-1.s4.w7
+8	Malo	Malo	PROPN	_	_	5	appos	_	start_char=110|end_char=114	text-1.s4.w8
+9	?	?	PUNCT	_	_	8	punct	_	start_char=115|end_char=116	text-1.s4.w9
+10	»	»	PUNCT	_	_	5	punct	_	SpacesAfter=\n|start_char=117|end_char=118	text-1.s4.w10
+11	«	«	PUNCT	_	_	17	punct	_	start_char=119|end_char=120	text-1.s4.w11
+12	Parce	parce	ADV	_	ExtPos=SCONJ	17	mark	_	start_char=121|end_char=126	text-1.s4.w12
+13	que	que	SCONJ	_	_	12	fixed	_	start_char=127|end_char=130	text-1.s4.w13
+14	c’	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	17	nsubj	_	SpaceAfter=No|start_char=131|end_char=133	text-1.s4.w14
+15	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	start_char=133|end_char=136	text-1.s4.w15
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	start_char=137|end_char=139	text-1.s4.w16
+17	bisous-bobo	bisous-bobo	NOUN	_	Gender=Masc|Number=Sing	5	conj	_	SpaceAfter=No|start_char=140|end_char=151	text-1.s4.w17
+18	,	,	PUNCT	_	_	19	punct	_	start_char=151|end_char=152	text-1.s4.w18
+19	doux	doux	ADJ	_	Gender=Masc	17	amod	_	start_char=153|end_char=157	text-1.s4.w19
+20	comme	comme	ADP	_	_	23	case	_	start_char=158|end_char=163	text-1.s4.w20
+21	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	23	det	_	start_char=164|end_char=166	text-1.s4.w21
+22	petit	petit	ADJ	_	Gender=Masc|Number=Sing	23	amod	_	start_char=167|end_char=172	text-1.s4.w22
+23	poussin	poussin	NOUN	_	Gender=Masc|Number=Sing	19	obl:mod	_	start_char=173|end_char=180	text-1.s4.w23
+24	jaune	jaune	ADJ	_	Number=Sing	23	amod	_	start_char=181|end_char=186	text-1.s4.w24
+25	!	!	PUNCT	_	_	5	punct	_	start_char=187|end_char=188	text-1.s4.w25
+</s>
+<s id="text-1.s5">
+<!-- sent_id = 5 -->
+<!-- text = » « Et pourquoi pas un bisou rouge ? -->
+1	»	»	PUNCT	_	_	7	punct	_	SpacesAfter=\n|start_char=189|end_char=190	text-1.s5.w1
+2	«	«	PUNCT	_	_	7	punct	_	SpacesAfter=\s\s|start_char=191|end_char=192	text-1.s5.w2
+3	Et	et	CCONJ	_	_	7	cc	_	start_char=194|end_char=196	text-1.s5.w3
+4	pourquoi	pourquoi	ADV	_	PronType=Int	7	advmod	_	start_char=197|end_char=205	text-1.s5.w4
+5	pas	pas	ADV	_	Polarity=Neg	7	advmod	_	start_char=206|end_char=209	text-1.s5.w5
+6	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	start_char=210|end_char=212	text-1.s5.w6
+7	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=213|end_char=218	text-1.s5.w7
+8	rouge	rouge	ADJ	_	Number=Sing	7	amod	_	start_char=219|end_char=224	text-1.s5.w8
+9	?	?	PUNCT	_	_	7	punct	_	start_char=225|end_char=226	text-1.s5.w9
+</s>
+<s id="text-1.s6">
+<!-- sent_id = 6 -->
+<!-- text = » « Parce que mon bisou rouge, je le fais quand je suis content, et aussi pour te dire bonjour. -->
+1	»	»	PUNCT	_	_	11	punct	_	SpacesAfter=\n|start_char=227|end_char=228	text-1.s6.w1
+2	«	«	PUNCT	_	_	11	punct	_	start_char=229|end_char=230	text-1.s6.w2
+3	Parce	parce	ADV	_	ExtPos=SCONJ	11	mark	_	start_char=231|end_char=236	text-1.s6.w3
+4	que	que	SCONJ	_	_	3	fixed	_	start_char=237|end_char=240	text-1.s6.w4
+5	mon	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	6	det	_	start_char=241|end_char=244	text-1.s6.w5
+6	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	11	dislocated	_	start_char=245|end_char=250	text-1.s6.w6
+7	rouge	rouge	ADJ	_	Number=Sing	6	amod	_	SpaceAfter=No|start_char=251|end_char=256	text-1.s6.w7
+8	,	,	PUNCT	_	_	6	punct	_	start_char=256|end_char=257	text-1.s6.w8
+9	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	start_char=258|end_char=260	text-1.s6.w9
+10	le	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	obj	_	start_char=261|end_char=263	text-1.s6.w10
+11	fais	faire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=264|end_char=268	text-1.s6.w11
+12	quand	quand	SCONJ	_	_	15	mark	_	start_char=269|end_char=274	text-1.s6.w12
+13	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	start_char=275|end_char=277	text-1.s6.w13
+14	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	15	cop	_	start_char=278|end_char=282	text-1.s6.w14
+15	content	content	ADJ	_	Gender=Masc|Number=Sing	11	advcl	_	SpaceAfter=No|start_char=283|end_char=290	text-1.s6.w15
+16	,	,	PUNCT	_	_	21	punct	_	start_char=290|end_char=291	text-1.s6.w16
+17	et	et	CCONJ	_	_	21	cc	_	start_char=292|end_char=294	text-1.s6.w17
+18	aussi	aussi	ADV	_	_	21	advmod	_	start_char=295|end_char=300	text-1.s6.w18
+19	pour	pour	ADP	_	_	21	mark	_	SpacesAfter=\s\s|start_char=301|end_char=305	text-1.s6.w19
+20	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	21	iobj	_	start_char=307|end_char=309	text-1.s6.w20
+21	dire	dire	VERB	_	VerbForm=Inf	15	conj	_	start_char=310|end_char=314	text-1.s6.w21
+22	bonjour	bonjour	NOUN	_	Gender=Masc|Number=Sing	21	obj	_	SpaceAfter=No|start_char=315|end_char=322	text-1.s6.w22
+23	.	.	PUNCT	_	_	11	punct	_	start_char=322|end_char=323	text-1.s6.w23
+</s>
+<s id="text-1.s7">
+<!-- sent_id = 7 -->
+<!-- text = » « Et quand tu n’es pas content ? -->
+1	»	»	PUNCT	_	_	9	punct	_	SpacesAfter=\n|start_char=324|end_char=325	text-1.s7.w1
+2	«	«	PUNCT	_	_	9	punct	_	start_char=326|end_char=327	text-1.s7.w2
+3	Et	et	CCONJ	_	_	9	cc	_	start_char=328|end_char=330	text-1.s7.w3
+4	quand	quand	SCONJ	_	_	9	mark	_	start_char=331|end_char=336	text-1.s7.w4
+5	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	9	nsubj	_	start_char=337|end_char=339	text-1.s7.w5
+6	n’	ne	ADV	_	Polarity=Neg	9	advmod	_	SpaceAfter=No|start_char=340|end_char=342	text-1.s7.w6
+7	es	être	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=342|end_char=344	text-1.s7.w7
+8	pas	pas	ADV	_	Polarity=Neg	9	advmod	_	start_char=345|end_char=348	text-1.s7.w8
+9	content	content	ADJ	_	Gender=Masc|Number=Sing	0	root	_	start_char=349|end_char=356	text-1.s7.w9
+10	?	?	PUNCT	_	_	9	punct	_	start_char=357|end_char=358	text-1.s7.w10
+</s>
+<s id="text-1.s8">
+<!-- sent_id = 8 -->
+<!-- text = » « Quand je ne suis pas content, je ne fais de bisou, Lola ! » « Mais je peux te faire mon bisou orange, c’est le bisou-baisemain, avec une révérence, au bout des lèvres… -->
+1	»	»	PUNCT	_	_	12	punct	_	SpacesAfter=\n|start_char=359|end_char=360	text-1.s8.w1
+2	«	«	PUNCT	_	_	12	punct	_	start_char=361|end_char=362	text-1.s8.w2
+3	Quand	quand	SCONJ	_	_	8	mark	_	start_char=363|end_char=368	text-1.s8.w3
+4	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=369|end_char=371	text-1.s8.w4
+5	ne	ne	ADV	_	Polarity=Neg	8	advmod	_	start_char=372|end_char=374	text-1.s8.w5
+6	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=375|end_char=379	text-1.s8.w6
+7	pas	pas	ADV	_	Polarity=Neg	8	advmod	_	start_char=380|end_char=383	text-1.s8.w7
+8	content	content	ADJ	_	Gender=Masc|Number=Sing	12	advcl	_	SpaceAfter=No|start_char=384|end_char=391	text-1.s8.w8
+9	,	,	PUNCT	_	_	8	punct	_	start_char=391|end_char=392	text-1.s8.w9
+10	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	start_char=393|end_char=395	text-1.s8.w10
+11	ne	ne	ADV	_	Polarity=Neg	12	advmod	_	start_char=396|end_char=398	text-1.s8.w11
+12	fais	faire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=399|end_char=403	text-1.s8.w12
+13	de	de	ADP	_	_	14	case	_	start_char=404|end_char=406	text-1.s8.w13
+14	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	12	obl:arg	_	SpaceAfter=No|start_char=407|end_char=412	text-1.s8.w14
+15	,	,	PUNCT	_	_	16	punct	_	start_char=412|end_char=413	text-1.s8.w15
+16	Lola	Lola	PROPN	_	_	12	obj	_	start_char=414|end_char=418	text-1.s8.w16
+17	!	!	PUNCT	_	_	12	punct	_	start_char=419|end_char=420	text-1.s8.w17
+18	»	»	PUNCT	_	_	12	punct	_	SpacesAfter=\n|start_char=421|end_char=422	text-1.s8.w18
+19	«	«	PUNCT	_	_	22	punct	_	start_char=423|end_char=424	text-1.s8.w19
+20	Mais	mais	CCONJ	_	_	22	cc	_	SpacesAfter=\s\s|start_char=425|end_char=429	text-1.s8.w20
+21	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	22	nsubj	_	start_char=431|end_char=433	text-1.s8.w21
+22	peux	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	conj	_	start_char=434|end_char=438	text-1.s8.w22
+23	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	24	iobj	_	start_char=439|end_char=441	text-1.s8.w23
+24	faire	faire	VERB	_	VerbForm=Inf	22	xcomp	_	start_char=442|end_char=447	text-1.s8.w24
+25	mon	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	26	det	_	start_char=448|end_char=451	text-1.s8.w25
+26	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	24	obj	_	start_char=452|end_char=457	text-1.s8.w26
+27	orange	orange	ADJ	_	Number=Sing	26	amod	_	SpaceAfter=No|start_char=458|end_char=464	text-1.s8.w27
+28	,	,	PUNCT	_	_	32	punct	_	start_char=464|end_char=465	text-1.s8.w28
+29	c’	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	32	nsubj	_	SpaceAfter=No|start_char=466|end_char=468	text-1.s8.w29
+30	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	cop	_	start_char=468|end_char=471	text-1.s8.w30
+31	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	start_char=472|end_char=474	text-1.s8.w31
+32	bisou-baisemain	bisou-baisemain	NOUN	_	Gender=Masc|Number=Sing	12	parataxis	_	SpaceAfter=No|start_char=475|end_char=490	text-1.s8.w32
+33	,	,	PUNCT	_	_	36	punct	_	start_char=490|end_char=491	text-1.s8.w33
+34	avec	avec	ADP	_	_	36	case	_	start_char=492|end_char=496	text-1.s8.w34
+35	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	36	det	_	start_char=497|end_char=500	text-1.s8.w35
+36	révérence	révérence	NOUN	_	Gender=Fem|Number=Sing	32	obl:mod	_	SpaceAfter=No|start_char=501|end_char=510	text-1.s8.w36
+37	,	,	PUNCT	_	_	40	punct	_	start_char=510|end_char=511	text-1.s8.w37
+38-39	au	_	_	_	_	_	_	_	start_char=512|end_char=514
+38	à	à	ADP	_	_	40	case	_	_	text-1.s8.w38
+39	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	det	_	_	text-1.s8.w39
+40	bout	bout	NOUN	_	Gender=Masc|Number=Sing	32	nmod	_	start_char=515|end_char=519	text-1.s8.w40
+41-42	des	_	_	_	_	_	_	_	start_char=520|end_char=523
+41	de	de	ADP	_	_	43	case	_	_	text-1.s8.w41
+42	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	43	det	_	_	text-1.s8.w42
+43	lèvres	lèvre	NOUN	_	Gender=Fem|Number=Plur	40	nmod	_	SpaceAfter=No|start_char=524|end_char=530	text-1.s8.w43
+44	…	…	PUNCT	_	_	12	punct	_	start_char=530|end_char=531	text-1.s8.w44
+</s>
+<s id="text-1.s9">
+<!-- sent_id = 9 -->
+<!-- text = » « Et pour dire au revoir, Malo ? » « Pour dire au revoir, c’est le bisou violet, je le fais de loin. -->
+1	»	»	PUNCT	_	_	23	punct	_	SpacesAfter=\n|start_char=532|end_char=533	text-1.s9.w1
+2	«	«	PUNCT	_	_	23	punct	_	start_char=534|end_char=535	text-1.s9.w2
+3	Et	et	CCONJ	_	_	23	cc	_	start_char=536|end_char=538	text-1.s9.w3
+4	pour	pour	ADP	_	_	5	mark	_	start_char=539|end_char=543	text-1.s9.w4
+5	dire	dire	VERB	_	VerbForm=Inf	23	advcl	_	start_char=544|end_char=548	text-1.s9.w5
+6-7	au	_	_	_	_	_	_	_	start_char=549|end_char=551
+6	à	à	ADP	_	_	5	advmod	_	_	text-1.s9.w6
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	fixed	_	_	text-1.s9.w7
+8	revoir	revoir	VERB	_	VerbForm=Inf	6	fixed	_	SpaceAfter=No|start_char=552|end_char=558	text-1.s9.w8
+9	,	,	PUNCT	_	_	10	punct	_	start_char=558|end_char=559	text-1.s9.w9
+10	Malo	Malo	PROPN	_	_	5	obj	_	start_char=560|end_char=564	text-1.s9.w10
+11	?	?	PUNCT	_	_	10	punct	_	start_char=565|end_char=566	text-1.s9.w11
+12	»	»	PUNCT	_	_	10	punct	_	SpacesAfter=\n|start_char=567|end_char=568	text-1.s9.w12
+13	«	«	PUNCT	_	_	23	punct	_	start_char=569|end_char=570	text-1.s9.w13
+14	Pour	pour	ADP	_	_	15	mark	_	start_char=571|end_char=575	text-1.s9.w14
+15	dire	dire	VERB	_	VerbForm=Inf	23	advcl	_	start_char=576|end_char=580	text-1.s9.w15
+16-17	au	_	_	_	_	_	_	_	start_char=581|end_char=583
+16	à	à	ADP	_	_	18	mark	_	_	text-1.s9.w16
+17	le	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	obj	_	_	text-1.s9.w17
+18	revoir	revoir	VERB	_	VerbForm=Inf	15	xcomp	_	SpaceAfter=No|start_char=584|end_char=590	text-1.s9.w18
+19	,	,	PUNCT	_	_	15	punct	_	start_char=590|end_char=591	text-1.s9.w19
+20	c’	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	23	nsubj	_	SpaceAfter=No|start_char=592|end_char=594	text-1.s9.w20
+21	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	start_char=594|end_char=597	text-1.s9.w21
+22	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	start_char=598|end_char=600	text-1.s9.w22
+23	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=601|end_char=606	text-1.s9.w23
+24	violet	violet	ADJ	_	Gender=Masc|Number=Sing	23	amod	_	SpaceAfter=No|start_char=607|end_char=613	text-1.s9.w24
+25	,	,	PUNCT	_	_	28	punct	_	start_char=613|end_char=614	text-1.s9.w25
+26	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	28	nsubj	_	start_char=615|end_char=617	text-1.s9.w26
+27	le	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	28	obj	_	start_char=618|end_char=620	text-1.s9.w27
+28	fais	faire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	23	conj	_	start_char=621|end_char=625	text-1.s9.w28
+29	de	de	ADP	_	_	30	case	_	start_char=626|end_char=628	text-1.s9.w29
+30	loin	loin	ADV	_	_	28	advmod	_	SpaceAfter=No|start_char=629|end_char=633	text-1.s9.w30
+31	.	.	PUNCT	_	_	23	punct	_	start_char=633|end_char=634	text-1.s9.w31
+</s>
+<s id="text-1.s10">
+<!-- sent_id = 10 -->
+<!-- text = Comme ça ! » « J’aime aussi te faire mon bisou vert, dans le cou. -->
+1	Comme	comme	ADP	_	_	2	case	_	start_char=635|end_char=640	text-1.s10.w1
+2	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	obl:mod	_	start_char=641|end_char=643	text-1.s10.w2
+3	!	!	PUNCT	_	_	2	punct	_	start_char=644|end_char=645	text-1.s10.w3
+4	»	»	PUNCT	_	_	2	punct	_	SpacesAfter=\n|start_char=646|end_char=647	text-1.s10.w4
+5	«	«	PUNCT	_	_	7	punct	_	start_char=648|end_char=649	text-1.s10.w5
+6	J’	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	SpaceAfter=No|start_char=650|end_char=652	text-1.s10.w6
+7	aime	aimer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=652|end_char=656	text-1.s10.w7
+8	aussi	aussi	ADV	_	_	7	advmod	_	start_char=657|end_char=662	text-1.s10.w8
+9	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	10	iobj	_	start_char=663|end_char=665	text-1.s10.w9
+10	faire	faire	VERB	_	VerbForm=Inf	7	xcomp	_	start_char=666|end_char=671	text-1.s10.w10
+11	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	12	det	_	start_char=672|end_char=675	text-1.s10.w11
+12	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	10	obj	_	start_char=676|end_char=681	text-1.s10.w12
+13	vert	vert	ADJ	_	Gender=Masc|Number=Sing	12	amod	_	SpaceAfter=No|start_char=682|end_char=686	text-1.s10.w13
+14	,	,	PUNCT	_	_	17	punct	_	start_char=686|end_char=687	text-1.s10.w14
+15	dans	dans	ADP	_	_	17	case	_	start_char=688|end_char=692	text-1.s10.w15
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	start_char=693|end_char=695	text-1.s10.w16
+17	cou	cou	NOUN	_	Gender=Masc|Number=Sing	10	obl:mod	_	SpaceAfter=No|start_char=696|end_char=699	text-1.s10.w17
+18	.	.	PUNCT	_	_	7	punct	_	start_char=699|end_char=700	text-1.s10.w18
+</s>
+<s id="text-1.s11">
+<!-- sent_id = 11 -->
+<!-- text = C’est mon bisous-guili-guili ! -->
+1	C’	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No|start_char=701|end_char=703	text-1.s11.w1
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=703|end_char=706	text-1.s11.w2
+3	mon	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	4	det	_	start_char=707|end_char=710	text-1.s11.w3
+4	bisous-guili-guili	bisous-guili-guili	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=711|end_char=729	text-1.s11.w4
+5	!	!	PUNCT	_	_	4	punct	_	start_char=730|end_char=731	text-1.s11.w5
+</s>
+<s id="text-1.s12">
+<!-- sent_id = 12 -->
+<!-- text = » « Ha ! -->
+1	»	»	PUNCT	_	_	3	punct	_	SpacesAfter=\n|start_char=732|end_char=733	text-1.s12.w1
+2	«	«	PUNCT	_	_	3	punct	_	start_char=734|end_char=735	text-1.s12.w2
+3	Ha	ha	INTJ	_	_	0	root	_	start_char=736|end_char=738	text-1.s12.w3
+4	!	!	PUNCT	_	_	3	punct	_	start_char=739|end_char=740	text-1.s12.w4
+</s>
+<s id="text-1.s13">
+<!-- sent_id = 13 -->
+<!-- text = Ha ! -->
+1	Ha	ha	INTJ	_	_	0	root	_	start_char=741|end_char=743	text-1.s13.w1
+2	!	!	PUNCT	_	_	1	punct	_	start_char=744|end_char=745	text-1.s13.w2
+</s>
+<s id="text-1.s14">
+<!-- sent_id = 14 -->
+<!-- text = Ha ! -->
+1	Ha	ha	INTJ	_	_	0	root	_	start_char=746|end_char=748	text-1.s14.w1
+2	!	!	PUNCT	_	_	1	punct	_	start_char=749|end_char=750	text-1.s14.w2
+</s>
+<s id="text-1.s15">
+<!-- sent_id = 15 -->
+<!-- text = Arrête, Malo ! -->
+1	Arrête	arrêter	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=751|end_char=757	text-1.s15.w1
+2	,	,	PUNCT	_	_	3	punct	_	start_char=757|end_char=758	text-1.s15.w2
+3	Malo	Malo	PROPN	_	_	1	obj	_	start_char=759|end_char=763	text-1.s15.w3
+4	!	!	PUNCT	_	_	1	punct	_	start_char=764|end_char=765	text-1.s15.w4
+</s>
+<s id="text-1.s16">
+<!-- sent_id = 16 -->
+<!-- text = Tu me chatouilles ! » « Et mon bisou bleu, c’est le bisou-câlin, pour te consoler, quand tu es triste ou fâchée. -->
+1	Tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	start_char=766|end_char=768	text-1.s16.w1
+2	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	3	obj	_	start_char=769|end_char=771	text-1.s16.w2
+3	chatouilles	chatouiller	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=772|end_char=783	text-1.s16.w3
+4	!	!	PUNCT	_	_	3	punct	_	start_char=784|end_char=785	text-1.s16.w4
+5	»	»	PUNCT	_	_	3	punct	_	SpacesAfter=\n|start_char=786|end_char=787	text-1.s16.w5
+6	«	«	PUNCT	_	_	15	punct	_	start_char=788|end_char=789	text-1.s16.w6
+7	Et	et	CCONJ	_	_	15	cc	_	start_char=790|end_char=792	text-1.s16.w7
+8	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	9	det	_	start_char=793|end_char=796	text-1.s16.w8
+9	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	15	dislocated	_	start_char=797|end_char=802	text-1.s16.w9
+10	bleu	bleu	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	SpaceAfter=No|start_char=803|end_char=807	text-1.s16.w10
+11	,	,	PUNCT	_	_	9	punct	_	start_char=807|end_char=808	text-1.s16.w11
+12	c’	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	15	nsubj	_	SpaceAfter=No|start_char=809|end_char=811	text-1.s16.w12
+13	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	start_char=811|end_char=814	text-1.s16.w13
+14	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	start_char=815|end_char=817	text-1.s16.w14
+15	bisou-câlin	bisou-câlin	NOUN	_	Gender=Masc|Number=Sing	3	parataxis	_	SpaceAfter=No|start_char=818|end_char=829	text-1.s16.w15
+16	,	,	PUNCT	_	_	19	punct	_	start_char=829|end_char=830	text-1.s16.w16
+17	pour	pour	ADP	_	_	19	mark	_	start_char=831|end_char=835	text-1.s16.w17
+18	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	19	obj	_	start_char=836|end_char=838	text-1.s16.w18
+19	consoler	consoler	VERB	_	VerbForm=Inf	15	advcl	_	SpaceAfter=No|start_char=839|end_char=847	text-1.s16.w19
+20	,	,	PUNCT	_	_	24	punct	_	start_char=847|end_char=848	text-1.s16.w20
+21	quand	quand	SCONJ	_	_	24	mark	_	start_char=849|end_char=854	text-1.s16.w21
+22	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	24	nsubj	_	start_char=855|end_char=857	text-1.s16.w22
+23	es	être	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	24	cop	_	start_char=858|end_char=860	text-1.s16.w23
+24	triste	triste	ADJ	_	Number=Sing	15	advcl	_	start_char=861|end_char=867	text-1.s16.w24
+25	ou	ou	CCONJ	_	_	26	cc	_	start_char=868|end_char=870	text-1.s16.w25
+26	fâchée	fâcher	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	24	conj	_	SpaceAfter=No|start_char=871|end_char=877	text-1.s16.w26
+27	.	.	PUNCT	_	_	3	punct	_	start_char=877|end_char=878	text-1.s16.w27
+</s>
+<s id="text-1.s17">
+<!-- sent_id = 17 -->
+<!-- text = » « J’aime bien quand tu me fais le bisou bleu. -->
+1	»	»	PUNCT	_	_	4	punct	_	SpacesAfter=\n|start_char=879|end_char=880	text-1.s17.w1
+2	«	«	PUNCT	_	_	4	punct	_	start_char=881|end_char=882	text-1.s17.w2
+3	J’	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	SpaceAfter=No|start_char=883|end_char=885	text-1.s17.w3
+4	aime	aimer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=885|end_char=889	text-1.s17.w4
+5	bien	bien	ADV	_	_	4	advmod	_	start_char=890|end_char=894	text-1.s17.w5
+6	quand	quand	SCONJ	_	_	9	mark	_	start_char=895|end_char=900	text-1.s17.w6
+7	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	9	nsubj	_	start_char=901|end_char=903	text-1.s17.w7
+8	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	9	iobj	_	start_char=904|end_char=906	text-1.s17.w8
+9	fais	faire	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	4	advcl	_	start_char=907|end_char=911	text-1.s17.w9
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	start_char=912|end_char=914	text-1.s17.w10
+11	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	9	obj	_	start_char=915|end_char=920	text-1.s17.w11
+12	bleu	bleu	ADJ	_	Gender=Masc|Number=Sing	11	amod	_	SpaceAfter=No|start_char=921|end_char=925	text-1.s17.w12
+13	.	.	PUNCT	_	_	4	punct	_	start_char=925|end_char=926	text-1.s17.w13
+</s>
+<s id="text-1.s18">
+<!-- sent_id = 18 -->
+<!-- text = » « Tu connais le bisou blanc, celui des Esquimaux, sur le nez ? -->
+1	»	»	PUNCT	_	_	4	punct	_	SpacesAfter=\n|start_char=927|end_char=928	text-1.s18.w1
+2	«	«	PUNCT	_	_	4	punct	_	start_char=929|end_char=930	text-1.s18.w2
+3	Tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	4	nsubj	_	start_char=931|end_char=933	text-1.s18.w3
+4	connais	connaître	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=934|end_char=941	text-1.s18.w4
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	start_char=942|end_char=944	text-1.s18.w5
+6	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	4	obj	_	start_char=945|end_char=950	text-1.s18.w6
+7	blanc	blanc	ADJ	_	Gender=Masc|Number=Sing	6	amod	_	SpaceAfter=No|start_char=951|end_char=956	text-1.s18.w7
+8	,	,	PUNCT	_	_	9	punct	_	start_char=956|end_char=957	text-1.s18.w8
+9	celui	celui	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	appos	_	start_char=958|end_char=963	text-1.s18.w9
+10-11	des	_	_	_	_	_	_	_	start_char=964|end_char=967
+10	de	de	ADP	_	_	12	case	_	_	text-1.s18.w10
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_	text-1.s18.w11
+12	Esquimaux	esquimal	NOUN	_	Gender=Masc|Number=Plur	9	nmod	_	SpaceAfter=No|start_char=968|end_char=977	text-1.s18.w12
+13	,	,	PUNCT	_	_	16	punct	_	start_char=977|end_char=978	text-1.s18.w13
+14	sur	sur	ADP	_	_	16	case	_	start_char=979|end_char=982	text-1.s18.w14
+15	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	start_char=983|end_char=985	text-1.s18.w15
+16	nez	nez	NOUN	_	Gender=Masc|Number=Sing	9	nmod	_	start_char=986|end_char=989	text-1.s18.w16
+17	?	?	PUNCT	_	_	4	punct	_	start_char=990|end_char=991	text-1.s18.w17
+</s>
+<s id="text-1.s19">
+<!-- sent_id = 19 -->
+<!-- text = » « C’est pas un vrai bisous, ça ! -->
+1	»	»	PUNCT	_	_	8	punct	_	SpacesAfter=\n|start_char=992|end_char=993	text-1.s19.w1
+2	«	«	PUNCT	_	_	8	punct	_	start_char=994|end_char=995	text-1.s19.w2
+3	C’	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	nsubj	_	SpaceAfter=No|start_char=996|end_char=998	text-1.s19.w3
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=998|end_char=1001	text-1.s19.w4
+5	pas	pas	ADV	_	Polarity=Neg	8	advmod	_	start_char=1002|end_char=1005	text-1.s19.w5
+6	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	start_char=1006|end_char=1008	text-1.s19.w6
+7	vrai	vrai	ADJ	_	Gender=Masc|Number=Sing	8	amod	_	start_char=1009|end_char=1013	text-1.s19.w7
+8	bisous	bisou	NOUN	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|start_char=1014|end_char=1020	text-1.s19.w8
+9	,	,	PUNCT	_	_	10	punct	_	start_char=1020|end_char=1021	text-1.s19.w9
+10	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	conj	_	start_char=1022|end_char=1024	text-1.s19.w10
+11	!	!	PUNCT	_	_	8	punct	_	start_char=1025|end_char=1026	text-1.s19.w11
+</s>
+<s id="text-1.s20">
+<!-- sent_id = 20 -->
+<!-- text = » « Sinon il y a le bisou rose, le bisou-dodo, pour faire de jolis rêves quand on a sommeil, avant de s’endormir… -->
+1	»	»	PUNCT	_	_	6	punct	_	SpacesAfter=\n|start_char=1027|end_char=1028	text-1.s20.w1
+2	«	«	PUNCT	_	_	6	punct	_	start_char=1029|end_char=1030	text-1.s20.w2
+3	Sinon	sinon	ADV	_	_	6	advmod	_	start_char=1031|end_char=1036	text-1.s20.w3
+4	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	expl:subj	_	start_char=1037|end_char=1039	text-1.s20.w4
+5	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	6	expl:comp	_	start_char=1040|end_char=1041	text-1.s20.w5
+6	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1042|end_char=1043	text-1.s20.w6
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	start_char=1044|end_char=1046	text-1.s20.w7
+8	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	6	obj	_	start_char=1047|end_char=1052	text-1.s20.w8
+9	rose	rose	ADJ	_	Number=Sing	8	amod	_	SpaceAfter=No|start_char=1053|end_char=1057	text-1.s20.w9
+10	,	,	PUNCT	_	_	12	punct	_	start_char=1057|end_char=1058	text-1.s20.w10
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	start_char=1059|end_char=1061	text-1.s20.w11
+12	bisou-dodo	bisou-dodo	NOUN	_	Gender=Masc|Number=Sing	8	conj	_	SpaceAfter=No|start_char=1062|end_char=1072	text-1.s20.w12
+13	,	,	PUNCT	_	_	15	punct	_	start_char=1072|end_char=1073	text-1.s20.w13
+14	pour	pour	ADP	_	_	15	mark	_	start_char=1074|end_char=1078	text-1.s20.w14
+15	faire	faire	VERB	_	VerbForm=Inf	6	advcl	_	start_char=1079|end_char=1084	text-1.s20.w15
+16	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	18	det	_	start_char=1085|end_char=1087	text-1.s20.w16
+17	jolis	joli	ADJ	_	Gender=Masc|Number=Plur	18	amod	_	start_char=1088|end_char=1093	text-1.s20.w17
+18	rêves	rêve	NOUN	_	Gender=Masc|Number=Plur	15	obj	_	start_char=1094|end_char=1099	text-1.s20.w18
+19	quand	quand	SCONJ	_	_	21	mark	_	start_char=1100|end_char=1105	text-1.s20.w19
+20	on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	21	nsubj	_	start_char=1106|end_char=1108	text-1.s20.w20
+21	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	start_char=1109|end_char=1110	text-1.s20.w21
+22	sommeil	sommeil	NOUN	_	Gender=Masc|Number=Sing	21	obj:lvc	_	SpaceAfter=No|start_char=1111|end_char=1118	text-1.s20.w22
+23	,	,	PUNCT	_	_	24	punct	_	start_char=1118|end_char=1119	text-1.s20.w23
+24	avant	avant	ADV	_	_	6	advmod	_	start_char=1120|end_char=1125	text-1.s20.w24
+25	de	de	ADP	_	_	27	mark	_	start_char=1126|end_char=1128	text-1.s20.w25
+26	s’	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	27	expl:pv	_	SpaceAfter=No|start_char=1129|end_char=1131	text-1.s20.w26
+27	endormir	endormir	VERB	_	VerbForm=Inf	24	xcomp	_	SpaceAfter=No|start_char=1131|end_char=1139	text-1.s20.w27
+28	…	…	PUNCT	_	_	6	punct	_	start_char=1139|end_char=1140	text-1.s20.w28
+</s>
+<s id="text-1.s21">
+<!-- sent_id = 21 -->
+<!-- text = » « J’aime bien le bisou rose aussi. -->
+1	»	»	PUNCT	_	_	4	punct	_	SpacesAfter=\n|start_char=1141|end_char=1142	text-1.s21.w1
+2	«	«	PUNCT	_	_	4	punct	_	start_char=1143|end_char=1144	text-1.s21.w2
+3	J’	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	SpaceAfter=No|start_char=1145|end_char=1147	text-1.s21.w3
+4	aime	aimer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1147|end_char=1151	text-1.s21.w4
+5	bien	bien	ADV	_	_	4	advmod	_	start_char=1152|end_char=1156	text-1.s21.w5
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	start_char=1157|end_char=1159	text-1.s21.w6
+7	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	4	obj	_	start_char=1160|end_char=1165	text-1.s21.w7
+8	rose	rose	ADJ	_	Number=Sing	7	amod	_	start_char=1166|end_char=1170	text-1.s21.w8
+9	aussi	aussi	ADV	_	_	4	advmod	_	SpaceAfter=No|start_char=1171|end_char=1176	text-1.s21.w9
+10	.	.	PUNCT	_	_	4	punct	_	start_char=1176|end_char=1177	text-1.s21.w10
+</s>
+<s id="text-1.s22">
+<!-- sent_id = 22 -->
+<!-- text = Mais maintenant c’est pas l’heure de se coucher… -->
+1	Mais	mais	CCONJ	_	_	7	cc	_	start_char=1178|end_char=1182	text-1.s22.w1
+2	maintenant	maintenant	ADV	_	_	7	advmod	_	start_char=1183|end_char=1193	text-1.s22.w2
+3	c’	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	nsubj	_	SpaceAfter=No|start_char=1194|end_char=1196	text-1.s22.w3
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=1196|end_char=1199	text-1.s22.w4
+5	pas	pas	ADV	_	Polarity=Neg	7	advmod	_	start_char=1200|end_char=1203	text-1.s22.w5
+6	l’	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No|start_char=1204|end_char=1206	text-1.s22.w6
+7	heure	heure	NOUN	_	Gender=Fem|Number=Sing	0	root	_	start_char=1206|end_char=1211	text-1.s22.w7
+8	de	de	ADP	_	_	10	mark	_	start_char=1212|end_char=1214	text-1.s22.w8
+9	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	10	obj	_	start_char=1215|end_char=1217	text-1.s22.w9
+10	coucher	coucher	VERB	_	VerbForm=Inf	7	acl	_	SpaceAfter=No|start_char=1218|end_char=1225	text-1.s22.w10
+11	…	…	PUNCT	_	_	7	punct	_	start_char=1225|end_char=1226	text-1.s22.w11
+</s>
+<s id="text-1.s23">
+<!-- sent_id = 23 -->
+<!-- text = » « Alors je pense que le bisou idéal, c’est le bisou arc-en-ciel ! -->
+1	»	»	PUNCT	_	_	5	punct	_	SpacesAfter=\n|start_char=1227|end_char=1228	text-1.s23.w1
+2	«	«	PUNCT	_	_	5	punct	_	start_char=1229|end_char=1230	text-1.s23.w2
+3	Alors	alors	ADV	_	_	5	advmod	_	start_char=1231|end_char=1236	text-1.s23.w3
+4	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1237|end_char=1239	text-1.s23.w4
+5	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1240|end_char=1245	text-1.s23.w5
+6	que	que	SCONJ	_	_	14	mark	_	start_char=1246|end_char=1249	text-1.s23.w6
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	start_char=1250|end_char=1252	text-1.s23.w7
+8	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	14	dislocated	_	start_char=1253|end_char=1258	text-1.s23.w8
+9	idéal	idéal	ADJ	_	Gender=Masc|Number=Sing	8	amod	_	SpaceAfter=No|start_char=1259|end_char=1264	text-1.s23.w9
+10	,	,	PUNCT	_	_	8	punct	_	start_char=1264|end_char=1265	text-1.s23.w10
+11	c’	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	14	nsubj	_	SpaceAfter=No|start_char=1266|end_char=1268	text-1.s23.w11
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=1268|end_char=1271	text-1.s23.w12
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	start_char=1272|end_char=1274	text-1.s23.w13
+14	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	5	ccomp	_	start_char=1275|end_char=1280	text-1.s23.w14
+15	arc-en-ciel	arc-en-ciel	ADJ	_	Gender=Masc|Number=Sing	14	amod	_	start_char=1281|end_char=1292	text-1.s23.w15
+16	!	!	PUNCT	_	_	5	punct	_	start_char=1293|end_char=1294	text-1.s23.w16
+</s>
+<s id="text-1.s24">
+<!-- sent_id = 24 -->
+<!-- text = C’est le bisou qu’on fait n’importe quand, à n’importe quel moment de la journée ! -->
+1	C’	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No|start_char=1295|end_char=1297	text-1.s24.w1
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=1297|end_char=1300	text-1.s24.w2
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	start_char=1301|end_char=1303	text-1.s24.w3
+4	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=1304|end_char=1309	text-1.s24.w4
+5	qu’	que	PRON	_	PronType=Rel	7	obj	_	SpaceAfter=No|start_char=1310|end_char=1313	text-1.s24.w5
+6	on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	7	nsubj	_	start_char=1313|end_char=1315	text-1.s24.w6
+7	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl:cleft	_	start_char=1316|end_char=1320	text-1.s24.w7
+8	n’	ne	ADV	_	Polarity=Neg	7	advmod	_	SpaceAfter=No|start_char=1321|end_char=1323	text-1.s24.w8
+9	importe	importer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	fixed	_	start_char=1323|end_char=1330	text-1.s24.w9
+10	quand	quand	SCONJ	_	_	8	fixed	_	SpaceAfter=No|start_char=1331|end_char=1336	text-1.s24.w10
+11	,	,	PUNCT	_	_	16	punct	_	start_char=1336|end_char=1337	text-1.s24.w11
+12	à	à	ADP	_	_	16	case	_	start_char=1338|end_char=1339	text-1.s24.w12
+13	n’	ne	ADV	_	ExtPos=PRON|Polarity=Neg	16	det	_	SpaceAfter=No|start_char=1340|end_char=1342	text-1.s24.w13
+14	importe	importer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	fixed	_	start_char=1342|end_char=1349	text-1.s24.w14
+15	quel	quel	DET	_	Gender=Masc|Number=Sing|PronType=Int	13	fixed	_	start_char=1350|end_char=1354	text-1.s24.w15
+16	moment	moment	NOUN	_	Gender=Masc|Number=Sing	7	obl:mod	_	start_char=1355|end_char=1361	text-1.s24.w16
+17	de	de	ADP	_	_	19	case	_	start_char=1362|end_char=1364	text-1.s24.w17
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	start_char=1365|end_char=1367	text-1.s24.w18
+19	journée	journée	NOUN	_	Gender=Fem|Number=Sing	16	nmod	_	start_char=1368|end_char=1375	text-1.s24.w19
+20	!	!	PUNCT	_	_	4	punct	_	start_char=1376|end_char=1377	text-1.s24.w20
+</s>
+<s id="text-1.s25">
+<!-- sent_id = 25 -->
+<!-- text = » « Oh, oui ! -->
+1	»	»	PUNCT	_	_	5	punct	_	SpacesAfter=\n|start_char=1378|end_char=1379	text-1.s25.w1
+2	«	«	PUNCT	_	_	3	punct	_	start_char=1380|end_char=1381	text-1.s25.w2
+3	Oh	oh	INTJ	_	_	5	discourse	_	SpaceAfter=No|start_char=1382|end_char=1384	text-1.s25.w3
+4	,	,	PUNCT	_	_	3	punct	_	start_char=1384|end_char=1385	text-1.s25.w4
+5	oui	oui	INTJ	_	_	0	root	_	start_char=1386|end_char=1389	text-1.s25.w5
+6	!	!	PUNCT	_	_	5	punct	_	start_char=1390|end_char=1391	text-1.s25.w6
+</s>
+<s id="text-1.s26">
+<!-- sent_id = 26 -->
+<!-- text = J’dore le bisou arc-en-ciel Malo ! -->
+1	J’	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	SpaceAfter=No|start_char=1392|end_char=1394	text-1.s26.w1
+2	dore	dore	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1394|end_char=1398	text-1.s26.w2
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	start_char=1399|end_char=1401	text-1.s26.w3
+4	bisou	bisou	NOUN	_	Gender=Masc|Number=Sing	2	obj	_	start_char=1402|end_char=1407	text-1.s26.w4
+5	arc-en-ciel	arc-en-ciel	NOUN	_	Gender=Masc|Number=Sing	4	nmod:appos	_	start_char=1408|end_char=1419	text-1.s26.w5
+6	Malo	Malo	PROPN	_	_	4	nmod:appos	_	start_char=1420|end_char=1424	text-1.s26.w6
+7	!	!	PUNCT	_	_	2	punct	_	start_char=1425|end_char=1426	text-1.s26.w7
+</s>
+<s id="text-1.s27">
+<!-- sent_id = 27 -->
+<!-- text = C’est mon préféré ! -->
+1	C’	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No|start_char=1427|end_char=1429	text-1.s27.w1
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=1429|end_char=1432	text-1.s27.w2
+3	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	4	det	_	start_char=1433|end_char=1436	text-1.s27.w3
+4	préféré	préférer	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=1437|end_char=1444	text-1.s27.w4
+5	!	!	PUNCT	_	_	4	punct	_	start_char=1445|end_char=1446	text-1.s27.w5
+</s>
+<s id="text-1.s28">
+<!-- sent_id = 28 -->
+<!-- text = » -->
+1	»	»	PUNCT	_	_	0	root	_	SpacesAfter=\n|start_char=1447|end_char=1448	text-1.s28.w1
+</s>
+</text>
+</corpus>

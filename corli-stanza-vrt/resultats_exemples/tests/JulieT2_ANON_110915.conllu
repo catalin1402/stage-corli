@@ -1,0 +1,1379 @@
+# sent_id = [Silences] <au1211>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Julie] <au450>
+# text = Alors (.) est-ce déjà vous pouvez me dire euh chacune votre tour votre prénom (?)
+1	Alors	alors	ADV	_	_	9	advmod	_	start_char=0|end_char=5	none	none	[Julie]
+2	(	(	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=6|end_char=7	none	none	[Julie]
+3	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=7|end_char=8	none	none	[Julie]
+4	)	)	PUNCT	_	_	1	punct	_	start_char=8|end_char=9	none	none	[Julie]
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	reparandum	_	SpaceAfter=No|start_char=10|end_char=13	none	none	[Julie]
+6	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	nsubj	_	start_char=13|end_char=16	none	none	[Julie]
+7	déjà	déjà	ADV	_	_	9	advmod	_	start_char=17|end_char=21	none	none	[Julie]
+8	vous	vous	PRON	_	Emph=No|Number=Plur|Person=2|PronType=Prs	9	nsubj	_	start_char=22|end_char=26	none	none	[Julie]
+9	pouvez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=27|end_char=33	none	none	[Julie]
+10	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	11	iobj	_	start_char=34|end_char=36	none	none	[Julie]
+11	dire	dire	VERB	_	VerbForm=Inf	9	xcomp	_	start_char=37|end_char=41	none	none	[Julie]
+12	euh	euh	INTJ	_	_	13	discourse	_	start_char=42|end_char=45	none	none	[Julie]
+13	chacune	chacun	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Ind	11	obl:mod	_	start_char=46|end_char=53	none	none	[Julie]
+14	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	15	det	_	start_char=54|end_char=59	none	none	[Julie]
+15	tour	tour	NOUN	_	Gender=Masc|Number=Sing	11	obj	_	start_char=60|end_char=64	none	none	[Julie]
+16	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	17	det	_	start_char=65|end_char=70	none	none	[Julie]
+17	prénom	prénom	NOUN	_	Gender=Masc|Number=Sing	11	obj	_	start_char=71|end_char=77	none	none	[Julie]
+18	(	(	PUNCT	_	_	9	punct	_	SpaceAfter=No|start_char=78|end_char=79	none	none	[Julie]
+19	?	?	PUNCT	_	_	9	punct	_	SpaceAfter=No|start_char=79|end_char=80	none	none	[Julie]
+20	)	)	PUNCT	_	_	9	punct	_	SpaceAfter=No|start_char=80|end_char=81	none	none	[Julie]
+
+# sent_id = [Silences] <au1212>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au647>
+# text = Bien sûr moi c'est Kimia@a.
+1	Bien	bien	ADV	_	ExtPos=ADV	6	advmod	_	start_char=0|end_char=4	none	none	[Kimia]
+2	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	1	fixed	_	start_char=5|end_char=8	none	none	[Kimia]
+3	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	6	dislocated	_	start_char=9|end_char=12	none	none	[Kimia]
+4	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	SpaceAfter=No|start_char=13|end_char=15	none	none	[Kimia]
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=15|end_char=18	none	none	[Kimia]
+6	Kimia@a	Kimia@a	PROPN	_	_	0	root	_	SpaceAfter=No|start_char=19|end_char=26	none	none	[Kimia]
+7	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=26|end_char=27	none	none	[Kimia]
+
+# sent_id = [Silences] <au1213>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au1>
+# text = Et moi c'est Elikia@a.
+1	Et	et	CCONJ	_	_	5	cc	_	start_char=0|end_char=2	none	none	[Elikia]
+2	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	5	dislocated	_	start_char=3|end_char=6	none	none	[Elikia]
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No|start_char=7|end_char=9	none	none	[Elikia]
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=9|end_char=12	none	none	[Elikia]
+5	Elikia@a	Elikia@a	PROPN	_	_	0	root	_	SpaceAfter=No|start_char=13|end_char=21	none	none	[Elikia]
+6	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=21|end_char=22	none	none	[Elikia]
+
+# sent_id = [Silences] <au1214>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Julie] <au451>
+# text = Euh (.) est est-ce que tu peux te mettre à côté d'elle s'il te plaît ce sera plus facile pour le micro (rire étouffé) je suis désolée.
+1	Euh	euh	INTJ	_	_	5	discourse	_	start_char=0|end_char=3	none	none	[Julie]
+2	(	(	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=4|end_char=5	none	none	[Julie]
+3	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[Julie]
+4	)	)	PUNCT	_	_	3	punct	_	start_char=6|end_char=7	none	none	[Julie]
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=8|end_char=11	none	none	[Julie]
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	SpaceAfter=No|start_char=12|end_char=15	none	none	[Julie]
+7	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	expl:subj	_	start_char=15|end_char=18	none	none	[Julie]
+8	que	que	SCONJ	_	_	10	mark	_	start_char=19|end_char=22	none	none	[Julie]
+9	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	10	nsubj	_	start_char=23|end_char=25	none	none	[Julie]
+10	peux	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	24	advcl	_	start_char=26|end_char=30	none	none	[Julie]
+11	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	12	obj	_	start_char=31|end_char=33	none	none	[Julie]
+12	mettre	mettre	VERB	_	VerbForm=Inf	10	xcomp	_	start_char=34|end_char=40	none	none	[Julie]
+13	à	à	ADP	_	_	14	case	_	start_char=41|end_char=42	none	none	[Julie]
+14	côté	côté	NOUN	_	Gender=Masc|Number=Sing	12	obl:mod	_	start_char=43|end_char=47	none	none	[Julie]
+15	d'	de	ADP	_	_	16	case	_	SpaceAfter=No|start_char=48|end_char=50	none	none	[Julie]
+16	elle	lui	PRON	_	Emph=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	14	nmod	_	start_char=50|end_char=54	none	none	[Julie]
+17	s'	si	SCONJ	_	_	20	mark	_	SpaceAfter=No|start_char=55|end_char=57	none	none	[Julie]
+18	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	expl:subj	_	start_char=57|end_char=59	none	none	[Julie]
+19	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	20	iobj	_	start_char=60|end_char=62	none	none	[Julie]
+20	plaît	plaire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=63|end_char=68	none	none	[Julie]
+21	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	24	nsubj	_	start_char=69|end_char=71	none	none	[Julie]
+22	sera	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	24	cop	_	start_char=72|end_char=76	none	none	[Julie]
+23	plus	plus	ADV	_	_	24	advmod	_	start_char=77|end_char=81	none	none	[Julie]
+24	facile	facile	ADJ	_	Gender=Masc|Number=Sing	0	root	_	start_char=82|end_char=88	none	none	[Julie]
+25	pour	pour	ADP	_	_	27	case	_	start_char=89|end_char=93	none	none	[Julie]
+26	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	start_char=94|end_char=96	none	none	[Julie]
+27	micro	micro	NOUN	_	Gender=Masc|Number=Sing	24	obl:mod	_	start_char=97|end_char=102	none	none	[Julie]
+28	(	(	PUNCT	_	_	29	punct	_	SpaceAfter=No|start_char=103|end_char=104	none	none	[Julie]
+29	rire	rire	NOUN	_	Gender=Masc|Number=Sing	27	appos	_	start_char=104|end_char=108	none	none	[Julie]
+30	étouffé	étouffer	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	29	amod	_	SpaceAfter=No|start_char=109|end_char=116	none	none	[Julie]
+31	)	)	PUNCT	_	_	29	punct	_	start_char=116|end_char=117	none	none	[Julie]
+32	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	34	nsubj	_	start_char=118|end_char=120	none	none	[Julie]
+33	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	34	cop	_	start_char=121|end_char=125	none	none	[Julie]
+34	désolée	désolé	ADJ	_	Gender=Fem|Number=Sing	24	conj	_	SpaceAfter=No|start_char=126|end_char=133	none	none	[Julie]
+35	.	.	PUNCT	_	_	10	punct	_	SpaceAfter=No|start_char=133|end_char=134	none	none	[Julie]
+
+# sent_id = [Silences] <au1215>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Julie] <au452>
+# text = Euh est est-ce que vous pourriez commencer par me présenter les ce ce projet auquel vous avez participé euh ?
+1	Euh	euh	INTJ	_	_	7	discourse	_	start_char=0|end_char=3	none	none	[Julie]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=4|end_char=7	none	none	[Julie]
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	SpaceAfter=No|start_char=8|end_char=11	none	none	[Julie]
+4	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	expl:subj	_	start_char=11|end_char=14	none	none	[Julie]
+5	que	que	SCONJ	_	_	7	mark	_	start_char=15|end_char=18	none	none	[Julie]
+6	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	7	nsubj	_	start_char=19|end_char=23	none	none	[Julie]
+7	pourriez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=24|end_char=32	none	none	[Julie]
+8	commencer	commencer	VERB	_	VerbForm=Inf	7	xcomp	_	start_char=33|end_char=42	none	none	[Julie]
+9	par	par	ADP	_	_	11	mark	_	start_char=43|end_char=46	none	none	[Julie]
+10	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	11	iobj	_	start_char=47|end_char=49	none	none	[Julie]
+11	présenter	présenter	VERB	_	VerbForm=Inf	8	xcomp	_	start_char=50|end_char=59	none	none	[Julie]
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	start_char=60|end_char=63	none	none	[Julie]
+13	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	11	obj	_	start_char=64|end_char=66	none	none	[Julie]
+14	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	15	det	_	start_char=67|end_char=69	none	none	[Julie]
+15	projet	projet	NOUN	_	Gender=Masc|Number=Sing	11	obj	_	start_char=70|end_char=76	none	none	[Julie]
+16-17	auquel	_	_	_	_	_	_	_	start_char=77|end_char=83	none	none	[Julie]
+16	à	à	ADP	_	_	17	case	_	_	none	none	[Julie]
+17	lequel	lequel	PRON	_	Gender=Masc|Number=Sing|PronType=Rel	20	obl:arg	_	_	none	none	[Julie]
+18	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	20	nsubj	_	start_char=84|end_char=88	none	none	[Julie]
+19	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	20	aux:tense	_	start_char=89|end_char=93	none	none	[Julie]
+20	participé	participer	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	15	acl:relcl	_	start_char=94|end_char=103	none	none	[Julie]
+21	euh	euh	INTJ	_	_	20	discourse	_	start_char=104|end_char=107	none	none	[Julie]
+22	?	?	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=108|end_char=109	none	none	[Julie]
+
+# sent_id = [Silences] <au1216>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Julie] <au453>
+# text = Co- comment vous raconteriez ce ce projet ?
+1	Co	Co	NOUN	_	Number=Sing	5	dislocated	_	SpaceAfter=No|start_char=0|end_char=2	none	none	[Julie]
+2	-	-	PUNCT	_	_	1	punct	_	start_char=2|end_char=3	none	none	[Julie]
+3	comment	comment	ADV	_	PronType=Int	5	advmod	_	start_char=4|end_char=11	none	none	[Julie]
+4	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	5	nsubj	_	start_char=12|end_char=16	none	none	[Julie]
+5	raconteriez	raconterier	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=17|end_char=28	none	none	[Julie]
+6	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	obj	_	start_char=29|end_char=31	none	none	[Julie]
+7	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	8	det	_	start_char=32|end_char=34	none	none	[Julie]
+8	projet	projet	NOUN	_	Gender=Masc|Number=Sing	5	obj	_	start_char=35|end_char=41	none	none	[Julie]
+9	?	?	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=42|end_char=43	none	none	[Julie]
+
+# sent_id = [Silences] <au1217>
+# text = (..)
+1	(	(	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	..	..	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=1|end_char=3	none	none	[Silences]
+3	)	)	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=3|end_char=4	none	none	[Silences]
+
+# sent_id = [Kimia] <au648>
+# text = Tu v-.
+1	Tu	toi	PRON	_	Number=Sing|Person=2|PronType=Prs	2	nsubj	_	start_char=0|end_char=2	none	none	[Kimia]
+2	v-.	v-.	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=3|end_char=6	none	none	[Kimia]
+
+# sent_id = [Elikia] <au2>
+# text = Ben déjà euh le projet il s'intitule nous sommes un musée.
+1	Ben	Ben	PROPN	_	_	8	dislocated	_	start_char=0|end_char=3	none	none	[Elikia]
+2	déjà	déjà	ADV	_	_	8	advmod	_	start_char=4|end_char=8	none	none	[Elikia]
+3	euh	euh	INTJ	_	_	1	discourse	_	start_char=9|end_char=12	none	none	[Elikia]
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	start_char=13|end_char=15	none	none	[Elikia]
+5	projet	projet	NOUN	_	Gender=Masc|Number=Sing	8	dislocated	_	start_char=16|end_char=22	none	none	[Elikia]
+6	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	start_char=23|end_char=25	none	none	[Elikia]
+7	s'	soi	PRON	_	Person=3|PronType=Prs	8	expl:comp	_	SpaceAfter=No|start_char=26|end_char=28	none	none	[Elikia]
+8	intitule	intituler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=28|end_char=36	none	none	[Elikia]
+9	nous	nous	PRON	_	Number=Plur|Person=1|PronType=Prs	12	nsubj	_	start_char=37|end_char=41	none	none	[Elikia]
+10	sommes	être	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=42|end_char=48	none	none	[Elikia]
+11	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	start_char=49|end_char=51	none	none	[Elikia]
+12	musée	musée	NOUN	_	Gender=Masc|Number=Sing	8	xcomp	_	SpaceAfter=No|start_char=52|end_char=57	none	none	[Elikia]
+13	.	.	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=57|end_char=58	none	none	[Elikia]
+
+# sent_id = [Silences] <au1218>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au3>
+# text = (Claquement de langue) Euh c'est un projet qui parle de nous.
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Elikia]
+2	Claquement	claquement	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=1|end_char=11	none	none	[Elikia]
+3	de	de	ADP	_	_	4	case	_	start_char=12|end_char=14	none	none	[Elikia]
+4	langue	langue	NOUN	_	Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No|start_char=15|end_char=21	none	none	[Elikia]
+5	)	)	PUNCT	_	_	2	punct	_	start_char=21|end_char=22	none	none	[Elikia]
+
+# sent_id = [Silences] <au1219>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au4>
+# text = Du d'un cadre.
+1	Du	Du	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	0	root	_	start_char=0|end_char=2	none	none	[Elikia]
+2	d'	de	ADP	_	_	4	case	_	SpaceAfter=No|start_char=3|end_char=5	none	none	[Elikia]
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	start_char=5|end_char=7	none	none	[Elikia]
+4	cadre	cadre	NOUN	_	Gender=Masc|Number=Sing	1	nmod	_	SpaceAfter=No|start_char=8|end_char=13	none	none	[Elikia]
+5	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=13|end_char=14	none	none	[Elikia]
+
+# sent_id = [Silences] <au1220>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au5>
+# text = Euh on a beaucoup travaillé et je sais pas comment le présenter en fait.
+1	Euh	euh	INTJ	_	_	5	discourse	_	start_char=0|end_char=3	none	none	[Elikia]
+2	on	on	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	5	nsubj	_	start_char=4|end_char=6	none	none	[Elikia]
+3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	start_char=7|end_char=8	none	none	[Elikia]
+4	beaucoup	beaucoup	ADV	_	_	5	advmod	_	start_char=9|end_char=17	none	none	[Elikia]
+5	travaillé	travailler	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	start_char=18|end_char=27	none	none	[Elikia]
+6	et	et	CCONJ	_	_	8	cc	_	start_char=28|end_char=30	none	none	[Elikia]
+7	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=31|end_char=33	none	none	[Elikia]
+8	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	conj	_	start_char=34|end_char=38	none	none	[Elikia]
+9	pas	pas	ADV	_	Polarity=Neg	8	advmod	_	start_char=39|end_char=42	none	none	[Elikia]
+10	comment	comment	ADV	_	PronType=Int	12	advmod	_	start_char=43|end_char=50	none	none	[Elikia]
+11	le	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	obj	_	start_char=51|end_char=53	none	none	[Elikia]
+12	présenter	présenter	VERB	_	VerbForm=Inf	8	xcomp	_	start_char=54|end_char=63	none	none	[Elikia]
+13	en	en	ADP	_	ExtPos=ADV	12	discourse	_	start_char=64|end_char=66	none	none	[Elikia]
+14	fait	fait	NOUN	_	Gender=Masc|Number=Sing	13	fixed	_	SpaceAfter=No|start_char=67|end_char=71	none	none	[Elikia]
+15	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=71|end_char=72	none	none	[Elikia]
+
+# sent_id = [Kimia] <au649>
+# text = Je peux le présenter si <tu veux> ts.
+1	Je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=2	none	none	[Kimia]
+2	peux	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=7	none	none	[Kimia]
+3	le	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	start_char=8|end_char=10	none	none	[Kimia]
+4	présenter	présenter	VERB	_	VerbForm=Inf	2	xcomp	_	start_char=11|end_char=20	none	none	[Kimia]
+5	si	si	SCONJ	_	_	6	case	_	start_char=21|end_char=23	none	none	[Kimia]
+6	<tu	<tu	NOUN	_	_	4	obl:mod	_	start_char=24|end_char=27	none	none	[Kimia]
+7	veux>	veux>	NOUN	_	_	8	case	_	start_char=28|end_char=33	none	none	[Kimia]
+8	ts	to	NOUN	_	_	6	flat	_	SpaceAfter=No|start_char=34|end_char=36	none	none	[Kimia]
+9	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=36|end_char=37	none	none	[Kimia]
+
+# sent_id = [Elikia] <au6>
+# text = <Vas-y>.
+1	<Vas-y>	<Vas-y>	NOUN	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=7	none	none	[Elikia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=7|end_char=8	none	none	[Elikia]
+
+# sent_id = [Kimia] <au650>
+# text = (Inspiration).
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Kimia]
+2	Inspiration	inspiration	NOUN	_	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No|start_char=1|end_char=12	none	none	[Kimia]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=12|end_char=13	none	none	[Kimia]
+4	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=13|end_char=14	none	none	[Kimia]
+
+# sent_id = [Kimia] <au651>
+# text = En fait euh donc euh il y a madame X@a et madame euh (.) Y@a qui sont enfin qui se sont euh associées pour pouvoir faire un projet euh donc euh (inspiration).
+1	En	en	ADP	_	ExtPos=ADV	8	discourse	_	start_char=0|end_char=2	none	none	[Kimia]
+2	fait	fait	NOUN	_	Gender=Masc|Number=Sing	1	fixed	_	start_char=3|end_char=7	none	none	[Kimia]
+3	euh	euh	INTJ	_	_	8	discourse	_	start_char=8|end_char=11	none	none	[Kimia]
+4	donc	donc	ADV	_	_	8	discourse	_	start_char=12|end_char=16	none	none	[Kimia]
+5	euh	euh	INTJ	_	_	8	discourse	_	start_char=17|end_char=20	none	none	[Kimia]
+6	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	expl:subj	_	start_char=21|end_char=23	none	none	[Kimia]
+7	y	y	PRON	_	Person=3|PronType=Prs	8	expl:comp	_	start_char=24|end_char=25	none	none	[Kimia]
+8	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=26|end_char=27	none	none	[Kimia]
+9	madame	madame	NOUN	_	Gender=Fem|Number=Sing	8	obj	_	start_char=28|end_char=34	none	none	[Kimia]
+10	X@a	X@a	PROPN	_	_	9	nmod:appos	_	start_char=35|end_char=38	none	none	[Kimia]
+11	et	et	CCONJ	_	_	12	cc	_	start_char=39|end_char=41	none	none	[Kimia]
+12	madame	madame	NOUN	_	Gender=Fem|Number=Sing	9	conj	_	start_char=42|end_char=48	none	none	[Kimia]
+13	euh	euh	INTJ	_	_	17	discourse	_	start_char=49|end_char=52	none	none	[Kimia]
+14	(	(	PUNCT	_	_	13	punct	_	SpaceAfter=No|start_char=53|end_char=54	none	none	[Kimia]
+15	.	.	PUNCT	_	_	17	punct	_	SpaceAfter=No|start_char=54|end_char=55	none	none	[Kimia]
+16	)	)	PUNCT	_	_	17	punct	_	start_char=55|end_char=56	none	none	[Kimia]
+17	Y@a	Y@a	PROPN	_	_	9	appos	_	start_char=57|end_char=60	none	none	[Kimia]
+18	qui	qui	PRON	_	PronType=Rel	19	nsubj	_	start_char=61|end_char=64	none	none	[Kimia]
+19	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	reparandum	_	start_char=65|end_char=69	none	none	[Kimia]
+20	enfin	enfin	ADV	_	_	25	discourse	_	start_char=70|end_char=75	none	none	[Kimia]
+21	qui	qui	PRON	_	PronType=Rel	25	nsubj	_	start_char=76|end_char=79	none	none	[Kimia]
+22	se	soi	PRON	_	Person=3|PronType=Prs	25	obj	_	start_char=80|end_char=82	none	none	[Kimia]
+23	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	aux:tense	_	start_char=83|end_char=87	none	none	[Kimia]
+24	euh	euh	INTJ	_	_	25	discourse	_	start_char=88|end_char=91	none	none	[Kimia]
+25	associées	associer	VERB	_	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	17	acl:relcl	_	start_char=92|end_char=101	none	none	[Kimia]
+26	pour	pour	ADP	_	_	27	mark	_	start_char=102|end_char=106	none	none	[Kimia]
+27	pouvoir	pouvoir	VERB	_	VerbForm=Inf	25	advcl	_	start_char=107|end_char=114	none	none	[Kimia]
+28	faire	faire	VERB	_	VerbForm=Inf	27	xcomp	_	start_char=115|end_char=120	none	none	[Kimia]
+29	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	30	det	_	start_char=121|end_char=123	none	none	[Kimia]
+30	projet	projet	NOUN	_	Gender=Masc|Number=Sing	28	obj	_	start_char=124|end_char=130	none	none	[Kimia]
+31	euh	euh	INTJ	_	_	35	discourse	_	start_char=131|end_char=134	none	none	[Kimia]
+32	donc	donc	ADV	_	_	35	discourse	_	start_char=135|end_char=139	none	none	[Kimia]
+33	euh	euh	INTJ	_	_	35	discourse	_	start_char=140|end_char=143	none	none	[Kimia]
+34	(	(	PUNCT	_	_	35	punct	_	SpaceAfter=No|start_char=144|end_char=145	none	none	[Kimia]
+35	inspiration	inspiration	NOUN	_	Gender=Fem|Number=Sing	30	appos	_	SpaceAfter=No|start_char=145|end_char=156	none	none	[Kimia]
+36	)	)	PUNCT	_	_	35	punct	_	SpaceAfter=No|start_char=156|end_char=157	none	none	[Kimia]
+37	.	.	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=157|end_char=158	none	none	[Kimia]
+
+# sent_id = [Silences] <au1221>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au7>
+# text = Artistique.
+1	Artistique	artistique	NOUN	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|start_char=0|end_char=10	none	none	[Elikia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=10|end_char=11	none	none	[Elikia]
+
+# sent_id = [Kimia] <au652>
+# text = Artistique voilà.
+1	Artistique	artistique	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=0|end_char=10	none	none	[Kimia]
+
+# sent_id = [Elikia] <au8>
+# text = <Pour rénover le> pour la réno<vation du collège>.
+1	<Pour	<pour	ADP	_	_	2	mark	_	start_char=0|end_char=5	none	none	[Elikia]
+2	rénover	rénover	VERB	_	VerbForm=Inf	0	root	_	start_char=6|end_char=13	none	none	[Elikia]
+3	le>	le>	DET	_	Definite=Def|Number=Sing|PronType=Art	2	obj	_	start_char=14|end_char=17	none	none	[Elikia]
+4	pour	pour	ADP	_	_	6	case	_	start_char=18|end_char=22	none	none	[Elikia]
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	start_char=23|end_char=25	none	none	[Elikia]
+6	réno<vation	réno<vation	NOUN	_	Gender=Fem|Number=Sing	2	obl:mod	_	start_char=26|end_char=37	none	none	[Elikia]
+7-8	du	_	_	_	_	_	_	_	start_char=38|end_char=40	none	none	[Elikia]
+7	de	de	ADP	_	_	9	case	_	_	none	none	[Elikia]
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_	none	none	[Elikia]
+9	collège>	collège>	NOUN	_	Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No|start_char=41|end_char=49	none	none	[Elikia]
+10	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=49|end_char=50	none	none	[Elikia]
+
+# sent_id = [Kimia] <au653>
+# text = <Donc euh> (.) <assembler l-> assembler l'image et l'écriture.
+1	<Donc	<Donc	X	_	_	6	reparandum	_	start_char=0|end_char=5	none	none	[Kimia]
+2	euh>	euh>	X	_	_	1	flat:foreign	_	start_char=6|end_char=10	none	none	[Kimia]
+3	(	(	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=11|end_char=12	none	none	[Kimia]
+4	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=12|end_char=13	none	none	[Kimia]
+5	)	)	PUNCT	_	_	4	punct	_	start_char=13|end_char=14	none	none	[Kimia]
+6	<assembler	<assembler	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=15|end_char=25	none	none	[Kimia]
+7	l->	l->	SYM	_	_	8	mark	_	start_char=26|end_char=29	none	none	[Kimia]
+8	assembler	assembler	VERB	_	VerbForm=Inf	6	acl	_	start_char=30|end_char=39	none	none	[Kimia]
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No|start_char=40|end_char=42	none	none	[Kimia]
+10	image	image	NOUN	_	Gender=Fem|Number=Sing	8	obj	_	start_char=42|end_char=47	none	none	[Kimia]
+11	et	et	CCONJ	_	_	13	cc	_	start_char=48|end_char=50	none	none	[Kimia]
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No|start_char=51|end_char=53	none	none	[Kimia]
+13	écriture	écriture	NOUN	_	Gender=Fem|Number=Sing	10	conj	_	SpaceAfter=No|start_char=53|end_char=61	none	none	[Kimia]
+14	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=61|end_char=62	none	none	[Kimia]
+
+# sent_id = [Commentaires] <au1054>
+# text = (Un garçon dit : c'est interdit ça).
+1	(	(	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Commentaires]
+2	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	start_char=1|end_char=3	none	none	[Commentaires]
+3	garçon	garçon	NOUN	_	Gender=Masc|Number=Sing	4	nsubj	_	start_char=4|end_char=10	none	none	[Commentaires]
+4	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=11|end_char=14	none	none	[Commentaires]
+5	:	:	PUNCT	_	_	8	punct	_	start_char=15|end_char=16	none	none	[Commentaires]
+6	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	nsubj:pass	_	SpaceAfter=No|start_char=17|end_char=19	none	none	[Commentaires]
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:pass	_	start_char=19|end_char=22	none	none	[Commentaires]
+8	interdit	interdire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	4	parataxis	_	start_char=23|end_char=31	none	none	[Commentaires]
+9	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	xcomp	_	SpaceAfter=No|start_char=32|end_char=34	none	none	[Commentaires]
+10	)	)	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=34|end_char=35	none	none	[Commentaires]
+11	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=35|end_char=36	none	none	[Commentaires]
+
+# sent_id = [Kimia] <au654>
+# text = Du coup euh.
+1-2	Du	_	_	_	_	_	_	_	start_char=0|end_char=2	none	none	[Kimia]
+1	de	de	ADP	_	_	3	case	_	_	none	none	[Kimia]
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_	none	none	[Kimia]
+3	coup	coup	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=3|end_char=7	none	none	[Kimia]
+4	euh	euh	INTJ	_	_	3	discourse	_	SpaceAfter=No|start_char=8|end_char=11	none	none	[Kimia]
+5	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=11|end_char=12	none	none	[Kimia]
+
+# sent_id = [Commentaires] <au1055>
+# text = (Une fille dit : tu restes ici).
+1	(	(	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Commentaires]
+2	Une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	3	det	_	start_char=1|end_char=4	none	none	[Commentaires]
+3	fille	fille	NOUN	_	Gender=Fem|Number=Sing	0	root	_	start_char=5|end_char=10	none	none	[Commentaires]
+4	dit	dire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	3	acl	_	start_char=11|end_char=14	none	none	[Commentaires]
+5	:	:	PUNCT	_	_	7	punct	_	start_char=15|end_char=16	none	none	[Commentaires]
+6	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	7	nsubj	_	start_char=17|end_char=19	none	none	[Commentaires]
+7	restes	rester	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	parataxis	_	start_char=20|end_char=26	none	none	[Commentaires]
+8	ici	ici	ADV	_	_	7	advmod	_	SpaceAfter=No|start_char=27|end_char=30	none	none	[Commentaires]
+9	)	)	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=30|end_char=31	none	none	[Commentaires]
+10	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=31|end_char=32	none	none	[Commentaires]
+
+# sent_id = [Kimia] <au655>
+# text = (Rire) ils ont appelé.
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Kimia]
+2	Rire	Rire	PROPN	_	_	6	vocative	_	SpaceAfter=No|start_char=1|end_char=5	none	none	[Kimia]
+3	)	)	PUNCT	_	_	2	punct	_	start_char=5|end_char=6	none	none	[Kimia]
+4	ils	eux	PRON	_	Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=7|end_char=10	none	none	[Kimia]
+5	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	start_char=11|end_char=14	none	none	[Kimia]
+6	appelé	appeler	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No|start_char=15|end_char=21	none	none	[Kimia]
+7	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=21|end_char=22	none	none	[Kimia]
+
+# sent_id = [Silences] <au1222>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au656>
+# text = Ils ont appelé euh.
+1	Ils	eux	PRON	_	Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=0|end_char=3	none	none	[Kimia]
+2	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	start_char=4|end_char=7	none	none	[Kimia]
+3	appelé	appeler	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	start_char=8|end_char=14	none	none	[Kimia]
+4	euh	euh	INTJ	_	_	3	discourse	_	SpaceAfter=No|start_char=15|end_char=18	none	none	[Kimia]
+5	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=18|end_char=19	none	none	[Kimia]
+
+# sent_id = [Commentaires] <au1056>
+# text = (Un autre jeune émet une sorte de bêlement.)
+1	(	(	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Commentaires]
+2	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	start_char=1|end_char=3	none	none	[Commentaires]
+3	autre	autre	ADJ	_	Number=Sing	4	amod	_	start_char=4|end_char=9	none	none	[Commentaires]
+4	jeune	jeune	NOUN	_	Gender=Masc|Number=Sing	5	nsubj	_	start_char=10|end_char=15	none	none	[Commentaires]
+5	émet	émettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=16|end_char=20	none	none	[Commentaires]
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	start_char=21|end_char=24	none	none	[Commentaires]
+7	sorte	sorte	NOUN	_	Gender=Fem|Number=Sing	5	obj	_	start_char=25|end_char=30	none	none	[Commentaires]
+8	de	de	ADP	_	_	9	case	_	start_char=31|end_char=33	none	none	[Commentaires]
+9	bêlement	bêlement	NOUN	_	Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No|start_char=34|end_char=42	none	none	[Commentaires]
+10	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=42|end_char=43	none	none	[Commentaires]
+11	)	)	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=43|end_char=44	none	none	[Commentaires]
+
+# sent_id = [Kimia] <au657>
+# text = Ils ont appelé euh une euh (.) une écrivain qui s'appelait X@a et euh une photographe qui s'appelait <X@a>.
+1	Ils	eux	PRON	_	Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=0|end_char=3	none	none	[Kimia]
+2	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	start_char=4|end_char=7	none	none	[Kimia]
+3	appelé	appeler	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	start_char=8|end_char=14	none	none	[Kimia]
+4	euh	euh	INTJ	_	_	5	discourse	_	start_char=15|end_char=18	none	none	[Kimia]
+5	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	11	reparandum	_	start_char=19|end_char=22	none	none	[Kimia]
+6	euh	euh	INTJ	_	_	5	discourse	_	start_char=23|end_char=26	none	none	[Kimia]
+7	(	(	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=27|end_char=28	none	none	[Kimia]
+8	.	.	PUNCT	_	_	11	punct	_	SpaceAfter=No|start_char=28|end_char=29	none	none	[Kimia]
+9	)	)	PUNCT	_	_	6	punct	_	start_char=29|end_char=30	none	none	[Kimia]
+10	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	11	det	_	start_char=31|end_char=34	none	none	[Kimia]
+11	écrivain	écrivain	NOUN	_	Gender=Masc|Number=Sing	3	obj	_	start_char=35|end_char=43	none	none	[Kimia]
+12	qui	qui	PRON	_	PronType=Rel	14	nsubj	_	start_char=44|end_char=47	none	none	[Kimia]
+13	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	14	expl:comp	_	SpaceAfter=No|start_char=48|end_char=50	none	none	[Kimia]
+14	appelait	appeler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	11	acl:relcl	_	start_char=50|end_char=58	none	none	[Kimia]
+15	X@a	X@a	PROPN	_	_	14	obj	_	start_char=59|end_char=62	none	none	[Kimia]
+16	et	et	CCONJ	_	_	19	cc	_	start_char=63|end_char=65	none	none	[Kimia]
+17	euh	euh	INTJ	_	_	19	discourse	_	start_char=66|end_char=69	none	none	[Kimia]
+18	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	19	det	_	start_char=70|end_char=73	none	none	[Kimia]
+19	photographe	photographe	NOUN	_	Gender=Fem|Number=Sing	11	conj	_	start_char=74|end_char=85	none	none	[Kimia]
+20	qui	qui	PRON	_	PronType=Rel	22	nsubj	_	start_char=86|end_char=89	none	none	[Kimia]
+21	s'	soi	PRON	_	Person=3|PronType=Prs	22	expl:comp	_	SpaceAfter=No|start_char=90|end_char=92	none	none	[Kimia]
+22	appelait	appeler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	19	acl:relcl	_	start_char=92|end_char=100	none	none	[Kimia]
+23	<X@a>	<X@a>	PROPN	_	_	22	obj	_	SpaceAfter=No|start_char=101|end_char=106	none	none	[Kimia]
+24	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=106|end_char=107	none	none	[Kimia]
+
+# sent_id = [Elikia] <au9>
+# text = <Son nom> (voix très basse).
+1	<Son	<Son	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=0|end_char=4	none	none	[Elikia]
+2	nom>	nom>	X	_	_	1	flat:name	_	start_char=5|end_char=9	none	none	[Elikia]
+3	(	(	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=10|end_char=11	none	none	[Elikia]
+4	voix	voix	NOUN	_	Gender=Fem|Number=Sing	1	nmod	_	start_char=11|end_char=15	none	none	[Elikia]
+5	très	très	ADV	_	_	6	advmod	_	start_char=16|end_char=20	none	none	[Elikia]
+6	basse	bas	ADJ	_	Gender=Fem|Number=Sing	4	amod	_	SpaceAfter=No|start_char=21|end_char=26	none	none	[Elikia]
+7	)	)	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=26|end_char=27	none	none	[Elikia]
+8	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=27|end_char=28	none	none	[Elikia]
+
+# sent_id = [Elikia] <au10>
+# text = <X@a> (voix basse).
+1	<X@a>	<X@a>	X	_	_	0	root	_	start_char=0|end_char=5	none	none	[Elikia]
+2	(	(	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=6|end_char=7	none	none	[Elikia]
+3	voix	voix	NOUN	_	Gender=Fem|Number=Sing	1	appos	_	start_char=7|end_char=11	none	none	[Elikia]
+4	basse	bas	ADJ	_	Gender=Fem|Number=Sing	3	amod	_	SpaceAfter=No|start_char=12|end_char=17	none	none	[Elikia]
+5	)	)	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=17|end_char=18	none	none	[Elikia]
+6	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=18|end_char=19	none	none	[Elikia]
+
+# sent_id = [Silences] <au1223>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au658>
+# text = Et euh X@a elle nous a appris euh à écrire euh des textes euh sans en faire trop donc euh écrire sur nous.
+1	Et	et	CCONJ	_	_	7	cc	_	start_char=0|end_char=2	none	none	[Kimia]
+2	euh	euh	INTJ	_	_	7	discourse	_	start_char=3|end_char=6	none	none	[Kimia]
+3	X@a	x@a	INTJ	_	_	7	discourse	_	start_char=7|end_char=10	none	none	[Kimia]
+4	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	start_char=11|end_char=15	none	none	[Kimia]
+5	nous	nous	PRON	_	Number=Plur|Person=1|PronType=Prs	7	iobj	_	start_char=16|end_char=20	none	none	[Kimia]
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	start_char=21|end_char=22	none	none	[Kimia]
+7	appris	apprendre	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	start_char=23|end_char=29	none	none	[Kimia]
+8	euh	euh	INTJ	_	_	10	discourse	_	start_char=30|end_char=33	none	none	[Kimia]
+9	à	à	ADP	_	_	10	mark	_	start_char=34|end_char=35	none	none	[Kimia]
+10	écrire	écrire	VERB	_	VerbForm=Inf	7	xcomp	_	start_char=36|end_char=42	none	none	[Kimia]
+11	euh	euh	INTJ	_	_	13	discourse	_	start_char=43|end_char=46	none	none	[Kimia]
+12	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	13	det	_	start_char=47|end_char=50	none	none	[Kimia]
+13	textes	texte	NOUN	_	Gender=Masc|Number=Plur	10	obj	_	start_char=51|end_char=57	none	none	[Kimia]
+14	euh	euh	INTJ	_	_	17	discourse	_	start_char=58|end_char=61	none	none	[Kimia]
+15	sans	sans	ADP	_	_	17	mark	_	start_char=62|end_char=66	none	none	[Kimia]
+16	en	en	PRON	_	Person=3|PronType=Prs	17	iobj	_	start_char=67|end_char=69	none	none	[Kimia]
+17	faire	faire	VERB	_	VerbForm=Inf	10	advcl	_	start_char=70|end_char=75	none	none	[Kimia]
+18	trop	trop	ADV	_	_	17	advmod	_	start_char=76|end_char=80	none	none	[Kimia]
+19	donc	donc	ADV	_	_	21	advmod	_	start_char=81|end_char=85	none	none	[Kimia]
+20	euh	euh	INTJ	_	_	21	discourse	_	start_char=86|end_char=89	none	none	[Kimia]
+21	écrire	écrire	VERB	_	VerbForm=Inf	17	xcomp	_	start_char=90|end_char=96	none	none	[Kimia]
+22	sur	sur	ADP	_	_	23	case	_	start_char=97|end_char=100	none	none	[Kimia]
+23	nous	nous	PRON	_	Number=Plur|Person=1|PronType=Prs	21	obl:mod	_	SpaceAfter=No|start_char=101|end_char=105	none	none	[Kimia]
+24	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=105|end_char=106	none	none	[Kimia]
+
+# sent_id = [Silences] <au1224>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au659>
+# text = Ecrire euh enfin (.) se décrire euh à pa- à travers un texte et (.) X@a elle nous a appris à les mettre en lien donc l- notre photo et euh le texte.
+1	Ecrire	ecrire	VERB	_	VerbForm=Inf	8	reparandum	_	start_char=0|end_char=6	none	none	[Kimia]
+2	euh	euh	INTJ	_	_	1	discourse	_	start_char=7|end_char=10	none	none	[Kimia]
+3	enfin	enfin	ADV	_	_	1	discourse	_	start_char=11|end_char=16	none	none	[Kimia]
+4	(	(	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=17|end_char=18	none	none	[Kimia]
+5	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=18|end_char=19	none	none	[Kimia]
+6	)	)	PUNCT	_	_	5	punct	_	start_char=19|end_char=20	none	none	[Kimia]
+7	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	8	expl:comp	_	start_char=21|end_char=23	none	none	[Kimia]
+8	décrire	décrire	VERB	_	VerbForm=Inf	0	root	_	start_char=24|end_char=31	none	none	[Kimia]
+9	euh	euh	INTJ	_	_	8	discourse	_	start_char=32|end_char=35	none	none	[Kimia]
+10	à	à	ADP	_	_	11	case	_	start_char=36|end_char=37	none	none	[Kimia]
+11	pa	pa	NOUN	_	Number=Sing	16	reparandum	_	SpaceAfter=No|start_char=38|end_char=40	none	none	[Kimia]
+12	-	-	PUNCT	_	_	11	punct	_	start_char=40|end_char=41	none	none	[Kimia]
+13	à	à	ADP	_	ExtPos=ADP	16	case	_	start_char=42|end_char=43	none	none	[Kimia]
+14	travers	travers	NOUN	_	Gender=Masc|Number=Sing	13	fixed	_	start_char=44|end_char=51	none	none	[Kimia]
+15	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	start_char=52|end_char=54	none	none	[Kimia]
+16	texte	texte	NOUN	_	Gender=Masc|Number=Sing	8	obl:mod	_	start_char=55|end_char=60	none	none	[Kimia]
+17	et	et	CCONJ	_	_	16	cc	_	start_char=61|end_char=63	none	none	[Kimia]
+18	(	(	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=64|end_char=65	none	none	[Kimia]
+19	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=65|end_char=66	none	none	[Kimia]
+20	)	)	PUNCT	_	_	8	punct	_	start_char=66|end_char=67	none	none	[Kimia]
+
+# sent_id = [Commentaires] <au1057>
+# text = (Des élèves se sont attroupés autour des enquêtées et font des commentaires à haute voix).
+1	(	(	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Commentaires]
+2	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	3	det	_	start_char=1|end_char=4	none	none	[Commentaires]
+3	élèves	élève	NOUN	_	Gender=Masc|Number=Plur	6	nsubj	_	start_char=5|end_char=11	none	none	[Commentaires]
+4	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	6	expl:pass	_	start_char=12|end_char=14	none	none	[Commentaires]
+5	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	start_char=15|end_char=19	none	none	[Commentaires]
+6	attroupés	attrouper	VERB	_	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	start_char=20|end_char=29	none	none	[Commentaires]
+7	autour	autour	ADV	_	_	6	obl:arg	_	start_char=30|end_char=36	none	none	[Commentaires]
+8-9	des	_	_	_	_	_	_	_	start_char=37|end_char=40	none	none	[Commentaires]
+8	de	de	ADP	_	_	10	case	_	_	none	none	[Commentaires]
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_	none	none	[Commentaires]
+10	enquêtées	enquêtée	NOUN	_	Gender=Fem|Number=Plur	7	obl:arg	_	start_char=41|end_char=50	none	none	[Commentaires]
+11	et	et	CCONJ	_	_	12	cc	_	start_char=51|end_char=53	none	none	[Commentaires]
+12	font	faire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	start_char=54|end_char=58	none	none	[Commentaires]
+13	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	14	det	_	start_char=59|end_char=62	none	none	[Commentaires]
+14	commentaires	commentaire	NOUN	_	Gender=Masc|Number=Plur	12	obj	_	start_char=63|end_char=75	none	none	[Commentaires]
+15	à	à	ADP	_	_	17	case	_	start_char=76|end_char=77	none	none	[Commentaires]
+16	haute	haut	ADJ	_	Gender=Fem|Number=Sing	17	amod	_	start_char=78|end_char=83	none	none	[Commentaires]
+17	voix	voix	NOUN	_	Gender=Fem|Number=Sing	12	obl:mod	_	SpaceAfter=No|start_char=84|end_char=88	none	none	[Commentaires]
+18	)	)	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=88|end_char=89	none	none	[Commentaires]
+19	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=89|end_char=90	none	none	[Commentaires]
+
+# sent_id = [Kimia] <au660>
+# text = Voilà c'était ça le but en vrai.
+1	Voilà	voilà	VERB	_	_	4	discourse	_	start_char=0|end_char=5	none	none	[Kimia]
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No|start_char=6|end_char=8	none	none	[Kimia]
+3	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	cop	_	start_char=8|end_char=13	none	none	[Kimia]
+4	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	0	root	_	start_char=14|end_char=16	none	none	[Kimia]
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	start_char=17|end_char=19	none	none	[Kimia]
+6	but	but	NOUN	_	Gender=Masc|Number=Sing	4	dislocated	_	start_char=20|end_char=23	none	none	[Kimia]
+7	en	en	ADP	_	_	4	discourse	_	start_char=24|end_char=26	none	none	[Kimia]
+8	vrai	vrai	ADJ	_	Gender=Masc|Number=Sing	7	fixed	_	SpaceAfter=No|start_char=27|end_char=31	none	none	[Kimia]
+9	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=31|end_char=32	none	none	[Kimia]
+
+# sent_id = [Silences] <au1225>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Julie] <au454>
+# text = Et l'idée enfin si j'ai bien compris c'est un projet euh qui mêle à la fois euh (.) texte et photo pour euh pouvoir.
+1	Et	et	CCONJ	_	_	13	cc	_	start_char=0|end_char=2	none	none	[Julie]
+2	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	3	det	_	SpaceAfter=No|start_char=3|end_char=5	none	none	[Julie]
+3	idée	idée	NOUN	_	Gender=Fem|Number=Sing	13	dislocated	_	start_char=5|end_char=9	none	none	[Julie]
+4	enfin	enfin	ADV	_	_	9	discourse	_	start_char=10|end_char=15	none	none	[Julie]
+5	si	si	SCONJ	_	_	9	mark	_	start_char=16|end_char=18	none	none	[Julie]
+6	j'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	SpaceAfter=No|start_char=19|end_char=21	none	none	[Julie]
+7	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	aux:tense	_	start_char=21|end_char=23	none	none	[Julie]
+8	bien	bien	ADV	_	_	9	advmod	_	start_char=24|end_char=28	none	none	[Julie]
+9	compris	comprendre	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	13	advcl	_	start_char=29|end_char=36	none	none	[Julie]
+10	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	nsubj	_	SpaceAfter=No|start_char=37|end_char=39	none	none	[Julie]
+11	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=39|end_char=42	none	none	[Julie]
+12	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	start_char=43|end_char=45	none	none	[Julie]
+13	projet	projet	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=46|end_char=52	none	none	[Julie]
+14	euh	euh	INTJ	_	_	16	discourse	_	start_char=53|end_char=56	none	none	[Julie]
+15	qui	qui	PRON	_	PronType=Rel	16	nsubj	_	start_char=57|end_char=60	none	none	[Julie]
+16	mêle	mêler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	start_char=61|end_char=65	none	none	[Julie]
+17	à	à	ADP	_	ExtPos=ADV	19	case	_	start_char=66|end_char=67	none	none	[Julie]
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	fixed	_	start_char=68|end_char=70	none	none	[Julie]
+19	fois	fois	NOUN	_	Gender=Fem|Number=Sing	16	obl:mod	_	start_char=71|end_char=75	none	none	[Julie]
+20	euh	euh	INTJ	_	_	24	discourse	_	start_char=76|end_char=79	none	none	[Julie]
+21	(	(	PUNCT	_	_	20	punct	_	SpaceAfter=No|start_char=80|end_char=81	none	none	[Julie]
+22	.	.	PUNCT	_	_	24	punct	_	SpaceAfter=No|start_char=81|end_char=82	none	none	[Julie]
+23	)	)	PUNCT	_	_	24	punct	_	start_char=82|end_char=83	none	none	[Julie]
+24	texte	texte	NOUN	_	Gender=Masc|Number=Sing	16	obj	_	start_char=84|end_char=89	none	none	[Julie]
+25	et	et	CCONJ	_	_	26	cc	_	start_char=90|end_char=92	none	none	[Julie]
+26	photo	photo	NOUN	_	Gender=Fem|Number=Sing	24	conj	_	start_char=93|end_char=98	none	none	[Julie]
+27	pour	pour	ADP	_	_	29	case	_	start_char=99|end_char=103	none	none	[Julie]
+28	euh	euh	INTJ	_	_	29	discourse	_	start_char=104|end_char=107	none	none	[Julie]
+29	pouvoir	pouvoir	NOUN	_	Gender=Masc|Number=Sing	24	nmod	_	SpaceAfter=No|start_char=108|end_char=115	none	none	[Julie]
+30	.	.	PUNCT	_	_	13	punct	_	SpaceAfter=No|start_char=115|end_char=116	none	none	[Julie]
+
+# sent_id = [Silences] <au1226>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au11>
+# text = Eh chut c'est sérieux <là>.
+1	Eh	eh	INTJ	_	_	5	discourse	_	start_char=0|end_char=2	none	none	[Elikia]
+2	chut	chut	INTJ	_	_	5	discourse	_	start_char=3|end_char=7	none	none	[Elikia]
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No|start_char=8|end_char=10	none	none	[Elikia]
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=10|end_char=13	none	none	[Elikia]
+5	sérieux	sérieux	ADJ	_	Gender=Masc	0	root	_	start_char=14|end_char=21	none	none	[Elikia]
+6	<là>	<là>	X	_	_	5	discourse	_	SpaceAfter=No|start_char=22|end_char=26	none	none	[Elikia]
+7	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=26|end_char=27	none	none	[Elikia]
+
+# sent_id = [Commentaires] <au1058>
+# text = (Elle s'adresse aux élèves attroupés).
+1	(	(	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Commentaires]
+2	Elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=1|end_char=5	none	none	[Commentaires]
+3	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pv	_	SpaceAfter=No|start_char=6|end_char=8	none	none	[Commentaires]
+4	adresse	adresser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=8|end_char=15	none	none	[Commentaires]
+5-6	aux	_	_	_	_	_	_	_	start_char=16|end_char=19	none	none	[Commentaires]
+5	à	à	ADP	_	_	7	case	_	_	none	none	[Commentaires]
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_	none	none	[Commentaires]
+7	élèves	élève	NOUN	_	Gender=Masc|Number=Plur	4	obl:arg	_	start_char=20|end_char=26	none	none	[Commentaires]
+8	attroupés	attrouper	VERB	_	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	7	acl	_	SpaceAfter=No|start_char=27|end_char=36	none	none	[Commentaires]
+9	)	)	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=36|end_char=37	none	none	[Commentaires]
+10	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=37|end_char=38	none	none	[Commentaires]
+
+# sent_id = [Julie] <au455>
+# text = <Ts>.
+1	<Ts>	<Ts>	X	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=4	none	none	[Julie]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=4|end_char=5	none	none	[Julie]
+
+# sent_id = [Silences] <au1227>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Julie] <au456>
+# text = Pour pouvoir raconter qui vous êtes c'est ça en fait c'était raconter qui vous êtes à travers des textes et des photos est-ce que j'ai bien compris ?
+1	Pour	pour	ADP	_	_	2	mark	_	start_char=0|end_char=4	none	none	[Julie]
+2	pouvoir	pouvoir	VERB	_	VerbForm=Inf	14	advcl	_	start_char=5|end_char=12	none	none	[Julie]
+3	raconter	raconter	VERB	_	VerbForm=Inf	2	xcomp	_	start_char=13|end_char=21	none	none	[Julie]
+4	qui	qui	PRON	_	PronType=Rel	6	nsubj	_	start_char=22|end_char=25	none	none	[Julie]
+5	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	6	nsubj	_	start_char=26|end_char=30	none	none	[Julie]
+6	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	ccomp	_	start_char=31|end_char=35	none	none	[Julie]
+7	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	nsubj	_	SpaceAfter=No|start_char=36|end_char=38	none	none	[Julie]
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=38|end_char=41	none	none	[Julie]
+9	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	dislocated	_	start_char=42|end_char=44	none	none	[Julie]
+10	en	en	ADP	_	ExtPos=ADV	9	discourse	_	start_char=45|end_char=47	none	none	[Julie]
+11	fait	fait	NOUN	_	Gender=Masc|Number=Sing	10	fixed	_	start_char=48|end_char=52	none	none	[Julie]
+12	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	14	nsubj	_	SpaceAfter=No|start_char=53|end_char=55	none	none	[Julie]
+13	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	14	aux:pass	_	start_char=55|end_char=60	none	none	[Julie]
+14	raconter	raconter	VERB	_	VerbForm=Inf	0	root	_	start_char=61|end_char=69	none	none	[Julie]
+15	qui	qui	PRON	_	PronType=Rel	17	nsubj	_	start_char=70|end_char=73	none	none	[Julie]
+16	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	17	nsubj	_	start_char=74|end_char=78	none	none	[Julie]
+17	êtes	être	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	14	ccomp	_	start_char=79|end_char=83	none	none	[Julie]
+18	à	à	ADP	_	ExtPos=ADP	21	case	_	start_char=84|end_char=85	none	none	[Julie]
+19	travers	travers	NOUN	_	Gender=Masc|Number=Sing	18	fixed	_	start_char=86|end_char=93	none	none	[Julie]
+20	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	21	det	_	start_char=94|end_char=97	none	none	[Julie]
+21	textes	texte	NOUN	_	Gender=Masc|Number=Plur	17	obl:arg	_	start_char=98|end_char=104	none	none	[Julie]
+22	et	et	CCONJ	_	_	24	cc	_	start_char=105|end_char=107	none	none	[Julie]
+23	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	24	det	_	start_char=108|end_char=111	none	none	[Julie]
+24	photos	photo	NOUN	_	Gender=Fem|Number=Plur	21	conj	_	start_char=112|end_char=118	none	none	[Julie]
+25	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	cop	_	SpaceAfter=No|start_char=119|end_char=122	none	none	[Julie]
+26	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	31	expl:subj	_	start_char=122|end_char=125	none	none	[Julie]
+27	que	que	SCONJ	_	_	31	mark	_	start_char=126|end_char=129	none	none	[Julie]
+28	j'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	31	nsubj	_	SpaceAfter=No|start_char=130|end_char=132	none	none	[Julie]
+29	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	31	aux:tense	_	start_char=132|end_char=134	none	none	[Julie]
+30	bien	bien	ADV	_	_	31	advmod	_	start_char=135|end_char=139	none	none	[Julie]
+31	compris	comprendre	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	14	ccomp	_	start_char=140|end_char=147	none	none	[Julie]
+32	?	?	PUNCT	_	_	31	punct	_	SpaceAfter=No|start_char=148|end_char=149	none	none	[Julie]
+
+# sent_id = [Kimia] <au661>
+# text = <Oui voilà> c'est ça.
+1	<Oui	<Oui	INTJ	_	_	5	discourse	_	start_char=0|end_char=4	none	none	[Kimia]
+2	voilà>	voilà>	X	_	_	5	dislocated	_	start_char=5|end_char=11	none	none	[Kimia]
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No|start_char=12|end_char=14	none	none	[Kimia]
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=14|end_char=17	none	none	[Kimia]
+5	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	0	root	_	SpaceAfter=No|start_char=18|end_char=20	none	none	[Kimia]
+6	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=20|end_char=21	none	none	[Kimia]
+
+# sent_id = [Elikia] <au12>
+# text = <Oui>.
+1	<Oui>	<Oui>	X	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=5	none	none	[Elikia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[Elikia]
+
+# sent_id = [Julie] <au457>
+# text = <Oui> ?
+1	<Oui>	<Oui>	X	_	_	0	root	_	start_char=0|end_char=5	none	none	[Julie]
+2	?	?	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=6|end_char=7	none	none	[Julie]
+
+# sent_id = [Elikia] <au13>
+# text = <Faire euh> passer des émotions à travers euh les cadres et tout.
+1	<Faire	<Faire	INTJ	_	_	3	discourse	_	start_char=0|end_char=6	none	none	[Elikia]
+2	euh>	euh>	INTJ	_	_	3	discourse	_	start_char=7|end_char=11	none	none	[Elikia]
+3	passer	passer	VERB	_	VerbForm=Inf	0	root	_	start_char=12|end_char=18	none	none	[Elikia]
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	5	det	_	start_char=19|end_char=22	none	none	[Elikia]
+5	émotions	émotion	NOUN	_	Gender=Fem|Number=Plur	3	obj	_	start_char=23|end_char=31	none	none	[Elikia]
+6	à	à	ADP	_	ExtPos=ADP	10	case	_	start_char=32|end_char=33	none	none	[Elikia]
+7	travers	travers	NOUN	_	Gender=Masc|Number=Sing	6	fixed	_	start_char=34|end_char=41	none	none	[Elikia]
+8	euh	euh	INTJ	_	_	10	discourse	_	start_char=42|end_char=45	none	none	[Elikia]
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	start_char=46|end_char=49	none	none	[Elikia]
+10	cadres	cadre	NOUN	_	Gender=Masc|Number=Plur	3	obl:mod	_	start_char=50|end_char=56	none	none	[Elikia]
+11	et	et	CCONJ	_	ExtPos=ADV	10	conj	_	start_char=57|end_char=59	none	none	[Elikia]
+12	tout	tout	ADV	_	_	11	fixed	_	SpaceAfter=No|start_char=60|end_char=64	none	none	[Elikia]
+13	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=64|end_char=65	none	none	[Elikia]
+
+# sent_id = [Silences] <au1228>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au14>
+# text = Et.
+1	Et	et	CCONJ	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=2	none	none	[Elikia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Elikia]
+
+# sent_id = [Julie] <au458>
+# text = <Des é>motions <à travers> les <cadres> ?
+1	<Des	<De	NOUN	_	Gender=Masc|Number=Plur	0	root	_	start_char=0|end_char=4	none	none	[Julie]
+2	é>motions	é>motion	NOUN	_	Gender=Masc|Number=Plur	1	nmod	_	start_char=5|end_char=14	none	none	[Julie]
+3	<à	<à	PUNCT	_	_	4	punct	_	start_char=15|end_char=17	none	none	[Julie]
+4	travers>	travers>	NOUN	_	_	6	nmod	_	start_char=18|end_char=26	none	none	[Julie]
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	start_char=27|end_char=30	none	none	[Julie]
+6	<cadres>	<cadres>	NOUN	_	Gender=Masc|Number=Plur	2	appos	_	start_char=31|end_char=39	none	none	[Julie]
+7	?	?	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=40|end_char=41	none	none	[Julie]
+
+# sent_id = [Elikia] <au15>
+# text = <Oui>.
+1	<Oui>	<Oui>	X	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=5	none	none	[Elikia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[Elikia]
+
+# sent_id = [Elikia] <au16>
+# text = <Des é>motions avec les écritures et euh.
+1	<Des	<De	NOUN	_	Gender=Masc|Number=Plur	2	nummod	_	start_char=0|end_char=4	none	none	[Elikia]
+2	é>motions	é>motion	NOUN	_	Gender=Masc|Number=Plur	0	root	_	start_char=5|end_char=14	none	none	[Elikia]
+3	avec	avec	ADP	_	_	5	case	_	start_char=15|end_char=19	none	none	[Elikia]
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	start_char=20|end_char=23	none	none	[Elikia]
+5	écritures	écriture	NOUN	_	Gender=Fem|Number=Plur	2	nmod	_	start_char=24|end_char=33	none	none	[Elikia]
+6	et	et	CCONJ	_	_	7	cc	_	start_char=34|end_char=36	none	none	[Elikia]
+7	euh	euh	INTJ	_	_	5	discourse	_	SpaceAfter=No|start_char=37|end_char=40	none	none	[Elikia]
+8	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=40|end_char=41	none	none	[Elikia]
+
+# sent_id = [Silences] <au1229>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au17>
+# text = Faire euh sortir ce qu'il y a en d- dans nous enfin je sais pas comment formuler ça.
+1	Faire	faire	VERB	_	VerbForm=Inf	15	advcl	_	start_char=0|end_char=5	none	none	[Elikia]
+2	euh	euh	INTJ	_	_	3	discourse	_	start_char=6|end_char=9	none	none	[Elikia]
+3	sortir	sortir	VERB	_	VerbForm=Inf	1	xcomp	_	start_char=10|end_char=16	none	none	[Elikia]
+4	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	obj	_	start_char=17|end_char=19	none	none	[Elikia]
+5	qu'	que	PRON	_	PronType=Rel	8	obj	_	SpaceAfter=No|start_char=20|end_char=23	none	none	[Elikia]
+6	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	expl:subj	_	start_char=23|end_char=25	none	none	[Elikia]
+7	y	y	PRON	_	Person=3|PronType=Prs	8	expl:comp	_	start_char=26|end_char=27	none	none	[Elikia]
+8	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=28|end_char=29	none	none	[Elikia]
+9	en	en	ADP	_	_	12	reparandum	_	start_char=30|end_char=32	none	none	[Elikia]
+10	d-	de	ADP	_	_	12	reparandum	_	start_char=33|end_char=35	none	none	[Elikia]
+11	dans	dans	ADP	_	_	12	case	_	start_char=36|end_char=40	none	none	[Elikia]
+12	nous	nous	PRON	_	Number=Plur|Person=1|PronType=Prs	8	obl:mod	_	start_char=41|end_char=45	none	none	[Elikia]
+13	enfin	enfin	ADV	_	ExtPos=INTJ	15	discourse	_	start_char=46|end_char=51	none	none	[Elikia]
+14	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	start_char=52|end_char=54	none	none	[Elikia]
+15	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=55|end_char=59	none	none	[Elikia]
+16	pas	pas	ADV	_	Polarity=Neg	15	advmod	_	start_char=60|end_char=63	none	none	[Elikia]
+17	comment	comment	ADV	_	PronType=Int	18	advmod	_	start_char=64|end_char=71	none	none	[Elikia]
+18	formuler	formuler	VERB	_	VerbForm=Inf	15	xcomp	_	start_char=72|end_char=80	none	none	[Elikia]
+19	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	18	obj	_	SpaceAfter=No|start_char=81|end_char=83	none	none	[Elikia]
+20	.	.	PUNCT	_	_	15	punct	_	SpaceAfter=No|start_char=83|end_char=84	none	none	[Elikia]
+
+# sent_id = [Silences] <au1230>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au18>
+# text = En nous.
+1	En	en	ADP	_	_	2	case	_	start_char=0|end_char=2	none	none	[Elikia]
+2	nous	nous	PRON	_	Number=Plur|Person=1|PronType=Prs	0	root	_	SpaceAfter=No|start_char=3|end_char=7	none	none	[Elikia]
+3	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=7|end_char=8	none	none	[Elikia]
+
+# sent_id = [Silences] <au1231>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Julie] <au459>
+# text = Ben c'est bien comme ça.
+1	Ben	Ben	PROPN	_	_	4	dislocated	_	start_char=0|end_char=3	none	none	[Julie]
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No|start_char=4|end_char=6	none	none	[Julie]
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=6|end_char=9	none	none	[Julie]
+4	bien	bien	ADV	_	_	0	root	_	start_char=10|end_char=14	none	none	[Julie]
+5	comme	comme	ADP	_	_	6	case	_	start_char=15|end_char=20	none	none	[Julie]
+6	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	obl:mod	_	SpaceAfter=No|start_char=21|end_char=23	none	none	[Julie]
+7	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=23|end_char=24	none	none	[Julie]
+
+# sent_id = [Elikia] <au19>
+# text = Voilà.
+1	Voilà	voilà	VERB	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=5	none	none	[Elikia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[Elikia]
+
+# sent_id = [Kimia] <au662>
+# text = Ben en fait mettre en images ce qu'on a à l'intérieur <de nous>.
+1	Ben	Ben	PROPN	_	_	4	nsubj:caus	_	start_char=0|end_char=3	none	none	[Kimia]
+2	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	4	iobj:agent	_	start_char=4|end_char=6	none	none	[Kimia]
+3	fait	faire	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:caus	_	start_char=7|end_char=11	none	none	[Kimia]
+4	mettre	mettre	VERB	_	VerbForm=Inf	0	root	_	start_char=12|end_char=18	none	none	[Kimia]
+5	en	en	ADP	_	_	6	case	_	start_char=19|end_char=21	none	none	[Kimia]
+6	images	image	NOUN	_	Gender=Fem|Number=Plur	4	obl:mod	_	start_char=22|end_char=28	none	none	[Kimia]
+7	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	obj	_	start_char=29|end_char=31	none	none	[Kimia]
+8	qu'	que	PRON	_	PronType=Rel	10	obj	_	SpaceAfter=No|start_char=32|end_char=35	none	none	[Kimia]
+9	on	on	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	10	nsubj	_	start_char=35|end_char=37	none	none	[Kimia]
+10	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	start_char=38|end_char=39	none	none	[Kimia]
+11	à	à	ADP	_	_	13	case	_	start_char=40|end_char=41	none	none	[Kimia]
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No|start_char=42|end_char=44	none	none	[Kimia]
+13	intérieur	intérieur	NOUN	_	Gender=Masc|Number=Sing	10	obl:mod	_	start_char=44|end_char=53	none	none	[Kimia]
+14	<de	<de	ADP	_	_	15	case	_	start_char=54|end_char=57	none	none	[Kimia]
+15	nous>	nous>	X	_	_	10	obl:mod	_	SpaceAfter=No|start_char=58|end_char=63	none	none	[Kimia]
+16	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=63|end_char=64	none	none	[Kimia]
+
+# sent_id = [Elikia] <au20>
+# text = <Voilà>.
+1	<Voilà>	<Voilà>	X	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=7	none	none	[Elikia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=7|end_char=8	none	none	[Elikia]
+
+# sent_id = [Silences] <au1232>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au663>
+# text = Montrer ce qu'on peut pas montrer d'habitude.
+1	Montrer	montrer	VERB	_	VerbForm=Inf	0	root	_	start_char=0|end_char=7	none	none	[Kimia]
+2	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	1	obj	_	start_char=8|end_char=10	none	none	[Kimia]
+3	qu'	que	PRON	_	PronType=Rel	7	obj	_	SpaceAfter=No|start_char=11|end_char=14	none	none	[Kimia]
+4	on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	5	nsubj	_	start_char=14|end_char=16	none	none	[Kimia]
+5	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	start_char=17|end_char=21	none	none	[Kimia]
+6	pas	pas	ADV	_	Polarity=Neg	5	advmod	_	start_char=22|end_char=25	none	none	[Kimia]
+7	montrer	montrer	VERB	_	VerbForm=Inf	5	xcomp	_	start_char=26|end_char=33	none	none	[Kimia]
+8	d'	de	ADP	_	_	9	case	_	SpaceAfter=No|start_char=34|end_char=36	none	none	[Kimia]
+9	habitude	habitude	NOUN	_	Gender=Fem|Number=Sing	7	obl:mod	_	SpaceAfter=No|start_char=36|end_char=44	none	none	[Kimia]
+10	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=44|end_char=45	none	none	[Kimia]
+
+# sent_id = [Elikia] <au21>
+# text = Tude voilà.
+1	Tude	Tude	PROPN	_	_	2	nsubj	_	start_char=0|end_char=4	none	none	[Elikia]
+2	voilà	voilà	VERB	_	_	0	root	_	SpaceAfter=No|start_char=5|end_char=10	none	none	[Elikia]
+3	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=10|end_char=11	none	none	[Elikia]
+
+# sent_id = [Silences] <au1233>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Julie] <au460>
+# text = Et vous avez le sentiment que vous avez montré des choses que vous mon<trez pas d'hab>itude ?
+1	Et	et	CCONJ	_	_	3	cc	_	start_char=0|end_char=2	none	none	[Julie]
+2	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	3	nsubj	_	start_char=3|end_char=7	none	none	[Julie]
+3	avez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=8|end_char=12	none	none	[Julie]
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	start_char=13|end_char=15	none	none	[Julie]
+5	sentiment	sentiment	NOUN	_	Gender=Masc|Number=Sing	3	obj:lvc	_	start_char=16|end_char=25	none	none	[Julie]
+6	que	que	SCONJ	_	_	9	mark	_	start_char=26|end_char=29	none	none	[Julie]
+7	vous	vous	PRON	_	Emph=No|Number=Plur|Person=2|PronType=Prs	9	nsubj	_	start_char=30|end_char=34	none	none	[Julie]
+8	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	9	aux:tense	_	start_char=35|end_char=39	none	none	[Julie]
+9	montré	montrer	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	5	acl	_	start_char=40|end_char=46	none	none	[Julie]
+10	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	det	_	start_char=47|end_char=50	none	none	[Julie]
+11	choses	chose	NOUN	_	Gender=Fem|Number=Plur	9	obj	_	start_char=51|end_char=57	none	none	[Julie]
+12	que	que	PRON	_	PronType=Rel	14	obj	_	start_char=58|end_char=61	none	none	[Julie]
+13	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	14	nsubj	_	start_char=62|end_char=66	none	none	[Julie]
+14	mon<trez	mon<trer	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	11	acl:relcl	_	start_char=67|end_char=75	none	none	[Julie]
+15	pas	pas	ADV	_	Polarity=Neg	14	advmod	_	start_char=76|end_char=79	none	none	[Julie]
+16	d'	de	ADP	_	_	17	case	_	SpaceAfter=No|start_char=80|end_char=82	none	none	[Julie]
+17	hab>itude	hab>itude	NOUN	_	Gender=Fem|Number=Sing	14	obl:arg	_	start_char=82|end_char=91	none	none	[Julie]
+18	?	?	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=92|end_char=93	none	none	[Julie]
+
+# sent_id = [Elikia] <au22>
+# text = <Ah oui>.
+1	<Ah	<Ah	INTJ	_	_	0	root	_	start_char=0|end_char=3	none	none	[Elikia]
+2	oui>	oui>	X	_	_	1	dep	_	SpaceAfter=No|start_char=4|end_char=8	none	none	[Elikia]
+3	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=8|end_char=9	none	none	[Elikia]
+
+# sent_id = [Kimia] <au664>
+# text = <Oui>.
+1	<Oui>	<Oui>	X	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=5	none	none	[Kimia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[Kimia]
+
+# sent_id = [Kimia] <au665>
+# text = <Oui>.
+1	<Oui>	<Oui>	X	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=5	none	none	[Kimia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[Kimia]
+
+# sent_id = [Elikia] <au23>
+# text = <Ah oui par>ce que pendant euh (.) pendant le travail pendant ces heures de travail on a beaucoup euh eu d'émotions il y a eu beaucoup de pleurs beaucoup de moments euh.
+1	<Ah	<Ah	INTJ	_	_	28	discourse	_	start_char=0|end_char=3	none	none	[Elikia]
+2	oui	oui	INTJ	_	_	28	discourse	_	start_char=4|end_char=7	none	none	[Elikia]
+3	par>ce	par>ce	INTJ	_	_	28	discourse	_	start_char=8|end_char=14	none	none	[Elikia]
+4	que	que	SCONJ	_	_	28	mark	_	start_char=15|end_char=18	none	none	[Elikia]
+5	pendant	pendant	ADP	_	_	28	mark	_	start_char=19|end_char=26	none	none	[Elikia]
+6	euh	euh	INTJ	_	_	28	discourse	_	start_char=27|end_char=30	none	none	[Elikia]
+7	(	(	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=31|end_char=32	none	none	[Elikia]
+8	.	.	PUNCT	_	_	22	punct	_	SpaceAfter=No|start_char=32|end_char=33	none	none	[Elikia]
+9	)	)	PUNCT	_	_	8	punct	_	start_char=33|end_char=34	none	none	[Elikia]
+10	pendant	pendant	ADP	_	_	12	case	_	start_char=35|end_char=42	none	none	[Elikia]
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	start_char=43|end_char=45	none	none	[Elikia]
+12	travail	travail	NOUN	_	Gender=Masc|Number=Sing	22	obl:mod	_	start_char=46|end_char=53	none	none	[Elikia]
+13	pendant	pendant	ADP	_	_	15	case	_	start_char=54|end_char=61	none	none	[Elikia]
+14	ces	ce	DET	_	Number=Plur|PronType=Dem	15	det	_	start_char=62|end_char=65	none	none	[Elikia]
+15	heures	heure	NOUN	_	Gender=Fem|Number=Plur	22	obl:mod	_	start_char=66|end_char=72	none	none	[Elikia]
+16	de	de	ADP	_	_	17	case	_	start_char=73|end_char=75	none	none	[Elikia]
+17	travail	travail	NOUN	_	Gender=Masc|Number=Sing	15	nmod	_	start_char=76|end_char=83	none	none	[Elikia]
+18	on	on	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	22	nsubj	_	start_char=84|end_char=86	none	none	[Elikia]
+19	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	aux:tense	_	start_char=87|end_char=88	none	none	[Elikia]
+20	beaucoup	beaucoup	ADV	_	_	22	advmod	_	start_char=89|end_char=97	none	none	[Elikia]
+21	euh	euh	INTJ	_	_	22	discourse	_	start_char=98|end_char=101	none	none	[Elikia]
+22	eu	avoir	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	28	reparandum	_	start_char=102|end_char=104	none	none	[Elikia]
+23	d'	de	ADP	_	_	24	case	_	SpaceAfter=No|start_char=105|end_char=107	none	none	[Elikia]
+24	émotions	émotion	NOUN	_	Gender=Fem|Number=Plur	22	obl:arg	_	start_char=107|end_char=115	none	none	[Elikia]
+25	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	28	expl:subj	_	start_char=116|end_char=118	none	none	[Elikia]
+26	y	y	PRON	_	Person=3|PronType=Prs	28	expl:comp	_	start_char=119|end_char=120	none	none	[Elikia]
+27	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	aux:tense	_	start_char=121|end_char=122	none	none	[Elikia]
+28	eu	avoir	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	start_char=123|end_char=125	none	none	[Elikia]
+29	beaucoup	beaucoup	ADV	_	ExtPos=PRON	28	obj	_	start_char=126|end_char=134	none	none	[Elikia]
+30	de	de	ADP	_	_	31	case	_	start_char=135|end_char=137	none	none	[Elikia]
+31	pleurs	pleur	NOUN	_	Gender=Masc|Number=Plur	29	obl:arg	_	start_char=138|end_char=144	none	none	[Elikia]
+32	beaucoup	beaucoup	ADV	_	ExtPos=PRON	28	obj	_	start_char=145|end_char=153	none	none	[Elikia]
+33	de	de	ADP	_	_	34	case	_	start_char=154|end_char=156	none	none	[Elikia]
+34	moments	moment	NOUN	_	Gender=Masc|Number=Plur	32	obl:arg	_	start_char=157|end_char=164	none	none	[Elikia]
+35	euh	euh	INTJ	_	_	34	discourse	_	SpaceAfter=No|start_char=165|end_char=168	none	none	[Elikia]
+36	.	.	PUNCT	_	_	22	punct	_	SpaceAfter=No|start_char=168|end_char=169	none	none	[Elikia]
+
+# sent_id = [Silences] <au1234>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au24>
+# text = Voilà ce qui montre que enfin ce on y a mis du cœur tous parce que voilà quoi.
+1	Voilà	voilà	VERB	_	_	0	root	_	start_char=0|end_char=5	none	none	[Elikia]
+2	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	1	obj	_	start_char=6|end_char=8	none	none	[Elikia]
+3	qui	qui	PRON	_	PronType=Rel	4	nsubj	_	start_char=9|end_char=12	none	none	[Elikia]
+4	montre	montrer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	start_char=13|end_char=19	none	none	[Elikia]
+5	que	que	SCONJ	_	_	11	mark	_	start_char=20|end_char=23	none	none	[Elikia]
+6	enfin	enfin	ADV	_	ExtPos=INTJ	11	discourse	_	start_char=24|end_char=29	none	none	[Elikia]
+7	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	11	dislocated	_	start_char=30|end_char=32	none	none	[Elikia]
+8	on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nsubj	_	start_char=33|end_char=35	none	none	[Elikia]
+9	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	11	obl:mod	_	start_char=36|end_char=37	none	none	[Elikia]
+10	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	start_char=38|end_char=39	none	none	[Elikia]
+11	mis	mettre	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	ccomp	_	start_char=40|end_char=43	none	none	[Elikia]
+12-13	du	_	_	_	_	_	_	_	start_char=44|end_char=46	none	none	[Elikia]
+12	de	de	ADP	_	_	14	case	_	_	none	none	[Elikia]
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_	none	none	[Elikia]
+14	cœur	cœur	NOUN	_	Gender=Masc|Number=Sing	11	obl:arg	_	start_char=47|end_char=51	none	none	[Elikia]
+15	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	11	obl:mod	_	start_char=52|end_char=56	none	none	[Elikia]
+16	parce	parce	ADV	_	ExtPos=SCONJ	18	mark	_	start_char=57|end_char=62	none	none	[Elikia]
+17	que	que	SCONJ	_	_	16	fixed	_	start_char=63|end_char=66	none	none	[Elikia]
+18	voilà	voilà	VERB	_	_	11	discourse	_	start_char=67|end_char=72	none	none	[Elikia]
+19	quoi	quoi	INTJ	_	_	18	discourse	_	SpaceAfter=No|start_char=73|end_char=77	none	none	[Elikia]
+20	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=77|end_char=78	none	none	[Elikia]
+
+# sent_id = [Silences] <au1235>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au666>
+# text = Hum.
+1	Hum	hum	INTJ	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=3	none	none	[Kimia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=3|end_char=4	none	none	[Kimia]
+
+# sent_id = [Silences] <au1236>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au25>
+# text = (Rires).
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Elikia]
+2	Rires	Rires	PROPN	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=6	none	none	[Elikia]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=6|end_char=7	none	none	[Elikia]
+4	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=7|end_char=8	none	none	[Elikia]
+
+# sent_id = [Julie] <au461>
+# text = C'est très bien t'inquiète pas il y a pas il y a pas de (.) c'est très bien ce que <vous racontez>.
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	SpaceAfter=No|start_char=0|end_char=2	none	none	[Julie]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=2|end_char=5	none	none	[Julie]
+3	très	très	ADV	_	_	4	advmod	_	start_char=6|end_char=10	none	none	[Julie]
+4	bien	bien	ADV	_	_	6	advmod	_	start_char=11|end_char=15	none	none	[Julie]
+5	t'	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	6	expl:pv	_	SpaceAfter=No|start_char=16|end_char=18	none	none	[Julie]
+6	inquiète	inquiéter	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=18|end_char=26	none	none	[Julie]
+7	pas	pas	ADV	_	Polarity=Neg	6	advmod	_	start_char=27|end_char=30	none	none	[Julie]
+8	il	lui	PRON	_	Emph=No|ExtPos=ADP|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	expl:subj	_	start_char=31|end_char=33	none	none	[Julie]
+9	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	8	fixed	_	start_char=34|end_char=35	none	none	[Julie]
+10	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	fixed	_	start_char=36|end_char=37	none	none	[Julie]
+11	pas	pas	ADV	_	Polarity=Neg	10	advmod	_	start_char=38|end_char=41	none	none	[Julie]
+12	il	lui	PRON	_	Emph=No|ExtPos=ADP|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	expl:subj	_	start_char=42|end_char=44	none	none	[Julie]
+13	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	12	fixed	_	start_char=45|end_char=46	none	none	[Julie]
+14	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	fixed	_	start_char=47|end_char=48	none	none	[Julie]
+15	pas	pas	ADV	_	Polarity=Neg	14	advmod	_	start_char=49|end_char=52	none	none	[Julie]
+16	de	de	ADP	_	_	14	dep	_	start_char=53|end_char=55	none	none	[Julie]
+17	(	(	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=56|end_char=57	none	none	[Julie]
+18	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=57|end_char=58	none	none	[Julie]
+19	)	)	PUNCT	_	_	6	punct	_	start_char=58|end_char=59	none	none	[Julie]
+
+# sent_id = [Elikia] <au26>
+# text = (Petit rire).
+1	(	(	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Elikia]
+2	Petit	petit	ADJ	_	Gender=Masc|Number=Sing	3	amod	_	start_char=1|end_char=6	none	none	[Elikia]
+3	rire	rire	NOUN	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|start_char=7|end_char=11	none	none	[Elikia]
+4	)	)	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=11|end_char=12	none	none	[Elikia]
+5	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=12|end_char=13	none	none	[Elikia]
+
+# sent_id = [Elikia] <au27>
+# text = <Oui>.
+1	<Oui>	<Oui>	X	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=5	none	none	[Elikia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[Elikia]
+
+# sent_id = [Silences] <au1237>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Julie] <au462>
+# text = Euh est est-ce que vous pourriez me décrire euh euh (.) vos travaux ceux qu'on a vus là-haut avec le cadre et ceux qu'on a vus là avec les les tatouages.
+1	Euh	euh	INTJ	_	_	7	discourse	_	start_char=0|end_char=3	none	none	[Julie]
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=4|end_char=7	none	none	[Julie]
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	SpaceAfter=No|start_char=8|end_char=11	none	none	[Julie]
+4	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	expl:subj	_	start_char=11|end_char=14	none	none	[Julie]
+5	que	que	SCONJ	_	_	7	mark	_	start_char=15|end_char=18	none	none	[Julie]
+6	vous	vous	PRON	_	Number=Plur|Person=2|PronType=Prs	7	nsubj	_	start_char=19|end_char=23	none	none	[Julie]
+7	pourriez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=24|end_char=32	none	none	[Julie]
+8	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	9	obj	_	start_char=33|end_char=35	none	none	[Julie]
+9	décrire	décrire	VERB	_	VerbForm=Inf	7	xcomp	_	start_char=36|end_char=43	none	none	[Julie]
+10	euh	euh	INTJ	_	_	9	discourse	_	start_char=44|end_char=47	none	none	[Julie]
+11	euh	euh	INTJ	_	_	9	discourse	_	start_char=48|end_char=51	none	none	[Julie]
+12	(	(	PUNCT	_	_	11	punct	_	SpaceAfter=No|start_char=52|end_char=53	none	none	[Julie]
+13	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=53|end_char=54	none	none	[Julie]
+14	)	)	PUNCT	_	_	7	punct	_	start_char=54|end_char=55	none	none	[Julie]
+
+# sent_id = [Silences] <au1238>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Julie] <au463>
+# text = Euh peut-être chacune son tour peut-être on commence par ce par euh les les textes ou.
+1	Euh	euh	INTJ	_	_	8	discourse	_	start_char=0|end_char=3	none	none	[Julie]
+2	peut-être	peut-être	ADV	_	_	8	advmod	_	start_char=4|end_char=13	none	none	[Julie]
+3	chacune	chacun	ADJ	_	Gender=Fem|Number=Sing	5	amod	_	start_char=14|end_char=21	none	none	[Julie]
+4	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	5	det	_	start_char=22|end_char=25	none	none	[Julie]
+5	tour	tour	NOUN	_	Gender=Masc|Number=Sing	8	dislocated	_	start_char=26|end_char=30	none	none	[Julie]
+6	peut-être	peut-être	ADV	_	_	5	advmod	_	start_char=31|end_char=40	none	none	[Julie]
+7	on	on	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	8	nsubj	_	start_char=41|end_char=43	none	none	[Julie]
+8	commence	commencer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=44|end_char=52	none	none	[Julie]
+9	par	par	ADP	_	_	10	case	_	start_char=53|end_char=56	none	none	[Julie]
+10	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	obl:arg	_	start_char=57|end_char=59	none	none	[Julie]
+11	par	par	ADP	_	_	15	case	_	start_char=60|end_char=63	none	none	[Julie]
+12	euh	euh	INTJ	_	_	15	discourse	_	start_char=64|end_char=67	none	none	[Julie]
+13	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	start_char=68|end_char=71	none	none	[Julie]
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	start_char=72|end_char=75	none	none	[Julie]
+15	textes	texte	NOUN	_	Gender=Masc|Number=Plur	8	obl:arg	_	start_char=76|end_char=82	none	none	[Julie]
+16	ou	ou	CCONJ	_	_	8	conj	_	SpaceAfter=No|start_char=83|end_char=85	none	none	[Julie]
+17	.	.	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=85|end_char=86	none	none	[Julie]
+
+# sent_id = [Elikia] <au28>
+# text = Toi je pense (prononcé très bas) vas-y (prononcé très bas).
+1	Toi	toi	PRON	_	Emph=Yes|Number=Sing|Person=2|PronType=Prs	3	dislocated	_	start_char=0|end_char=3	none	none	[Elikia]
+2	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=4|end_char=6	none	none	[Elikia]
+3	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=7|end_char=12	none	none	[Elikia]
+4	(	(	PUNCT	_	_	5	punct	_	SpaceAfter=No|start_char=13|end_char=14	none	none	[Elikia]
+5	prononcé	prononcer	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	advcl	_	start_char=14|end_char=22	none	none	[Elikia]
+6	très	très	ADV	_	_	7	advmod	_	start_char=23|end_char=27	none	none	[Elikia]
+7	bas	bas	ADJ	_	Gender=Masc|Number=Sing	5	xcomp	_	SpaceAfter=No|start_char=28|end_char=31	none	none	[Elikia]
+8	)	)	PUNCT	_	_	5	punct	_	start_char=31|end_char=32	none	none	[Elikia]
+9	vas-y	vas-y	INTJ	_	_	11	discourse	_	start_char=33|end_char=38	none	none	[Elikia]
+10	(	(	PUNCT	_	_	11	punct	_	SpaceAfter=No|start_char=39|end_char=40	none	none	[Elikia]
+11	prononcé	prononcer	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	3	advcl	_	start_char=40|end_char=48	none	none	[Elikia]
+12	très	très	ADV	_	_	13	advmod	_	start_char=49|end_char=53	none	none	[Elikia]
+13	bas	bas	ADJ	_	Gender=Masc	11	xcomp	_	SpaceAfter=No|start_char=54|end_char=57	none	none	[Elikia]
+14	)	)	PUNCT	_	_	11	punct	_	SpaceAfter=No|start_char=57|end_char=58	none	none	[Elikia]
+15	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=58|end_char=59	none	none	[Elikia]
+
+# sent_id = [Kimia] <au667>
+# text = Euh en fait ce qui est en bas c'était euh (.) donc on devait faire notre mode d'emploi.
+1	Euh	euh	INTJ	_	_	3	discourse	_	start_char=0|end_char=3	none	none	[Kimia]
+2	en	en	PRON	_	Person=3|PronType=Prs	3	expl:comp	_	start_char=4|end_char=6	none	none	[Kimia]
+3	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=7|end_char=11	none	none	[Kimia]
+4	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	obj	_	start_char=12|end_char=14	none	none	[Kimia]
+5	qui	qui	PRON	_	PronType=Rel	6	nsubj	_	start_char=15|end_char=18	none	none	[Kimia]
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=19|end_char=22	none	none	[Kimia]
+7	en	en	ADP	_	_	8	case	_	start_char=23|end_char=25	none	none	[Kimia]
+8	bas	bas	NOUN	_	Gender=Masc|Number=Sing	6	obl:arg	_	start_char=26|end_char=29	none	none	[Kimia]
+9	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	nsubj	_	SpaceAfter=No|start_char=30|end_char=32	none	none	[Kimia]
+10	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	acl:relcl	_	start_char=32|end_char=37	none	none	[Kimia]
+11	euh	euh	INTJ	_	_	10	discourse	_	start_char=38|end_char=41	none	none	[Kimia]
+12	(	(	PUNCT	_	_	11	punct	_	SpaceAfter=No|start_char=42|end_char=43	none	none	[Kimia]
+13	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=43|end_char=44	none	none	[Kimia]
+14	)	)	PUNCT	_	_	3	punct	_	start_char=44|end_char=45	none	none	[Kimia]
+
+# sent_id = [Silences] <au1239>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au668>
+# text = Donc euh à la première personne du singulier.
+1	Donc	donc	ADV	_	_	6	advmod	_	start_char=0|end_char=4	none	none	[Kimia]
+2	euh	euh	INTJ	_	_	6	discourse	_	start_char=5|end_char=8	none	none	[Kimia]
+3	à	à	ADP	_	_	6	case	_	start_char=9|end_char=10	none	none	[Kimia]
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	start_char=11|end_char=13	none	none	[Kimia]
+5	première	premier	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	start_char=14|end_char=22	none	none	[Kimia]
+6	personne	personne	NOUN	_	Gender=Fem|Number=Sing	0	root	_	start_char=23|end_char=31	none	none	[Kimia]
+7-8	du	_	_	_	_	_	_	_	start_char=32|end_char=34	none	none	[Kimia]
+7	de	de	ADP	_	_	9	case	_	_	none	none	[Kimia]
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_	none	none	[Kimia]
+9	singulier	singulier	NOUN	_	Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No|start_char=35|end_char=44	none	none	[Kimia]
+10	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=44|end_char=45	none	none	[Kimia]
+
+# sent_id = [Silences] <au1240>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au669>
+# text = On devait parler de nous comme si on était des machines.
+1	On	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	start_char=0|end_char=2	none	none	[Kimia]
+2	devait	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	start_char=3|end_char=9	none	none	[Kimia]
+3	parler	parler	VERB	_	VerbForm=Inf	2	xcomp	_	start_char=10|end_char=16	none	none	[Kimia]
+4	de	de	ADP	_	_	5	case	_	start_char=17|end_char=19	none	none	[Kimia]
+5	nous	nous	PRON	_	Number=Plur|Person=1|PronType=Prs	3	obl:arg	_	start_char=20|end_char=24	none	none	[Kimia]
+6	comme	comme	SCONJ	_	_	11	mark	_	start_char=25|end_char=30	none	none	[Kimia]
+7	si	si	SCONJ	_	_	11	mark	_	start_char=31|end_char=33	none	none	[Kimia]
+8	on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nsubj	_	start_char=34|end_char=36	none	none	[Kimia]
+9	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	11	cop	_	start_char=37|end_char=42	none	none	[Kimia]
+10	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	det	_	start_char=43|end_char=46	none	none	[Kimia]
+11	machines	machine	NOUN	_	Gender=Fem|Number=Plur	3	advcl	_	SpaceAfter=No|start_char=47|end_char=55	none	none	[Kimia]
+12	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=55|end_char=56	none	none	[Kimia]
+
+# sent_id = [Kimia] <au670>
+# text = Donc euh du coup euh (.) X@a l'écrivain nous a demandé de enfin d'abord elle nous a montré un exemple d'un artiste je me souviens plus de son nom je suis désolée.
+1	Donc	donc	ADV	_	_	5	advmod	_	start_char=0|end_char=4	none	none	[Kimia]
+2	euh	euh	INTJ	_	_	1	discourse	_	start_char=5|end_char=8	none	none	[Kimia]
+3-4	du	_	_	_	_	_	_	_	start_char=9|end_char=11	none	none	[Kimia]
+3	de	de	ADP	_	_	5	case	_	_	none	none	[Kimia]
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_	none	none	[Kimia]
+5	coup	coup	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=12|end_char=16	none	none	[Kimia]
+6	euh	euh	INTJ	_	_	5	discourse	_	start_char=17|end_char=20	none	none	[Kimia]
+7	(	(	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=21|end_char=22	none	none	[Kimia]
+8	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No|start_char=22|end_char=23	none	none	[Kimia]
+9	)	)	PUNCT	_	_	6	punct	_	start_char=23|end_char=24	none	none	[Kimia]
+
+# sent_id = [Kimia] <au671>
+# text = (Claquement de langue) et euh (.) après elle nous a dit de (.) faire comme si on était des machines.
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Kimia]
+2	Claquement	claquement	NOUN	_	Gender=Masc|Number=Sing	15	advcl	_	start_char=1|end_char=11	none	none	[Kimia]
+3	de	de	ADP	_	_	4	case	_	start_char=12|end_char=14	none	none	[Kimia]
+4	langue	langue	NOUN	_	Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No|start_char=15|end_char=21	none	none	[Kimia]
+5	)	)	PUNCT	_	_	2	punct	_	start_char=21|end_char=22	none	none	[Kimia]
+6	et	et	CCONJ	_	_	15	cc	_	start_char=23|end_char=25	none	none	[Kimia]
+7	euh	euh	INTJ	_	_	15	discourse	_	start_char=26|end_char=29	none	none	[Kimia]
+8	(	(	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=30|end_char=31	none	none	[Kimia]
+9	.	.	PUNCT	_	_	15	punct	_	SpaceAfter=No|start_char=31|end_char=32	none	none	[Kimia]
+10	)	)	PUNCT	_	_	9	punct	_	start_char=32|end_char=33	none	none	[Kimia]
+11	après	après	ADP	_	_	15	advmod	_	start_char=34|end_char=39	none	none	[Kimia]
+12	elle	lui	PRON	_	Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	15	nsubj	_	start_char=40|end_char=44	none	none	[Kimia]
+13	nous	nous	PRON	_	Emph=No|Number=Plur|Person=1|PronType=Prs	15	iobj	_	start_char=45|end_char=49	none	none	[Kimia]
+14	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux:tense	_	start_char=50|end_char=51	none	none	[Kimia]
+15	dit	dire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	start_char=52|end_char=55	none	none	[Kimia]
+16	de	de	ADP	_	_	15	obl:arg	_	start_char=56|end_char=58	none	none	[Kimia]
+17	(	(	PUNCT	_	_	16	punct	_	SpaceAfter=No|start_char=59|end_char=60	none	none	[Kimia]
+18	.	.	PUNCT	_	_	20	punct	_	SpaceAfter=No|start_char=60|end_char=61	none	none	[Kimia]
+19	)	)	PUNCT	_	_	18	punct	_	start_char=61|end_char=62	none	none	[Kimia]
+20	faire	faire	VERB	_	VerbForm=Inf	15	xcomp	_	start_char=63|end_char=68	none	none	[Kimia]
+21	comme	comme	SCONJ	_	_	26	mark	_	start_char=69|end_char=74	none	none	[Kimia]
+22	si	si	SCONJ	_	_	26	mark	_	start_char=75|end_char=77	none	none	[Kimia]
+23	on	on	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	26	nsubj	_	start_char=78|end_char=80	none	none	[Kimia]
+24	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	26	cop	_	start_char=81|end_char=86	none	none	[Kimia]
+25	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	26	det	_	start_char=87|end_char=90	none	none	[Kimia]
+26	machines	machine	NOUN	_	Gender=Fem|Number=Plur	20	advcl	_	SpaceAfter=No|start_char=91|end_char=99	none	none	[Kimia]
+27	.	.	PUNCT	_	_	15	punct	_	SpaceAfter=No|start_char=99|end_char=100	none	none	[Kimia]
+
+# sent_id = [Kimia] <au672>
+# text = Par exemple euh (.) on s'est décrits.
+1	Par	par	ADP	_	ExtPos=ADV	0	root	_	start_char=0|end_char=3	none	none	[Kimia]
+2	exemple	exemple	NOUN	_	Gender=Masc|Number=Sing	1	fixed	_	start_char=4|end_char=11	none	none	[Kimia]
+3	euh	euh	INTJ	_	_	1	discourse	_	start_char=12|end_char=15	none	none	[Kimia]
+4	(	(	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=16|end_char=17	none	none	[Kimia]
+5	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=17|end_char=18	none	none	[Kimia]
+6	)	)	PUNCT	_	_	3	punct	_	start_char=18|end_char=19	none	none	[Kimia]
+
+# sent_id = [Silences] <au1241>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au673>
+# text = On s'est décrits on a dit comment fallait nous utiliser comment on était.
+1	On	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nsubj	_	start_char=0|end_char=2	none	none	[Kimia]
+2	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pv	_	SpaceAfter=No|start_char=3|end_char=5	none	none	[Kimia]
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	start_char=5|end_char=8	none	none	[Kimia]
+4	décrits	décrire	VERB	_	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	7	advcl	_	start_char=9|end_char=16	none	none	[Kimia]
+5	on	on	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	7	nsubj	_	start_char=17|end_char=19	none	none	[Kimia]
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	start_char=20|end_char=21	none	none	[Kimia]
+7	dit	dire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	start_char=22|end_char=25	none	none	[Kimia]
+8	comment	comment	ADV	_	PronType=Int	9	advmod	_	start_char=26|end_char=33	none	none	[Kimia]
+9	fallait	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	ccomp	_	start_char=34|end_char=41	none	none	[Kimia]
+10	nous	nous	PRON	_	Emph=No|Number=Plur|Person=1|PronType=Prs	11	iobj	_	start_char=42|end_char=46	none	none	[Kimia]
+11	utiliser	utiliser	VERB	_	VerbForm=Inf	9	ccomp	_	start_char=47|end_char=55	none	none	[Kimia]
+12	comment	comment	ADV	_	PronType=Int	14	advmod	_	start_char=56|end_char=63	none	none	[Kimia]
+13	on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	14	nsubj	_	start_char=64|end_char=66	none	none	[Kimia]
+14	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	11	ccomp	_	SpaceAfter=No|start_char=67|end_char=72	none	none	[Kimia]
+15	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No|start_char=72|end_char=73	none	none	[Kimia]
+
+# sent_id = [Silences] <au1242>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au674>
+# text = Si on était facile ou difficile enfin voilà ce qui pouvait nous réconforter voilà des trucs comme ça.
+1	Si	si	SCONJ	_	_	4	mark	_	start_char=0|end_char=2	none	none	[Kimia]
+2	on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nsubj	_	start_char=3|end_char=5	none	none	[Kimia]
+3	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	cop	_	start_char=6|end_char=11	none	none	[Kimia]
+4	facile	facile	ADJ	_	Number=Sing	8	advcl	_	start_char=12|end_char=18	none	none	[Kimia]
+5	ou	ou	CCONJ	_	_	6	cc	_	start_char=19|end_char=21	none	none	[Kimia]
+6	difficile	difficile	ADJ	_	Number=Sing	4	conj	_	start_char=22|end_char=31	none	none	[Kimia]
+7	enfin	enfin	ADV	_	ExtPos=INTJ	4	discourse	_	start_char=32|end_char=37	none	none	[Kimia]
+8	voilà	voilà	VERB	_	_	0	root	_	start_char=38|end_char=43	none	none	[Kimia]
+9	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	8	obj	_	start_char=44|end_char=46	none	none	[Kimia]
+10	qui	qui	PRON	_	PronType=Rel	11	nsubj	_	start_char=47|end_char=50	none	none	[Kimia]
+11	pouvait	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	acl:relcl	_	start_char=51|end_char=58	none	none	[Kimia]
+12	nous	nous	PRON	_	Emph=No|Number=Plur|Person=1|PronType=Prs	13	obj	_	start_char=59|end_char=63	none	none	[Kimia]
+13	réconforter	réconforter	VERB	_	VerbForm=Inf	11	xcomp	_	start_char=64|end_char=75	none	none	[Kimia]
+14	voilà	voilà	VERB	_	_	11	discourse	_	start_char=76|end_char=81	none	none	[Kimia]
+15	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	16	det	_	start_char=82|end_char=85	none	none	[Kimia]
+16	trucs	truc	NOUN	_	Gender=Masc|Number=Plur	14	obj	_	start_char=86|end_char=91	none	none	[Kimia]
+17	comme	comme	ADP	_	_	18	case	_	start_char=92|end_char=97	none	none	[Kimia]
+18	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	16	nmod	_	SpaceAfter=No|start_char=98|end_char=100	none	none	[Kimia]
+19	.	.	PUNCT	_	_	8	punct	_	SpaceAfter=No|start_char=100|end_char=101	none	none	[Kimia]
+
+# sent_id = [Silences] <au1243>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Julie] <au464>
+# text = Toi tu as écrit quoi ?
+1	Toi	toi	PRON	_	Emph=Yes|Number=Sing|Person=2|PronType=Prs	4	dislocated	_	start_char=0|end_char=3	none	none	[Julie]
+2	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	4	nsubj	_	start_char=4|end_char=6	none	none	[Julie]
+3	as	avoir	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	start_char=7|end_char=9	none	none	[Julie]
+4	écrit	écrire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	start_char=10|end_char=15	none	none	[Julie]
+5	quoi	quoi	INTJ	_	_	4	discourse	_	start_char=16|end_char=20	none	none	[Julie]
+6	?	?	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=21|end_char=22	none	none	[Julie]
+
+# sent_id = [Silences] <au1244>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au675>
+# text = Je m'en souviens plus trop mais je me rappelle j'avais dit euh si je suis en colère euh donnez-moi du poulet un truc comme ça ou ce qui est à moi et à moi enfin voilà.
+1	Je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=0|end_char=2	none	none	[Kimia]
+2	m'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	4	expl:pv	_	SpaceAfter=No|start_char=3|end_char=5	none	none	[Kimia]
+3	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	4	expl:comp	_	start_char=5|end_char=7	none	none	[Kimia]
+4	souviens	souvenir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=8|end_char=16	none	none	[Kimia]
+5	plus	plus	ADV	_	_	6	advmod	_	start_char=17|end_char=21	none	none	[Kimia]
+6	trop	trop	ADV	_	_	4	advmod	_	start_char=22|end_char=26	none	none	[Kimia]
+7	mais	mais	CCONJ	_	_	10	cc	_	start_char=27|end_char=31	none	none	[Kimia]
+8	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	start_char=32|end_char=34	none	none	[Kimia]
+9	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	10	iobj	_	start_char=35|end_char=37	none	none	[Kimia]
+10	rappelle	rappeler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	conj	_	start_char=38|end_char=46	none	none	[Kimia]
+11	j'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	SpaceAfter=No|start_char=47|end_char=49	none	none	[Kimia]
+12	avais	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	13	aux:tense	_	start_char=49|end_char=54	none	none	[Kimia]
+13	dit	dire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	conj	_	start_char=55|end_char=58	none	none	[Kimia]
+14	euh	euh	INTJ	_	_	21	discourse	_	start_char=59|end_char=62	none	none	[Kimia]
+15	si	si	SCONJ	_	_	21	mark	_	start_char=63|end_char=65	none	none	[Kimia]
+16	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	19	nsubj	_	start_char=66|end_char=68	none	none	[Kimia]
+17	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	21	reparandum	_	start_char=69|end_char=73	none	none	[Kimia]
+18	en	en	ADP	_	_	19	case	_	start_char=74|end_char=76	none	none	[Kimia]
+19	colère	colère	NOUN	_	Gender=Fem|Number=Sing	21	advcl	_	start_char=77|end_char=83	none	none	[Kimia]
+20	euh	euh	INTJ	_	_	21	discourse	_	start_char=84|end_char=87	none	none	[Kimia]
+21	donnez	donner	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	13	ccomp	_	SpaceAfter=No|start_char=88|end_char=94	none	none	[Kimia]
+22	-moi	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	21	obj	_	start_char=94|end_char=98	none	none	[Kimia]
+23-24	du	_	_	_	_	_	_	_	start_char=99|end_char=101	none	none	[Kimia]
+23	de	de	ADP	_	_	25	case	_	_	none	none	[Kimia]
+24	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	_	_	none	none	[Kimia]
+25	poulet	poulet	NOUN	_	Gender=Masc|Number=Sing	21	obl:arg	_	start_char=102|end_char=108	none	none	[Kimia]
+26	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	start_char=109|end_char=111	none	none	[Kimia]
+27	truc	truc	NOUN	_	Gender=Masc|Number=Sing	21	obj	_	start_char=112|end_char=116	none	none	[Kimia]
+28	comme	comme	ADP	_	_	29	case	_	start_char=117|end_char=122	none	none	[Kimia]
+29	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	27	nmod	_	start_char=123|end_char=125	none	none	[Kimia]
+30	ou	ou	CCONJ	_	_	31	cc	_	start_char=126|end_char=128	none	none	[Kimia]
+31	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	27	conj	_	start_char=129|end_char=131	none	none	[Kimia]
+32	qui	qui	PRON	_	PronType=Rel	33	nsubj	_	start_char=132|end_char=135	none	none	[Kimia]
+33	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	acl:relcl	_	start_char=136|end_char=139	none	none	[Kimia]
+34	à	à	ADP	_	_	35	case	_	start_char=140|end_char=141	none	none	[Kimia]
+35	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	33	obl:arg	_	start_char=142|end_char=145	none	none	[Kimia]
+36	et	et	CCONJ	_	_	38	cc	_	start_char=146|end_char=148	none	none	[Kimia]
+37	à	à	ADP	_	_	38	case	_	start_char=149|end_char=150	none	none	[Kimia]
+38	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	35	conj	_	start_char=151|end_char=154	none	none	[Kimia]
+39	enfin	enfin	ADV	_	ExtPos=INTJ	40	discourse	_	start_char=155|end_char=160	none	none	[Kimia]
+40	voilà	voilà	VERB	_	ExtPos=INTJ	38	discourse	_	SpaceAfter=No|start_char=161|end_char=166	none	none	[Kimia]
+41	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|start_char=166|end_char=167	none	none	[Kimia]
+
+# sent_id = [Kimia] <au676>
+# text = Enfin je disais elle parce que fallait pas que.
+1	Enfin	enfin	ADV	_	_	3	discourse	_	start_char=0|end_char=5	none	none	[Kimia]
+2	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=6|end_char=8	none	none	[Kimia]
+3	disais	dire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	start_char=9|end_char=15	none	none	[Kimia]
+4	elle	lui	PRON	_	Emph=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	obj	_	start_char=16|end_char=20	none	none	[Kimia]
+5	parce	parce	ADV	_	ExtPos=SCONJ	7	mark	_	start_char=21|end_char=26	none	none	[Kimia]
+6	que	que	SCONJ	_	_	5	fixed	_	start_char=27|end_char=30	none	none	[Kimia]
+7	fallait	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	3	advcl	_	start_char=31|end_char=38	none	none	[Kimia]
+8	pas	pas	ADV	_	Polarity=Neg	7	advmod	_	start_char=39|end_char=42	none	none	[Kimia]
+9	que	que	SCONJ	_	_	7	dep	_	SpaceAfter=No|start_char=43|end_char=46	none	none	[Kimia]
+10	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No|start_char=46|end_char=47	none	none	[Kimia]
+
+# sent_id = [Commentaires] <au1059>
+# text = (Cri).
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Commentaires]
+2	Cri	Cri	PROPN	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=4	none	none	[Commentaires]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=4|end_char=5	none	none	[Commentaires]
+4	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[Commentaires]
+
+# sent_id = [Silences] <au1245>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Kimia] <au677>
+# text = Voilà.
+1	Voilà	voilà	VERB	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=5	none	none	[Kimia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=5|end_char=6	none	none	[Kimia]
+
+# sent_id = [Silences] <au1246>
+# text = (.)
+1	(	(	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=0|end_char=1	none	none	[Silences]
+2	.	.	PUNCT	_	_	0	root	_	SpaceAfter=No|start_char=1|end_char=2	none	none	[Silences]
+3	)	)	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=2|end_char=3	none	none	[Silences]
+
+# sent_id = [Elikia] <au29>
+# text = Hum.
+1	Hum	hum	INTJ	_	_	0	root	_	SpaceAfter=No|start_char=0|end_char=3	none	none	[Elikia]
+2	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No|start_char=3|end_char=4	none	none	[Elikia]
+
+# sent_id = [Julie] <au465>
+# text = Tu parlais de toi à la troisième person<ne> ?
+1	Tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	2	nsubj	_	start_char=0|end_char=2	none	none	[Julie]
+2	parlais	parler	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	start_char=3|end_char=10	none	none	[Julie]
+3	de	de	ADP	_	_	4	case	_	start_char=11|end_char=13	none	none	[Julie]
+4	toi	toi	PRON	_	Emph=Yes|Number=Sing|Person=2|PronType=Prs	2	obl:arg	_	start_char=14|end_char=17	none	none	[Julie]
+5	à	à	ADP	_	_	8	case	_	start_char=18|end_char=19	none	none	[Julie]
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	start_char=20|end_char=22	none	none	[Julie]
+7	troisième	troisième	ADJ	_	Gender=Fem|Number=Sing	8	amod	_	start_char=23|end_char=32	none	none	[Julie]
+8	person<ne>	person<ne>	NOUN	_	Gender=Fem|Number=Sing	2	obl:arg	_	start_char=33|end_char=43	none	none	[Julie]
+9	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No|start_char=44|end_char=45	none	none	[Julie]
+

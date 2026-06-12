@@ -1,0 +1,49 @@
+<corpus id="corpus">
+<text id="text-1" support="" genre="" sphere="" domaine="" mode="">
+<s id="text-1.s1">
+<!-- sent_id = 1 -->
+<!-- text = Il est limité par les océans Atlantique, Arctique et Pacifique. -->
+1	Il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj:pass	_	start_char=0|end_char=2	text-1.s1.w1
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:pass	_	start_char=3|end_char=6	text-1.s1.w2
+3	limité	limiter	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=7|end_char=13	text-1.s1.w3
+4	par	par	ADP	_	_	6	case	_	start_char=14|end_char=17	text-1.s1.w4
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	start_char=18|end_char=21	text-1.s1.w5
+6	océans	océan	NOUN	_	Gender=Masc|Number=Plur	3	obl:agent	_	start_char=22|end_char=28	text-1.s1.w6
+7	Atlantique	Atlantique	PROPN	_	_	6	appos	_	SpaceAfter=No|start_char=29|end_char=39	text-1.s1.w7
+8	,	,	PUNCT	_	_	9	punct	_	start_char=39|end_char=40	text-1.s1.w8
+9	Arctique	Arctique	PROPN	_	_	7	conj	_	start_char=41|end_char=49	text-1.s1.w9
+10	et	et	CCONJ	_	_	11	cc	_	start_char=50|end_char=52	text-1.s1.w10
+11	Pacifique	Pacifique	PROPN	_	_	7	conj	_	SpaceAfter=No|start_char=53|end_char=62	text-1.s1.w11
+12	.	.	PUNCT	_	_	3	punct	_	start_char=62|end_char=63	text-1.s1.w12
+</s>
+<s id="text-1.s2">
+<!-- sent_id = 2 -->
+<!-- text = Au sud, il y a les États-Unis d'Amérique. -->
+1-2	Au	_	_	_	_	_	_	_	start_char=64|end_char=66
+1	à	à	ADP	_	_	3	case	_	_	text-1.s2.w1
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_	text-1.s2.w2
+3	sud	sud	NOUN	_	Gender=Masc|Number=Sing	7	obl:mod	_	SpaceAfter=No|start_char=67|end_char=70	text-1.s2.w3
+4	,	,	PUNCT	_	_	3	punct	_	start_char=70|end_char=71	text-1.s2.w4
+5	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	expl:subj	_	start_char=72|end_char=74	text-1.s2.w5
+6	y	y	PRON	_	Person=3|PronType=Prs	7	expl:comp	_	start_char=75|end_char=76	text-1.s2.w6
+7	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=77|end_char=78	text-1.s2.w7
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	start_char=79|end_char=82	text-1.s2.w8
+9	États-Unis	États-Unis	PROPN	_	Number=Plur	7	obj	_	start_char=83|end_char=93	text-1.s2.w9
+10	d'	de	ADP	_	_	11	case	_	SpaceAfter=No|start_char=94|end_char=96	text-1.s2.w10
+11	Amérique	Amérique	PROPN	_	_	9	nmod	_	SpaceAfter=No|start_char=96|end_char=104	text-1.s2.w11
+12	.	.	PUNCT	_	_	7	punct	_	start_char=104|end_char=105	text-1.s2.w12
+</s>
+<s id="text-1.s3">
+<!-- sent_id = 3 -->
+<!-- text = Les deux langues officielles y sont le français -->
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	start_char=106|end_char=109	text-1.s3.w1
+2	deux	deux	NUM	_	Number=Plur	3	nummod	_	start_char=110|end_char=114	text-1.s3.w2
+3	langues	langue	NOUN	_	Gender=Fem|Number=Plur	8	nsubj	_	start_char=115|end_char=122	text-1.s3.w3
+4	officielles	officiel	ADJ	_	Gender=Fem|Number=Plur	3	amod	_	start_char=123|end_char=134	text-1.s3.w4
+5	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	8	nmod	_	start_char=135|end_char=136	text-1.s3.w5
+6	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=137|end_char=141	text-1.s3.w6
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	start_char=142|end_char=144	text-1.s3.w7
+8	français	français	NOUN	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|start_char=145|end_char=153	text-1.s3.w8
+</s>
+</text>
+</corpus>

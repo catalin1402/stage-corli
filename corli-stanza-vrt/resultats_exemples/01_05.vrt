@@ -1,0 +1,323 @@
+<corpus id="corpus">
+<text id="text-1" support="" genre="" sphere="" domaine="" mode="">
+<s id="text-1.s1">
+<!-- sent_id = [Subtitle-Tier] <a1> -->
+<!-- text = bah écoute c'est à peu près tout je t'ai emmené faire mes courses avec moi comme régulièrement le -->
+1	bah	bah	INTJ	_	_	2	discourse	_	start_char=0|end_char=3	none	none	[Subtitle-Tier]	text-1.s1.w1
+2	écoute	écouter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	discourse	_	start_char=4|end_char=10	none	none	[Subtitle-Tier]	text-1.s1.w2
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No|start_char=11|end_char=13	none	none	[Subtitle-Tier]	text-1.s1.w3
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	reparandum	_	start_char=13|end_char=16	none	none	[Subtitle-Tier]	text-1.s1.w4
+5	à	à	ADP	_	ExtPos=ADV	8	advmod	_	start_char=17|end_char=18	none	none	[Subtitle-Tier]	text-1.s1.w5
+6	peu	peu	ADV	_	_	5	fixed	_	start_char=19|end_char=22	none	none	[Subtitle-Tier]	text-1.s1.w6
+7	près	près	ADV	_	_	5	fixed	_	start_char=23|end_char=27	none	none	[Subtitle-Tier]	text-1.s1.w7
+8	tout	tout	ADV	_	_	12	advmod	_	start_char=28|end_char=32	none	none	[Subtitle-Tier]	text-1.s1.w8
+9	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	start_char=33|end_char=35	none	none	[Subtitle-Tier]	text-1.s1.w9
+10	t'	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	12	obj	_	SpaceAfter=No|start_char=36|end_char=38	none	none	[Subtitle-Tier]	text-1.s1.w10
+11	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	aux:tense	_	start_char=38|end_char=40	none	none	[Subtitle-Tier]	text-1.s1.w11
+12	emmené	emmener	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	start_char=41|end_char=47	none	none	[Subtitle-Tier]	text-1.s1.w12
+13	faire	faire	VERB	_	VerbForm=Inf	12	xcomp	_	start_char=48|end_char=53	none	none	[Subtitle-Tier]	text-1.s1.w13
+14	mes	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	15	det	_	start_char=54|end_char=57	none	none	[Subtitle-Tier]	text-1.s1.w14
+15	courses	course	NOUN	_	Gender=Fem|Number=Plur	13	obj	_	start_char=58|end_char=65	none	none	[Subtitle-Tier]	text-1.s1.w15
+16	avec	avec	ADP	_	_	17	case	_	start_char=66|end_char=70	none	none	[Subtitle-Tier]	text-1.s1.w16
+17	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	13	obl:mod	_	start_char=71|end_char=74	none	none	[Subtitle-Tier]	text-1.s1.w17
+18	comme	comme	ADP	_	_	19	case	_	start_char=75|end_char=80	none	none	[Subtitle-Tier]	text-1.s1.w18
+19	régulièrement	régulièrement	ADV	_	_	12	advmod	_	start_char=81|end_char=94	none	none	[Subtitle-Tier]	text-1.s1.w19
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	punct	_	SpaceAfter=No|start_char=95|end_char=97	none	none	[Subtitle-Tier]	text-1.s1.w20
+</s>
+<s id="text-1.s2">
+<!-- sent_id = [Subtitle-Tier] <a2> -->
+<!-- text = samedi matin c'est un week-end qui s'annonce assez sympa je suis invitée à un anniversaire -->
+1	samedi	samedi	NOUN	_	Gender=Masc|Number=Sing	6	dislocated	_	start_char=0|end_char=6	none	none	[Subtitle-Tier]	text-1.s2.w1
+2	matin	matin	NOUN	_	Gender=Masc|Number=Sing	1	nmod	_	start_char=7|end_char=12	none	none	[Subtitle-Tier]	text-1.s2.w2
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	SpaceAfter=No|start_char=13|end_char=15	none	none	[Subtitle-Tier]	text-1.s2.w3
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=15|end_char=18	none	none	[Subtitle-Tier]	text-1.s2.w4
+5	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	start_char=19|end_char=21	none	none	[Subtitle-Tier]	text-1.s2.w5
+6	week-end	week-end	NOUN	_	Gender=Masc|Number=Sing	0	root	_	start_char=22|end_char=30	none	none	[Subtitle-Tier]	text-1.s2.w6
+7	qui	qui	PRON	_	PronType=Rel	9	nsubj:pass	_	start_char=31|end_char=34	none	none	[Subtitle-Tier]	text-1.s2.w7
+8	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	9	expl:pass	_	SpaceAfter=No|start_char=35|end_char=37	none	none	[Subtitle-Tier]	text-1.s2.w8
+9	annonce	annoncer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	start_char=37|end_char=44	none	none	[Subtitle-Tier]	text-1.s2.w9
+10	assez	assez	ADV	_	_	11	advmod	_	start_char=45|end_char=50	none	none	[Subtitle-Tier]	text-1.s2.w10
+11	sympa	sympa	ADJ	_	Number=Sing	9	xcomp	_	start_char=51|end_char=56	none	none	[Subtitle-Tier]	text-1.s2.w11
+12	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	14	nsubj:pass	_	start_char=57|end_char=59	none	none	[Subtitle-Tier]	text-1.s2.w12
+13	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	14	aux:pass	_	start_char=60|end_char=64	none	none	[Subtitle-Tier]	text-1.s2.w13
+14	invitée	inviter	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	6	acl:relcl	_	start_char=65|end_char=72	none	none	[Subtitle-Tier]	text-1.s2.w14
+15	à	à	ADP	_	_	17	case	_	start_char=73|end_char=74	none	none	[Subtitle-Tier]	text-1.s2.w15
+16	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	_	start_char=75|end_char=77	none	none	[Subtitle-Tier]	text-1.s2.w16
+17	anniversaire	anniversaire	NOUN	_	Gender=Masc|Number=Sing	14	obl:arg	_	SpaceAfter=No|start_char=78|end_char=90	none	none	[Subtitle-Tier]	text-1.s2.w17
+</s>
+<s id="text-1.s3">
+<!-- sent_id = [Subtitle-Tier] <a3> -->
+<!-- text = tout à l'heure et puis après et demain sans doute que je vais voir le soir donc ça devrait être ça -->
+1	tout	tout	ADV	_	_	4	advmod	_	start_char=0|end_char=4	none	none	[Subtitle-Tier]	text-1.s3.w1
+2	à	à	ADP	_	_	4	case	_	start_char=5|end_char=6	none	none	[Subtitle-Tier]	text-1.s3.w2
+3	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	4	det	_	SpaceAfter=No|start_char=7|end_char=9	none	none	[Subtitle-Tier]	text-1.s3.w3
+4	heure	heure	NOUN	_	Gender=Fem|Number=Sing	0	root	_	start_char=9|end_char=14	none	none	[Subtitle-Tier]	text-1.s3.w4
+5	et	et	CCONJ	_	ExtPos=CCONJ	7	cc	_	start_char=15|end_char=17	none	none	[Subtitle-Tier]	text-1.s3.w5
+6	puis	puis	CCONJ	_	_	5	fixed	_	start_char=18|end_char=22	none	none	[Subtitle-Tier]	text-1.s3.w6
+7	après	après	ADV	_	_	4	conj	_	start_char=23|end_char=28	none	none	[Subtitle-Tier]	text-1.s3.w7
+8	et	et	CCONJ	_	_	9	cc	_	start_char=29|end_char=31	none	none	[Subtitle-Tier]	text-1.s3.w8
+9	demain	demain	ADV	_	_	7	conj	_	start_char=32|end_char=38	none	none	[Subtitle-Tier]	text-1.s3.w9
+10	sans	sans	ADP	_	_	11	case	_	start_char=39|end_char=43	none	none	[Subtitle-Tier]	text-1.s3.w10
+11	doute	doute	NOUN	_	Gender=Masc|Number=Sing	7	obl:mod	_	start_char=44|end_char=49	none	none	[Subtitle-Tier]	text-1.s3.w11
+12	que	que	SCONJ	_	_	14	mark	_	start_char=50|end_char=53	none	none	[Subtitle-Tier]	text-1.s3.w12
+13	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	14	nsubj	_	start_char=54|end_char=56	none	none	[Subtitle-Tier]	text-1.s3.w13
+14	vais	aller	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	11	acl	_	start_char=57|end_char=61	none	none	[Subtitle-Tier]	text-1.s3.w14
+15	voir	voir	VERB	_	VerbForm=Inf	14	xcomp	_	start_char=62|end_char=66	none	none	[Subtitle-Tier]	text-1.s3.w15
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	start_char=67|end_char=69	none	none	[Subtitle-Tier]	text-1.s3.w16
+17	soir	soir	NOUN	_	Gender=Masc|Number=Sing	15	obl:mod	_	start_char=70|end_char=74	none	none	[Subtitle-Tier]	text-1.s3.w17
+18	donc	donc	ADV	_	_	20	advmod	_	start_char=75|end_char=79	none	none	[Subtitle-Tier]	text-1.s3.w18
+19	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	20	nsubj	_	start_char=80|end_char=82	none	none	[Subtitle-Tier]	text-1.s3.w19
+20	devrait	devoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	conj	_	start_char=83|end_char=90	none	none	[Subtitle-Tier]	text-1.s3.w20
+21	être	être	AUX	_	VerbForm=Inf	22	cop	_	start_char=91|end_char=95	none	none	[Subtitle-Tier]	text-1.s3.w21
+22	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	20	xcomp	_	SpaceAfter=No|start_char=96|end_char=98	none	none	[Subtitle-Tier]	text-1.s3.w22
+</s>
+<s id="text-1.s4">
+<!-- sent_id = [Subtitle-Tier] <a4> -->
+<!-- text = devraient plutôt plutôt sympathique et et voilà et sinon j'ai il faut bon il faut que je travaille -->
+1	devraient	devoir	VERB	_	Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=0|end_char=9	none	none	[Subtitle-Tier]	text-1.s4.w1
+2	plutôt	plutôt	ADV	_	_	1	advmod	_	start_char=10|end_char=16	none	none	[Subtitle-Tier]	text-1.s4.w2
+3	plutôt	plutôt	ADV	_	_	4	advmod	_	start_char=17|end_char=23	none	none	[Subtitle-Tier]	text-1.s4.w3
+4	sympathique	sympathique	ADJ	_	Number=Sing	1	xcomp	_	start_char=24|end_char=35	none	none	[Subtitle-Tier]	text-1.s4.w4
+5	et	et	CCONJ	_	_	16	cc	_	start_char=36|end_char=38	none	none	[Subtitle-Tier]	text-1.s4.w5
+6	et	et	CCONJ	_	_	5	fixed	_	start_char=39|end_char=41	none	none	[Subtitle-Tier]	text-1.s4.w6
+7	voilà	voilà	VERB	_	_	11	discourse	_	start_char=42|end_char=47	none	none	[Subtitle-Tier]	text-1.s4.w7
+8	et	et	CCONJ	_	_	11	cc	_	start_char=48|end_char=50	none	none	[Subtitle-Tier]	text-1.s4.w8
+9	sinon	sinon	CCONJ	_	_	11	cc	_	start_char=51|end_char=56	none	none	[Subtitle-Tier]	text-1.s4.w9
+10	j'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	SpaceAfter=No|start_char=57|end_char=59	none	none	[Subtitle-Tier]	text-1.s4.w10
+11	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	16	reparandum	_	start_char=59|end_char=61	none	none	[Subtitle-Tier]	text-1.s4.w11
+12	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	expl:subj	_	start_char=62|end_char=64	none	none	[Subtitle-Tier]	text-1.s4.w12
+13	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	reparandum	_	start_char=65|end_char=69	none	none	[Subtitle-Tier]	text-1.s4.w13
+14	bon	bon	INTJ	_	_	16	discourse	_	start_char=70|end_char=73	none	none	[Subtitle-Tier]	text-1.s4.w14
+15	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	expl:subj	_	start_char=74|end_char=76	none	none	[Subtitle-Tier]	text-1.s4.w15
+16	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	conj	_	start_char=77|end_char=81	none	none	[Subtitle-Tier]	text-1.s4.w16
+17	que	que	SCONJ	_	_	19	mark	_	start_char=82|end_char=85	none	none	[Subtitle-Tier]	text-1.s4.w17
+18	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	19	nsubj	_	start_char=86|end_char=88	none	none	[Subtitle-Tier]	text-1.s4.w18
+19	travaille	travailler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	16	ccomp	_	SpaceAfter=No|start_char=89|end_char=98	none	none	[Subtitle-Tier]	text-1.s4.w19
+</s>
+<s id="text-1.s5">
+<!-- sent_id = [Subtitle-Tier] <a5> -->
+<!-- text = un peu d'autant que les deux jours ont été un peu mis entre parenthèses à cause du à cause du colloque -->
+1	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	13	advmod	_	start_char=0|end_char=2	none	none	[Subtitle-Tier]	text-1.s5.w1
+2	peu	peu	NOUN	_	_	1	fixed	_	start_char=3|end_char=6	none	none	[Subtitle-Tier]	text-1.s5.w2
+3	d'	de	ADP	_	_	13	mark	_	SpaceAfter=No|start_char=7|end_char=9	none	none	[Subtitle-Tier]	text-1.s5.w3
+4	autant	autant	ADV	_	_	3	fixed	_	start_char=9|end_char=15	none	none	[Subtitle-Tier]	text-1.s5.w4
+5	que	que	SCONJ	_	_	13	mark	_	start_char=16|end_char=19	none	none	[Subtitle-Tier]	text-1.s5.w5
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	start_char=20|end_char=23	none	none	[Subtitle-Tier]	text-1.s5.w6
+7	deux	deux	NUM	_	Number=Plur	8	nummod	_	start_char=24|end_char=28	none	none	[Subtitle-Tier]	text-1.s5.w7
+8	jours	jour	NOUN	_	Gender=Masc|Number=Plur	13	nsubj:pass	_	start_char=29|end_char=34	none	none	[Subtitle-Tier]	text-1.s5.w8
+9	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	start_char=35|end_char=38	none	none	[Subtitle-Tier]	text-1.s5.w9
+10	été	être	AUX	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	13	aux:pass	_	start_char=39|end_char=42	none	none	[Subtitle-Tier]	text-1.s5.w10
+11	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	13	advmod	_	start_char=43|end_char=45	none	none	[Subtitle-Tier]	text-1.s5.w11
+12	peu	peu	NOUN	_	Number=Sing	11	fixed	_	start_char=46|end_char=49	none	none	[Subtitle-Tier]	text-1.s5.w12
+13	mis	mettre	VERB	_	Gender=Masc|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=50|end_char=53	none	none	[Subtitle-Tier]	text-1.s5.w13
+14	entre	entre	ADP	_	_	15	case	_	start_char=54|end_char=59	none	none	[Subtitle-Tier]	text-1.s5.w14
+15	parenthèses	parenthèse	NOUN	_	Gender=Fem|Number=Plur	13	obl:mod	_	start_char=60|end_char=71	none	none	[Subtitle-Tier]	text-1.s5.w15
+16	à	à	ADP	_	ExtPos=ADV	13	advmod	_	start_char=72|end_char=73	none	none	[Subtitle-Tier]	text-1.s5.w16
+17	cause	cause	NOUN	_	Gender=Fem|Number=Sing	16	fixed	_	start_char=74|end_char=79	none	none	[Subtitle-Tier]	text-1.s5.w17
+18-19	du	_	_	_	_	_	_	_	start_char=80|end_char=82	none	none	[Subtitle-Tier]
+18	de	de	ADP	_	_	20	case	_	_	none	none	[Subtitle-Tier]	text-1.s5.w18
+19	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_	none	none	[Subtitle-Tier]	text-1.s5.w19
+20	à	à	ADP	_	ExtPos=ADV	16	obl:arg	_	start_char=83|end_char=84	none	none	[Subtitle-Tier]	text-1.s5.w20
+21	cause	cause	NOUN	_	Gender=Fem|Number=Sing	16	fixed	_	start_char=85|end_char=90	none	none	[Subtitle-Tier]	text-1.s5.w21
+22-23	du	_	_	_	_	_	_	_	start_char=91|end_char=93	none	none	[Subtitle-Tier]
+22	de	de	ADP	_	_	24	case	_	_	none	none	[Subtitle-Tier]	text-1.s5.w22
+23	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_	none	none	[Subtitle-Tier]	text-1.s5.w23
+24	colloque	colloque	NOUN	_	Gender=Masc|Number=Sing	20	obl:arg	_	SpaceAfter=No|start_char=94|end_char=102	none	none	[Subtitle-Tier]	text-1.s5.w24
+</s>
+<s id="text-1.s6">
+<!-- sent_id = [Subtitle-Tier] <a6> -->
+<!-- text = mais donc j'ai un peu de j'aime beaucoup en retard mais voilà ça devrait devrait être un week-end sympa -->
+1	mais	mais	CCONJ	_	_	4	cc	_	start_char=0|end_char=4	none	none	[Subtitle-Tier]	text-1.s6.w1
+2	donc	donc	ADV	_	_	4	cc	_	start_char=5|end_char=9	none	none	[Subtitle-Tier]	text-1.s6.w2
+3	j'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	SpaceAfter=No|start_char=10|end_char=12	none	none	[Subtitle-Tier]	text-1.s6.w3
+4	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=12|end_char=14	none	none	[Subtitle-Tier]	text-1.s6.w4
+5	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	4	advmod	_	start_char=15|end_char=17	none	none	[Subtitle-Tier]	text-1.s6.w5
+6	peu	peu	NOUN	_	Gender=Masc|Number=Sing	5	fixed	_	start_char=18|end_char=21	none	none	[Subtitle-Tier]	text-1.s6.w6
+7	de	de	ADP	_	_	9	mark	_	start_char=22|end_char=24	none	none	[Subtitle-Tier]	text-1.s6.w7
+8	j'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	SpaceAfter=No|start_char=25|end_char=27	none	none	[Subtitle-Tier]	text-1.s6.w8
+9	aime	aimer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	ccomp	_	start_char=27|end_char=31	none	none	[Subtitle-Tier]	text-1.s6.w9
+10	beaucoup	beaucoup	ADV	_	_	9	advmod	_	start_char=32|end_char=40	none	none	[Subtitle-Tier]	text-1.s6.w10
+11	en	en	ADP	_	_	12	case	_	start_char=41|end_char=43	none	none	[Subtitle-Tier]	text-1.s6.w11
+12	retard	retard	NOUN	_	Gender=Masc|Number=Sing	9	obl:mod	_	start_char=44|end_char=50	none	none	[Subtitle-Tier]	text-1.s6.w12
+13	mais	mais	CCONJ	_	_	16	cc	_	start_char=51|end_char=55	none	none	[Subtitle-Tier]	text-1.s6.w13
+14	voilà	voilà	VERB	_	_	16	discourse	_	start_char=56|end_char=61	none	none	[Subtitle-Tier]	text-1.s6.w14
+15	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	16	nsubj	_	start_char=62|end_char=64	none	none	[Subtitle-Tier]	text-1.s6.w15
+16	devrait	devoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	start_char=65|end_char=72	none	none	[Subtitle-Tier]	text-1.s6.w16
+17	devrait	devoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	xcomp	_	start_char=73|end_char=80	none	none	[Subtitle-Tier]	text-1.s6.w17
+18	être	être	AUX	_	VerbForm=Inf	20	cop	_	start_char=81|end_char=85	none	none	[Subtitle-Tier]	text-1.s6.w18
+19	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	20	det	_	start_char=86|end_char=88	none	none	[Subtitle-Tier]	text-1.s6.w19
+20	week-end	week-end	NOUN	_	Gender=Masc|Number=Sing	17	xcomp	_	start_char=89|end_char=97	none	none	[Subtitle-Tier]	text-1.s6.w20
+21	sympa	sympa	ADJ	_	Gender=Masc|Number=Sing	20	amod	_	SpaceAfter=No|start_char=98|end_char=103	none	none	[Subtitle-Tier]	text-1.s6.w21
+</s>
+<s id="text-1.s7">
+<!-- sent_id = [Subtitle-Tier] <a7> -->
+<!-- text = là aujourd'hui à lyon pour un événement donc donc il est dans ses trucs dans son boulot mais cela dit -->
+1	là	là	ADV	_	_	4	advmod	_	start_char=0|end_char=2	none	none	[Subtitle-Tier]	text-1.s7.w1
+2	aujourd'hui	aujourd'hui	ADV	_	_	4	advmod	_	start_char=3|end_char=14	none	none	[Subtitle-Tier]	text-1.s7.w2
+3	à	à	ADP	_	_	4	case	_	start_char=15|end_char=16	none	none	[Subtitle-Tier]	text-1.s7.w3
+4	lyon	lyon	NOUN	_	Gender=Masc|Number=Sing	11	obl:mod	_	start_char=17|end_char=21	none	none	[Subtitle-Tier]	text-1.s7.w4
+5	pour	pour	ADP	_	_	7	case	_	start_char=22|end_char=26	none	none	[Subtitle-Tier]	text-1.s7.w5
+6	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	start_char=27|end_char=29	none	none	[Subtitle-Tier]	text-1.s7.w6
+7	événement	événement	NOUN	_	Gender=Masc|Number=Sing	11	obl:mod	_	start_char=30|end_char=39	none	none	[Subtitle-Tier]	text-1.s7.w7
+8	donc	donc	ADV	_	_	11	advmod	_	start_char=40|end_char=44	none	none	[Subtitle-Tier]	text-1.s7.w8
+9	donc	donc	ADV	_	_	11	cc	_	start_char=45|end_char=49	none	none	[Subtitle-Tier]	text-1.s7.w9
+10	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	start_char=50|end_char=52	none	none	[Subtitle-Tier]	text-1.s7.w10
+11	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=53|end_char=56	none	none	[Subtitle-Tier]	text-1.s7.w11
+12	dans	dans	ADP	_	_	14	case	_	start_char=57|end_char=61	none	none	[Subtitle-Tier]	text-1.s7.w12
+13	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	14	det	_	start_char=62|end_char=65	none	none	[Subtitle-Tier]	text-1.s7.w13
+14	trucs	truc	NOUN	_	Gender=Masc|Number=Plur	11	obl:arg	_	start_char=66|end_char=71	none	none	[Subtitle-Tier]	text-1.s7.w14
+15	dans	dans	ADP	_	_	17	case	_	start_char=72|end_char=76	none	none	[Subtitle-Tier]	text-1.s7.w15
+16	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	17	det	_	start_char=77|end_char=80	none	none	[Subtitle-Tier]	text-1.s7.w16
+17	boulot	boulot	NOUN	_	Gender=Masc|Number=Sing	11	obl:mod	_	start_char=81|end_char=87	none	none	[Subtitle-Tier]	text-1.s7.w17
+18	mais	mais	CCONJ	_	_	20	cc	_	start_char=88|end_char=92	none	none	[Subtitle-Tier]	text-1.s7.w18
+19	cela	cela	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	20	nsubj	_	start_char=93|end_char=97	none	none	[Subtitle-Tier]	text-1.s7.w19
+20	dit	dire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	11	conj	_	SpaceAfter=No|start_char=98|end_char=101	none	none	[Subtitle-Tier]	text-1.s7.w20
+</s>
+<s id="text-1.s8">
+<!-- sent_id = [Subtitle-Tier] <a8> -->
+<!-- text = il a été quand même globalement au présent ces derniers jours et c'est vraiment sympa et voilà -->
+1	il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=0|end_char=2	none	none	[Subtitle-Tier]	text-1.s8.w1
+2	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	start_char=3|end_char=4	none	none	[Subtitle-Tier]	text-1.s8.w2
+3	été	être	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	start_char=5|end_char=8	none	none	[Subtitle-Tier]	text-1.s8.w3
+4	quand	quand	SCONJ	_	ExtPos=ADV	3	advmod	_	start_char=9|end_char=14	none	none	[Subtitle-Tier]	text-1.s8.w4
+5	même	même	ADV	_	_	4	fixed	_	start_char=15|end_char=19	none	none	[Subtitle-Tier]	text-1.s8.w5
+6	globalement	globalement	ADV	_	_	3	advmod	_	start_char=20|end_char=31	none	none	[Subtitle-Tier]	text-1.s8.w6
+7-8	au	_	_	_	_	_	_	_	start_char=32|end_char=34	none	none	[Subtitle-Tier]
+7	à	à	ADP	_	_	9	case	_	_	none	none	[Subtitle-Tier]	text-1.s8.w7
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_	none	none	[Subtitle-Tier]	text-1.s8.w8
+9	présent	présent	NOUN	_	Gender=Masc|Number=Sing	3	obl:arg	_	start_char=35|end_char=42	none	none	[Subtitle-Tier]	text-1.s8.w9
+10	ces	ce	DET	_	Number=Plur|PronType=Dem	12	det	_	start_char=43|end_char=46	none	none	[Subtitle-Tier]	text-1.s8.w10
+11	derniers	dernier	ADJ	_	Gender=Masc|Number=Plur	12	amod	_	start_char=47|end_char=55	none	none	[Subtitle-Tier]	text-1.s8.w11
+12	jours	jour	NOUN	_	Gender=Masc|Number=Plur	3	obl:mod	_	start_char=56|end_char=61	none	none	[Subtitle-Tier]	text-1.s8.w12
+13	et	et	CCONJ	_	_	17	cc	_	start_char=62|end_char=64	none	none	[Subtitle-Tier]	text-1.s8.w13
+14	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	17	nsubj	_	SpaceAfter=No|start_char=65|end_char=67	none	none	[Subtitle-Tier]	text-1.s8.w14
+15	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	start_char=67|end_char=70	none	none	[Subtitle-Tier]	text-1.s8.w15
+16	vraiment	vraiment	ADV	_	_	17	advmod	_	start_char=71|end_char=79	none	none	[Subtitle-Tier]	text-1.s8.w16
+17	sympa	sympa	ADJ	_	Gender=Masc|Number=Sing	3	conj	_	start_char=80|end_char=85	none	none	[Subtitle-Tier]	text-1.s8.w17
+18	et	et	CCONJ	_	_	19	cc	_	start_char=86|end_char=88	none	none	[Subtitle-Tier]	text-1.s8.w18
+19	voilà	voilà	VERB	_	_	3	conj	_	SpaceAfter=No|start_char=89|end_char=94	none	none	[Subtitle-Tier]	text-1.s8.w19
+</s>
+<s id="text-1.s9">
+<!-- sent_id = [Subtitle-Tier] <a9> -->
+<!-- text = un petit peu pour les pour les petites nouvelles j'espère que ton week-end va bien se passer que -->
+1	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	11	advmod	_	start_char=0|end_char=2	none	none	[Subtitle-Tier]	text-1.s9.w1
+2	petit	petit	ADJ	_	Gender=Masc|Number=Sing	1	fixed	_	start_char=3|end_char=8	none	none	[Subtitle-Tier]	text-1.s9.w2
+3	peu	peu	NOUN	_	Gender=Masc|Number=Sing	1	fixed	_	start_char=9|end_char=12	none	none	[Subtitle-Tier]	text-1.s9.w3
+4	pour	pour	ADP	_	_	9	case	_	start_char=13|end_char=17	none	none	[Subtitle-Tier]	text-1.s9.w4
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	start_char=18|end_char=21	none	none	[Subtitle-Tier]	text-1.s9.w5
+6	pour	pour	ADP	_	_	9	case	_	start_char=22|end_char=26	none	none	[Subtitle-Tier]	text-1.s9.w6
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	start_char=27|end_char=30	none	none	[Subtitle-Tier]	text-1.s9.w7
+8	petites	petit	ADJ	_	Gender=Fem|Number=Plur	9	amod	_	start_char=31|end_char=38	none	none	[Subtitle-Tier]	text-1.s9.w8
+9	nouvelles	nouvelle	NOUN	_	Gender=Fem|Number=Plur	11	obl:mod	_	start_char=39|end_char=48	none	none	[Subtitle-Tier]	text-1.s9.w9
+10	j'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	SpaceAfter=No|start_char=49|end_char=51	none	none	[Subtitle-Tier]	text-1.s9.w10
+11	espère	espérer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=51|end_char=57	none	none	[Subtitle-Tier]	text-1.s9.w11
+12	que	que	SCONJ	_	_	15	mark	_	start_char=58|end_char=61	none	none	[Subtitle-Tier]	text-1.s9.w12
+13	ton	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	14	det	_	start_char=62|end_char=65	none	none	[Subtitle-Tier]	text-1.s9.w13
+14	week-end	week-end	NOUN	_	Gender=Masc|Number=Sing	15	nsubj	_	start_char=66|end_char=74	none	none	[Subtitle-Tier]	text-1.s9.w14
+15	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	ccomp	_	start_char=75|end_char=77	none	none	[Subtitle-Tier]	text-1.s9.w15
+16	bien	bien	ADV	_	_	15	advmod	_	start_char=78|end_char=82	none	none	[Subtitle-Tier]	text-1.s9.w16
+17	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	18	obj	_	start_char=83|end_char=85	none	none	[Subtitle-Tier]	text-1.s9.w17
+18	passer	passer	VERB	_	VerbForm=Inf	15	xcomp	_	start_char=86|end_char=92	none	none	[Subtitle-Tier]	text-1.s9.w18
+19	que	que	SCONJ	_	_	11	ccomp	_	SpaceAfter=No|start_char=93|end_char=96	none	none	[Subtitle-Tier]	text-1.s9.w19
+</s>
+<s id="text-1.s10">
+<!-- sent_id = [Subtitle-Tier] <a10> -->
+<!-- text = ça va être chouette que tu vas pouvoir te reposer faire des trucs peut-être voir et faire des trucs -->
+1	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	2	nsubj	_	start_char=0|end_char=2	none	none	[Subtitle-Tier]	text-1.s10.w1
+2	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=5	none	none	[Subtitle-Tier]	text-1.s10.w2
+3	être	être	AUX	_	VerbForm=Inf	4	cop	_	start_char=6|end_char=10	none	none	[Subtitle-Tier]	text-1.s10.w3
+4	chouette	chouette	ADJ	_	Gender=Masc|Number=Sing	2	xcomp	_	start_char=11|end_char=19	none	none	[Subtitle-Tier]	text-1.s10.w4
+5	que	que	SCONJ	_	_	7	mark	_	start_char=20|end_char=23	none	none	[Subtitle-Tier]	text-1.s10.w5
+6	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	7	nsubj	_	start_char=24|end_char=26	none	none	[Subtitle-Tier]	text-1.s10.w6
+7	vas	aller	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	4	csubj	_	start_char=27|end_char=30	none	none	[Subtitle-Tier]	text-1.s10.w7
+8	pouvoir	pouvoir	VERB	_	VerbForm=Inf	7	xcomp	_	start_char=31|end_char=38	none	none	[Subtitle-Tier]	text-1.s10.w8
+9	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	10	iobj	_	start_char=39|end_char=41	none	none	[Subtitle-Tier]	text-1.s10.w9
+10	reposer	reposer	VERB	_	VerbForm=Inf	8	xcomp	_	start_char=42|end_char=49	none	none	[Subtitle-Tier]	text-1.s10.w10
+11	faire	faire	VERB	_	VerbForm=Inf	10	xcomp	_	start_char=50|end_char=55	none	none	[Subtitle-Tier]	text-1.s10.w11
+12	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	13	det	_	start_char=56|end_char=59	none	none	[Subtitle-Tier]	text-1.s10.w12
+13	trucs	truc	NOUN	_	Gender=Masc|Number=Plur	11	obj	_	start_char=60|end_char=65	none	none	[Subtitle-Tier]	text-1.s10.w13
+14	peut-être	peut-être	ADV	_	_	15	advmod	_	start_char=66|end_char=75	none	none	[Subtitle-Tier]	text-1.s10.w14
+15	voir	voir	VERB	_	VerbForm=Inf	11	xcomp	_	start_char=76|end_char=80	none	none	[Subtitle-Tier]	text-1.s10.w15
+16	et	et	CCONJ	_	_	17	cc	_	start_char=81|end_char=83	none	none	[Subtitle-Tier]	text-1.s10.w16
+17	faire	faire	VERB	_	VerbForm=Inf	15	conj	_	start_char=84|end_char=89	none	none	[Subtitle-Tier]	text-1.s10.w17
+18	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	19	det	_	start_char=90|end_char=93	none	none	[Subtitle-Tier]	text-1.s10.w18
+19	trucs	truc	NOUN	_	Gender=Masc|Number=Plur	17	obj	_	SpaceAfter=No|start_char=94|end_char=99	none	none	[Subtitle-Tier]	text-1.s10.w19
+</s>
+<s id="text-1.s11">
+<!-- sent_id = [Subtitle-Tier] <a11> -->
+<!-- text = sympa n'hésite pas à m'envoyer des messages si tu as un moment je sais que le week-end toi c'est pas -->
+1	sympa	sympa	ADJ	_	Gender=Masc|Number=Sing	3	advcl	_	start_char=0|end_char=5	none	none	[Subtitle-Tier]	text-1.s11.w1
+2	n'	ne	ADV	_	Polarity=Neg	3	advmod	_	SpaceAfter=No|start_char=6|end_char=8	none	none	[Subtitle-Tier]	text-1.s11.w2
+3	hésite	hésiter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=8|end_char=14	none	none	[Subtitle-Tier]	text-1.s11.w3
+4	pas	pas	ADV	_	Polarity=Neg	3	advmod	_	start_char=15|end_char=18	none	none	[Subtitle-Tier]	text-1.s11.w4
+5	à	à	ADP	_	_	7	mark	_	start_char=19|end_char=20	none	none	[Subtitle-Tier]	text-1.s11.w5
+6	m'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	7	iobj	_	SpaceAfter=No|start_char=21|end_char=23	none	none	[Subtitle-Tier]	text-1.s11.w6
+7	envoyer	envoyer	VERB	_	VerbForm=Inf	3	xcomp	_	start_char=23|end_char=30	none	none	[Subtitle-Tier]	text-1.s11.w7
+8	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	9	det	_	start_char=31|end_char=34	none	none	[Subtitle-Tier]	text-1.s11.w8
+9	messages	message	NOUN	_	Gender=Masc|Number=Plur	7	obj	_	start_char=35|end_char=43	none	none	[Subtitle-Tier]	text-1.s11.w9
+10	si	si	SCONJ	_	_	12	mark	_	start_char=44|end_char=46	none	none	[Subtitle-Tier]	text-1.s11.w10
+11	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	12	nsubj	_	start_char=47|end_char=49	none	none	[Subtitle-Tier]	text-1.s11.w11
+12	as	avoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	7	advcl	_	start_char=50|end_char=52	none	none	[Subtitle-Tier]	text-1.s11.w12
+13	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	start_char=53|end_char=55	none	none	[Subtitle-Tier]	text-1.s11.w13
+14	moment	moment	NOUN	_	Gender=Masc|Number=Sing	12	obj	_	start_char=56|end_char=62	none	none	[Subtitle-Tier]	text-1.s11.w14
+15	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	16	nsubj	_	start_char=63|end_char=65	none	none	[Subtitle-Tier]	text-1.s11.w15
+16	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	advcl	_	start_char=66|end_char=70	none	none	[Subtitle-Tier]	text-1.s11.w16
+17	que	que	SCONJ	_	_	22	mark	_	start_char=71|end_char=74	none	none	[Subtitle-Tier]	text-1.s11.w17
+18	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	start_char=75|end_char=77	none	none	[Subtitle-Tier]	text-1.s11.w18
+19	week-end	week-end	NOUN	_	Gender=Masc|Number=Sing	22	dislocated	_	start_char=78|end_char=86	none	none	[Subtitle-Tier]	text-1.s11.w19
+20	toi	toi	PRON	_	Number=Sing|Person=2|PronType=Prs	19	nmod	_	start_char=87|end_char=90	none	none	[Subtitle-Tier]	text-1.s11.w20
+21	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	22	nsubj	_	SpaceAfter=No|start_char=91|end_char=93	none	none	[Subtitle-Tier]	text-1.s11.w21
+22	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	ccomp	_	start_char=93|end_char=96	none	none	[Subtitle-Tier]	text-1.s11.w22
+23	pas	pas	ADV	_	Polarity=Neg	22	advmod	_	SpaceAfter=No|start_char=97|end_char=100	none	none	[Subtitle-Tier]	text-1.s11.w23
+</s>
+<s id="text-1.s12">
+<!-- sent_id = [Subtitle-Tier] <a12> -->
+<!-- text = forcément le moment idéal pour envoyer des messages tombe t'embête pas dans ce cas-là enfin ce sera -->
+1	forcément	forcément	ADV	_	_	9	advmod	_	start_char=0|end_char=9	none	none	[Subtitle-Tier]	text-1.s12.w1
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	start_char=10|end_char=12	none	none	[Subtitle-Tier]	text-1.s12.w2
+3	moment	moment	NOUN	_	Gender=Masc|Number=Sing	9	nsubj	_	start_char=13|end_char=19	none	none	[Subtitle-Tier]	text-1.s12.w3
+4	idéal	idéal	ADJ	_	Gender=Masc|Number=Sing	3	amod	_	start_char=20|end_char=25	none	none	[Subtitle-Tier]	text-1.s12.w4
+5	pour	pour	ADP	_	_	6	mark	_	start_char=26|end_char=30	none	none	[Subtitle-Tier]	text-1.s12.w5
+6	envoyer	envoyer	VERB	_	VerbForm=Inf	3	acl	_	start_char=31|end_char=38	none	none	[Subtitle-Tier]	text-1.s12.w6
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	start_char=39|end_char=42	none	none	[Subtitle-Tier]	text-1.s12.w7
+8	messages	message	NOUN	_	Gender=Masc|Number=Plur	6	obj	_	start_char=43|end_char=51	none	none	[Subtitle-Tier]	text-1.s12.w8
+9	tombe	tomber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=52|end_char=57	none	none	[Subtitle-Tier]	text-1.s12.w9
+10	t'	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	11	expl:comp	_	SpaceAfter=No|start_char=58|end_char=60	none	none	[Subtitle-Tier]	text-1.s12.w10
+11	embête	embêter	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	xcomp	_	start_char=60|end_char=66	none	none	[Subtitle-Tier]	text-1.s12.w11
+12	pas	pas	ADV	_	Polarity=Neg	11	advmod	_	start_char=67|end_char=70	none	none	[Subtitle-Tier]	text-1.s12.w12
+13	dans	dans	ADP	_	_	15	case	_	start_char=71|end_char=75	none	none	[Subtitle-Tier]	text-1.s12.w13
+14	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	15	det	_	start_char=76|end_char=78	none	none	[Subtitle-Tier]	text-1.s12.w14
+15	cas	cas	NOUN	_	Gender=Masc|Number=Sing	11	obl:mod	_	SpaceAfter=No|start_char=79|end_char=82	none	none	[Subtitle-Tier]	text-1.s12.w15
+16	-là	là	ADV	_	_	15	advmod	_	start_char=82|end_char=85	none	none	[Subtitle-Tier]	text-1.s12.w16
+17	enfin	enfin	ADV	_	ExtPos=INTJ	19	discourse	_	start_char=86|end_char=91	none	none	[Subtitle-Tier]	text-1.s12.w17
+18	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	19	nsubj	_	start_char=92|end_char=94	none	none	[Subtitle-Tier]	text-1.s12.w18
+19	sera	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	9	conj	_	SpaceAfter=No|start_char=95|end_char=99	none	none	[Subtitle-Tier]	text-1.s12.w19
+</s>
+<s id="text-1.s13">
+<!-- sent_id = [Subtitle-Tier] <a13> -->
+<!-- text = c'est quand tu peux voilà je te fais plein de gros bisous et je te dis à très bientôt ciao ciao -->
+1	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	2	nsubj	_	SpaceAfter=No|start_char=0|end_char=2	none	none	[Subtitle-Tier]	text-1.s13.w1
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	reparandum	_	start_char=2|end_char=5	none	none	[Subtitle-Tier]	text-1.s13.w2
+3	quand	quand	SCONJ	_	_	5	mark	_	start_char=6|end_char=11	none	none	[Subtitle-Tier]	text-1.s13.w3
+4	tu	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	5	nsubj	_	start_char=12|end_char=14	none	none	[Subtitle-Tier]	text-1.s13.w4
+5	peux	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	reparandum	_	start_char=15|end_char=19	none	none	[Subtitle-Tier]	text-1.s13.w5
+6	voilà	voilà	VERB	_	_	5	discourse	_	start_char=20|end_char=25	none	none	[Subtitle-Tier]	text-1.s13.w6
+7	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=26|end_char=28	none	none	[Subtitle-Tier]	text-1.s13.w7
+8	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	9	iobj	_	start_char=29|end_char=31	none	none	[Subtitle-Tier]	text-1.s13.w8
+9	fais	faire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=32|end_char=36	none	none	[Subtitle-Tier]	text-1.s13.w9
+10	plein	plein	ADV	_	_	9	obj	_	start_char=37|end_char=42	none	none	[Subtitle-Tier]	text-1.s13.w10
+11	de	de	ADP	_	_	13	case	_	start_char=43|end_char=45	none	none	[Subtitle-Tier]	text-1.s13.w11
+12	gros	gros	ADJ	_	Gender=Masc	13	amod	_	start_char=46|end_char=50	none	none	[Subtitle-Tier]	text-1.s13.w12
+13	bisous	bisou	NOUN	_	Gender=Masc|Number=Plur	10	obl:arg	_	start_char=51|end_char=57	none	none	[Subtitle-Tier]	text-1.s13.w13
+14	et	et	CCONJ	_	_	17	cc	_	start_char=58|end_char=60	none	none	[Subtitle-Tier]	text-1.s13.w14
+15	je	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	17	nsubj	_	start_char=61|end_char=63	none	none	[Subtitle-Tier]	text-1.s13.w15
+16	te	toi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	17	iobj	_	start_char=64|end_char=66	none	none	[Subtitle-Tier]	text-1.s13.w16
+17	dis	dire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	conj	_	start_char=67|end_char=70	none	none	[Subtitle-Tier]	text-1.s13.w17
+18	à	à	ADP	_	_	20	case	_	start_char=71|end_char=72	none	none	[Subtitle-Tier]	text-1.s13.w18
+19	très	très	ADV	_	_	20	advmod	_	start_char=73|end_char=77	none	none	[Subtitle-Tier]	text-1.s13.w19
+20	bientôt	bientôt	ADV	_	_	17	advmod	_	start_char=78|end_char=85	none	none	[Subtitle-Tier]	text-1.s13.w20
+21	ciao	ciao	INTJ	_	_	22	discourse	_	start_char=86|end_char=90	none	none	[Subtitle-Tier]	text-1.s13.w21
+22	ciao	ciao	NOUN	_	Gender=Masc|Number=Sing	17	obj	_	SpaceAfter=No|start_char=91|end_char=95	none	none	[Subtitle-Tier]	text-1.s13.w22
+</s>
+</text>
+</corpus>
